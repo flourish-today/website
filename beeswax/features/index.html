@@ -24,8 +24,8 @@
 <link rel="preload" href="/fonts/fredoka-700.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/fonts/nunito-400.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/fonts/nunito-700.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/style.css?v=150aba7b">
-<script src="/site.js?v=fe7b1dbd" defer></script>
+<link rel="stylesheet" href="/style.css?v=92256220">
+<script src="/site.js?v=4b24d625" defer></script>
 </head>
 <body>
 
@@ -115,61 +115,31 @@
 
 <main id="main" class="page">
   <header class="page-head">
+    <div class="flight b-r to-left flip" style="--dx:250px;--y:10px;--w:186px;--tilt:-6deg" aria-hidden="true"><svg class="path" viewBox="0 0 200 90"><path d="M196 38C160 38 126 66 88 68C50 70 32 38 48 30C64 22 76 38 64 56C52 74 26 84 4 70" fill="none" stroke="#5E8FBA" stroke-width="2.5" stroke-linecap="round" stroke-dasharray="2 9" stroke-dashoffset="-4" opacity=".7" vector-effect="non-scaling-stroke"/></svg><span class="buzz"><svg><use href="#bee"/></svg><span class="bzz">bzzz</span></span></div>
+    <svg class="cloud nm" aria-hidden="true" style="top:-24px;left:6%;width:200px;height:77px;opacity:0.55"><use href="#cloud"/></svg>
     <div class="wrap">
       <h1>More features</h1>
-      <p class="lead">Choose when apps are blocked, manage another user, or set a way back in if you lose your code.</p>
-      <ul class="contents">
-        <li><a href="#schedule">Schedule</a></li>
-        <li><a href="#user-profiles">User profiles</a></li>
-        <li><a href="#recovery-wait">Recovery wait</a></li>
-        <li><a href="#extra-settings">Extra settings</a></li>
-      </ul>
+      <p class="lead">Scheduled blocks, recovery, and more restrictions.</p>
     </div>
   </header>
-  <section class="part" aria-labelledby="schedule">
+  <section class="part">
+    <svg class="cloud" aria-hidden="true" style="top:150px;right:-44px;width:230px;height:92px;opacity:0.6"><use href="#cloud-b"/></svg>
+    <svg class="cloud" aria-hidden="true" style="top:520px;left:-50px;width:220px;height:88px;opacity:0.55"><use href="#cloud"/></svg>
+    <svg class="cloud" aria-hidden="true" style="top:900px;right:4%;width:150px;height:57px;opacity:0.45"><use href="#cloud"/></svg>
     <div class="wrap">
-      <h2 id="schedule">Schedule</h2>
       <div class="card sheet">
-        <p>Block chosen apps during one time window on the days you pick, such as overnight. Outside that window, the apps are allowed again.</p>
-        <p>A window that crosses midnight belongs to the day it starts. Apps you block in the main list stay blocked at all times.</p>
-        <p>Lock date and time turns on automatic time and time zone and prevents manual clock changes. Without it, changing the clock can bypass the schedule.</p>
-        <p>The schedule does not change in safe mode. Scheduled apps disappear from the home screen while blocked, and their shortcuts may need to be added again.</p>
-      </div>
-    </div>
-  </section>
-  <section class="part" aria-labelledby="user-profiles">
-    <div class="wrap">
-      <h2 id="user-profiles">User profiles</h2>
-      <div class="card sheet">
-        <p>Create another user from More settings in the Owner profile. Beeswax manages the apps in that user separately.</p>
-        <p>The new user starts with a copy of your current lock code. After creation, each user has its own app list, schedule, recovery wait and lock code. Changing the code in one user does not change it in the others.</p>
-        <p>Private Space is not supported. To remove a user managed by Beeswax, delete it from the Owner profile.</p>
-      </div>
-    </div>
-  </section>
-  <section class="part" aria-labelledby="recovery-wait">
-    <div class="wrap">
-      <h2 id="recovery-wait">Recovery wait</h2>
-      <div class="card sheet">
-        <p>Choose a wait in days, hours and minutes in More settings. If you lose your lock code, tap Lost code to start the wait. When it ends, you can open the list without the code and set a new one.</p>
-        <p>Recovery wait is off by default. You must enable it with your code before you lose the code. Without it, a factory reset is the way back in.</p>
-        <p>Changing the clock does not shorten the wait. Restarts can make it longer, and time with the phone off does not count.</p>
-        <p><a class="btn btn-sm btn-light" style="min-height:44px" href="/faq/#what-if-i-forget-my-lock-code">More about recovering access</a></p>
-      </div>
-    </div>
-  </section>
-  <section class="part" aria-labelledby="extra-settings">
-    <div class="wrap">
-      <h2 id="extra-settings">Extra settings</h2>
-      <div class="card sheet">
-        <p>In the Owner profile, open More settings with your lock code to change these options.</p>
-        <h3>Block factory reset</h3>
-        <p>Prevent a factory reset from Android Settings. A factory reset from the phone's recovery screen remains possible.</p>
-        <h3>Lock private DNS</h3>
+        <h3 id="scheduled-blocks">Scheduled blocks</h3>
+        <p>Block chosen apps during a time window. While blocked, they are greyed out and can't be opened. Turn on Lock date and time so changing the clock can't get around a scheduled block.</p>
+        <h3 id="lost-code-recovery">Lost code recovery</h3>
+        <p>Turn it on in More settings and choose a wait. If you lose your lock code, tap Lost code to start the wait, and when it ends, set a new code. Without it, a factory reset is the way back in.</p>
+        <h3 id="block-factory-reset">Block factory reset</h3>
+        <p>Prevent a factory reset from Android Settings. A factory reset from the phone's recovery screen remains possible as this is impossible for any device owner app to block. The only way to block a factory reset through recovery mode would be a custom operating system.</p>
+        <h3 id="lock-private-dns">Lock private DNS</h3>
         <p>Keep the private DNS host you chose in Android Settings, such as a filtering service. Set a host before turning this on. An allowed VPN app may replace it.</p>
-        <h3>Allow developer options</h3>
-        <p>Developer options are blocked by default. Allow them if you need debugging tools. With ADB enabled, someone with a computer could use safe mode to install a browser as a device admin, which Beeswax cannot block.</p>
-        <p><a class="btn btn-sm btn-light" style="min-height:44px" href="/privacy/">Privacy and security details</a></p>
+        <h3 id="user-profiles">User profiles</h3>
+        <p>Create another user from More settings in the Owner profile. It starts as a copy of the Owner profile, with the same lock code, blocked apps, scheduled blocks and Lost code recovery.</p>
+        <h3 id="allow-developer-options">Allow developer options</h3>
+        <p>Developer options are blocked by default when you activate Beeswax to prevent added attack surface and users forgetting to turn them off. You may allow them if you want through this switch in More settings.</p>
       </div>
     </div>
   </section>

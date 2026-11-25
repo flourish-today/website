@@ -140,80 +140,21 @@ section { padding: 84px 0; scroll-margin-top: 76px; }
 .bee-low { left: calc(50% - 40px); bottom: 118px; width: 56px; height: 52px; --r: 62deg; }
 .bee-door { left: calc(11% + 94px); bottom: 63px; width: 30px; height: 27px; --r: 64deg; }
 .bee-flower { right: calc(13% + 10px); bottom: 108px; width: 34px; height: 31px; --r: 172deg; }
-.buzz { position: absolute; z-index: 2; pointer-events: auto; cursor: default; -webkit-tap-highlight-color: transparent; }
+.buzz { position: absolute; z-index: 2; container-type: inline-size; pointer-events: auto; cursor: default; -webkit-tap-highlight-color: transparent; }
 .buzz svg { width: 100%; height: 100%; display: block; transform: rotate(var(--r, 0deg)) scaleX(var(--f, 1)); }
 .bzz { position: absolute; left: 78%; bottom: 88%; font: 600 1rem/1 var(--display); color: var(--ink); letter-spacing: 0.04em; white-space: nowrap; pointer-events: none;
-  opacity: 0; transform: rotate(-8deg); }
+  opacity: 0; transform: rotate(-8deg);
+  /* A bigger bee says a bigger bzz: about a third of the bee's width (.buzz is its size container) */
+  font-size: clamp(0.75rem, 34cqi, 1.25rem); }
 .buzz:hover .bzz, .buzz.say .bzz { opacity: 1; }
-/* Touch screens: a tap leaves the bee hovered, so only the tap's timer shows the text */
-@media (hover: none) { .buzz:not(.say):hover .bzz { opacity: 0; } }
-.bee-door .bzz, .bee-flower .bzz { font-size: 0.85rem; }
-.bzz .l, .bzz .w { display: inline-block; }
-/* After a tap the word appears and vibrates (the buzz). On touch screens it then drifts up and fades before the tap's timer ends. */
+/* With the script, only its timer shows the text (site.js), so it fades by itself while the bee is still hovered or
+   tapped. Without it, pointing at the bee shows the text. */
+.buzz.live:not(.say):hover .bzz { opacity: 0; translate: 0 4px; scale: 0.85; }
+/* Coming in, the word rises into place with a small bounce; going out, it sinks and shrinks as it fades.
+   Separate translate and scale keep its tilt. */
 @media (prefers-reduced-motion: no-preference) {
-  .buzz.say .bzz { animation: bzz-in .12s ease-out, bzz-buzz .8s steps(1, end) .12s; }
-  .buzz.say .bzz.split { animation: bzz-in .12s ease-out; }
-  .buzz.say .bzz .l { animation: bzz-buzz-part .36s steps(1, end) calc(.12s + var(--i) * 70ms); }
-  .buzz.say .bzz .w { animation: bzz-buzz-part .42s steps(1, end) calc(.12s + var(--i) * 480ms); }
-}
-@media (prefers-reduced-motion: no-preference) and (hover: none) {
-  .buzz.say .bzz { animation: bzz-in .12s ease-out, bzz-buzz .8s steps(1, end) .12s, bzz-away .35s ease-in 1.05s forwards; }
-  .buzz.say .bzz.split { animation: bzz-in .12s ease-out, bzz-away .35s ease-in 1.05s forwards; }
-}
-/* A fast, tiny vibration that dies down: the buzz. Margins shift the word without touching its tilt. */
-@keyframes bzz-buzz {
-  0.0% { margin-left: 0.60px; margin-right: -0.60px; margin-bottom: 0.20px; }
-  3.6% { margin-left: -0.58px; margin-right: 0.58px; margin-bottom: -0.19px; }
-  7.1% { margin-left: 0.57px; margin-right: -0.57px; margin-bottom: -0.19px; }
-  10.7% { margin-left: -0.55px; margin-right: 0.55px; margin-bottom: 0.18px; }
-  14.3% { margin-left: 0.54px; margin-right: -0.54px; margin-bottom: -0.17px; }
-  17.9% { margin-left: -0.52px; margin-right: 0.52px; margin-bottom: -0.16px; }
-  21.4% { margin-left: 0.50px; margin-right: -0.50px; margin-bottom: 0.16px; }
-  25.0% { margin-left: -0.49px; margin-right: 0.49px; margin-bottom: -0.15px; }
-  28.6% { margin-left: 0.47px; margin-right: -0.47px; margin-bottom: -0.14px; }
-  32.1% { margin-left: -0.46px; margin-right: 0.46px; margin-bottom: 0.14px; }
-  35.7% { margin-left: 0.44px; margin-right: -0.44px; margin-bottom: -0.13px; }
-  39.3% { margin-left: -0.42px; margin-right: 0.42px; margin-bottom: -0.12px; }
-  42.9% { margin-left: 0.41px; margin-right: -0.41px; margin-bottom: 0.11px; }
-  46.4% { margin-left: -0.39px; margin-right: 0.39px; margin-bottom: -0.11px; }
-  50.0% { margin-left: 0.38px; margin-right: -0.38px; margin-bottom: -0.10px; }
-  53.6% { margin-left: -0.36px; margin-right: 0.36px; margin-bottom: 0.09px; }
-  57.1% { margin-left: 0.34px; margin-right: -0.34px; margin-bottom: -0.09px; }
-  60.7% { margin-left: -0.33px; margin-right: 0.33px; margin-bottom: -0.08px; }
-  64.3% { margin-left: 0.31px; margin-right: -0.31px; margin-bottom: 0.07px; }
-  67.9% { margin-left: -0.29px; margin-right: 0.29px; margin-bottom: -0.06px; }
-  71.4% { margin-left: 0.28px; margin-right: -0.28px; margin-bottom: -0.06px; }
-  75.0% { margin-left: -0.26px; margin-right: 0.26px; margin-bottom: 0.05px; }
-  78.6% { margin-left: 0.25px; margin-right: -0.25px; margin-bottom: -0.04px; }
-  82.1% { margin-left: -0.23px; margin-right: 0.23px; margin-bottom: -0.04px; }
-  85.7% { margin-left: 0.21px; margin-right: -0.21px; margin-bottom: 0.03px; }
-  89.3% { margin-left: -0.20px; margin-right: 0.20px; margin-bottom: -0.02px; }
-  92.9% { margin-left: 0.18px; margin-right: -0.18px; margin-bottom: -0.01px; }
-  96.4% { margin-left: -0.17px; margin-right: 0.17px; margin-bottom: 0.01px; }
-  100% { margin-left: 0; margin-right: 0; margin-bottom: 0; }
-}
-/* Split buzzes (letters or words): each piece shakes by translate, one after another */
-@keyframes bzz-buzz-part {
-  0.0% { translate: 0.70px 0.50px; }
-  8.3% { translate: -0.66px -0.46px; }
-  16.7% { translate: 0.62px -0.42px; }
-  25.0% { translate: -0.57px 0.38px; }
-  33.3% { translate: 0.53px -0.33px; }
-  41.7% { translate: -0.49px -0.29px; }
-  50.0% { translate: 0.45px 0.25px; }
-  58.3% { translate: -0.41px -0.21px; }
-  66.7% { translate: 0.37px -0.17px; }
-  75.0% { translate: -0.33px 0.12px; }
-  83.3% { translate: 0.28px -0.08px; }
-  91.7% { translate: -0.24px -0.04px; }
-  100% { translate: 0 0; }
-}
-@keyframes bzz-in {
-  from { opacity: 0; }
-  to { opacity: 1; }
-}
-@keyframes bzz-away {
-  to { opacity: 0; translate: 0 -8px; }
+  .bzz { translate: 0 4px; scale: 0.85; transition: opacity .2s ease-in, translate .2s ease-in, scale .2s ease-in; }
+  .buzz:hover .bzz, .buzz.say .bzz { translate: 0 0; scale: 1; transition: opacity .2s ease-out, translate .3s ease-out, scale .3s cubic-bezier(.34, 1.56, .64, 1); }
 }
 .trail-low { position: absolute; left: calc(50% - 248.3px); bottom: 85.2px; width: 220px; height: 90px; }
 .flowers-b { position: absolute; left: calc(11% + 196px); bottom: 44px; width: 44px; height: 70px; }
@@ -414,6 +355,11 @@ footer a.xmr-label:hover { color: var(--ink); text-decoration: underline; text-d
 .sheet td code { overflow-wrap: normal; }
 .sheet blockquote { margin: 0; padding: 2px 0 2px 20px; border-left: 4px solid #D3DAE2; }
 .sheet p + blockquote { margin-top: 10px; }
+/* A short exchange shown as chat bubbles: the question on the left, the answer on the right */
+.chat { display: flex; flex-direction: column; gap: 10px; }
+.chat p { margin: 0; max-width: min(80%, 30em); padding: 10px 18px; border-radius: 20px; }
+.chat .them { align-self: flex-start; background: #EDF0F4; border-bottom-left-radius: 6px; }
+.chat .you { align-self: flex-end; background: var(--honey-pale); color: var(--ink); border-bottom-right-radius: 6px; }
 
 /* Setup: the three ways to connect ADB, each a card like the main page's features */
 .opts { display: grid; gap: 22px; max-width: 860px; margin: 26px auto 0; }

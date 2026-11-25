@@ -24,8 +24,8 @@
 <link rel="preload" href="/fonts/fredoka-700.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/fonts/nunito-400.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/fonts/nunito-700.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/style.css?v=150aba7b">
-<script src="/site.js?v=fe7b1dbd" defer></script>
+<link rel="stylesheet" href="/style.css?v=92256220">
+<script src="/site.js?v=4b24d625" defer></script>
 </head>
 <body>
 
@@ -115,7 +115,7 @@
 
 <main id="main" class="page">
   <header class="page-head">
-    <div class="flight b-r to-left" style="--dx:140px;--y:-4px;--w:170px;--tilt:-6deg;--ym:-46px" aria-hidden="true"><svg class="path" viewBox="0 0 200 90"><path d="M196 38C160 38 140 50 100 60C60 70 40 0 4 20" fill="none" stroke="#5E8FBA" stroke-width="2.5" stroke-linecap="round" stroke-dasharray="2 9" stroke-dashoffset="-4" opacity=".7" vector-effect="non-scaling-stroke"/></svg><span class="buzz"><svg><use href="#bee"/></svg><span class="bzz">bzz</span></span></div>
+    <div class="flight b-r to-left" style="--dx:140px;--y:-4px;--w:170px;--tilt:-6deg;--ym:-46px" aria-hidden="true"><svg class="path" viewBox="0 0 200 90"><path d="M196 38C160 38 140 50 100 60C60 70 40 0 4 20" fill="none" stroke="#5E8FBA" stroke-width="2.5" stroke-linecap="round" stroke-dasharray="2 9" stroke-dashoffset="-4" opacity=".7" vector-effect="non-scaling-stroke"/></svg><span class="buzz"><svg><use href="#bee"/></svg><span class="bzz">bzzz</span></span></div>
     <svg class="cloud nm" aria-hidden="true" style="top:-24px;left:6%;width:200px;height:77px;opacity:0.55"><use href="#cloud"/></svg>
     <svg class="cloud" aria-hidden="true" style="top:196px;right:-44px;width:230px;height:92px;opacity:0.6"><use href="#cloud-b"/></svg>
     <div class="wrap">
@@ -128,14 +128,14 @@
     <svg class="cloud" aria-hidden="true" style="top:640px;left:-50px;width:220px;height:88px;opacity:0.55"><use href="#cloud-b"/></svg>
     <div class="wrap">
       <div class="card sheet">
-<ol><li>Remove every account, other user profile and Private Space from your phone, or factory reset it.</li><li>Install Beeswax.</li><li>Turn on Developer options: in Settings → About phone, tap Build number seven times.</li><li>Connect ADB, from a computer or from the phone itself. See <a href="#connecting-adb">Connecting ADB</a> below.</li><li>Run this command to activate Beeswax as the device owner:<div class="copyable"><button class="copy" type="button" data-copy="cmd" aria-label="Copy" hidden><svg class="idle" aria-hidden="true"><use href="#copy"/></svg><svg class="done" aria-hidden="true"><use href="#tick"/></svg></button><pre id="cmd">adb shell dpm set-device-owner org.getflourish.beeswax/.Receiver</pre></div>Beeswax now lists your apps.</li><li>Beeswax turns off ADB and blocks Developer options as soon as you open it, so you don't need to turn them off yourself. If you need Developer options later, lock Beeswax, then turn on Allow developer options in More settings.</li><li>In Beeswax, switch off every app you want blocked. </li><li>Tap Lock, save the lock code, type it back and tap Lock again. Save it somewhere you can't easily get to, or give it to someone you trust.</li></ol>
-<div class="note"><svg aria-hidden="true"><use href="#i-ok"/></svg><p>Congrats, you're done! The apps you switched off can no longer be opened without your lock code. If something doesn't work, see the <a href="/faq/">FAQ</a>.</p></div>
+<ol><li>Remove every account, other user profile and Private Space from your phone, or factory reset it.</li><li>Install Beeswax.</li><li>Turn on Developer options: in Settings → About phone, tap Build number seven times.</li><li>Connect ADB, from a computer or from the phone itself. See <a href="#connecting-adb">Connecting ADB</a> below.</li><li>Run this command to activate Beeswax as the device owner:<div class="copyable"><button class="copy" type="button" data-copy="cmd" aria-label="Copy" hidden=""><svg class="idle" aria-hidden="true"><use href="#copy"></use></svg><svg class="done" aria-hidden="true"><use href="#tick"></use></svg></button><pre id="cmd">adb shell dpm set-device-owner org.getflourish.beeswax/.Receiver</pre></div>Beeswax now lists your apps.</li><li>Beeswax turns off ADB and blocks Developer options as soon as you activate it, so you don't need to turn them off yourself.</li><li>In Beeswax, switch off every app you want blocked and configure the additional settings you want.</li><li>Tap Lock, save the lock code, type it back and tap Lock again. Save it somewhere you can't easily get to, or give it to someone you trust.</li></ol>
+<div class="note"><svg aria-hidden="true"><use href="#i-ok"></use></svg><p>Congrats, you're done! The apps you switched off can no longer be opened without your lock code. See the <a href="/faq/">FAQ</a>&nbsp;if you have any questions and don't hesitate to open an issue or contact me if you're having trouble.</p></div>
       </div>
     </div>
   </section>
   <section class="part" aria-labelledby="connecting-adb">
-    <div class="flight b-l flip" style="--dx:200px;--y:48px;--w:160px;--tilt:10deg" aria-hidden="true"><svg class="path" viewBox="0 0 200 90"><path d="M196 38C160 38 126 66 88 68C50 70 32 38 48 30C64 22 76 38 64 56C52 74 26 84 4 70" fill="none" stroke="#5E8FBA" stroke-width="2.5" stroke-linecap="round" stroke-dasharray="2 9" stroke-dashoffset="-4" opacity=".7" vector-effect="non-scaling-stroke"/></svg><span class="buzz"><svg><use href="#bee"/></svg><span class="bzz">bzzz</span></span></div>
-    <div class="flight b-l wide" style="--dx:470px;--y:1010px;--w:150px;--tilt:-12deg" aria-hidden="true"><svg class="path" viewBox="0 0 200 90"><path d="M4 60C30 70 50 30 80 40s10 34-12 26S90 10 130 18s46 30 66 22" fill="none" stroke="#5E8FBA" stroke-width="2.5" stroke-linecap="round" stroke-dasharray="2 9" stroke-dashoffset="-4" opacity=".7" vector-effect="non-scaling-stroke"/></svg><span class="buzz"><svg><use href="#bee"/></svg><span class="bzz">bz</span></span></div>
+    <div class="flight b-l flip" style="--dx:200px;--y:48px;--w:160px;--tilt:10deg" aria-hidden="true"><svg class="path" viewBox="0 0 200 90"><path d="M196 38C160 38 126 66 88 68C50 70 32 38 48 30C64 22 76 38 64 56C52 74 26 84 4 70" fill="none" stroke="#5E8FBA" stroke-width="2.5" stroke-linecap="round" stroke-dasharray="2 9" stroke-dashoffset="-4" opacity=".7" vector-effect="non-scaling-stroke"/></svg><span class="buzz"><svg><use href="#bee"/></svg><span class="bzz">bzz</span></span></div>
+    <div class="flight b-l wide" style="--dx:470px;--y:1010px;--w:150px;--tilt:-12deg" aria-hidden="true"><svg class="path" viewBox="0 0 200 90"><path d="M4 60C30 70 50 30 80 40s10 34-12 26S90 10 130 18s46 30 66 22" fill="none" stroke="#5E8FBA" stroke-width="2.5" stroke-linecap="round" stroke-dasharray="2 9" stroke-dashoffset="-4" opacity=".7" vector-effect="non-scaling-stroke"/></svg><span class="buzz"><svg><use href="#bee"/></svg><span class="bzz">bzzz</span></span></div>
     <svg class="cloud nm" aria-hidden="true" style="top:24px;right:-30px;width:210px;height:80px;opacity:0.55"><use href="#cloud"/></svg>
     <svg class="cloud" aria-hidden="true" style="top:640px;left:4%;width:160px;height:61px;opacity:0.45"><use href="#cloud"/></svg>
     <svg class="cloud" aria-hidden="true" style="top:1240px;right:5%;width:170px;height:68px;opacity:0.5"><use href="#cloud-b"/></svg>
@@ -147,8 +147,8 @@
 <ol><li>Install <a href="https://developer.android.com/tools/releases/platform-tools">ADB</a> on your computer.</li><li>On the phone, turn on Settings → System → Developer options → USB debugging.</li><li>Connect the phone with a USB cable, and tap Allow on the phone.</li><li>Open a terminal on the computer (Command Prompt on Windows) and run step 5's command there.</li></ol>
       </div>
       <div class="card sheet">
-<div class="opt-h"><svg class="ic" aria-hidden="true"><use href="#i-wifi"/></svg><h3 id="over-wi-fi">Wireless Debugging</h3></div>
-<p>No cable needed. The phone and computer need to be on the same Wi-Fi.</p>
+<div class="opt-h"><svg class="ic" aria-hidden="true"><use href="#i-wifi"></use></svg><h3 id="over-wi-fi">Wireless Debugging</h3></div>
+<p>No cable. The phone and computer need to be on the same Wi-Fi.&nbsp;</p><p>If you use a VPN on your Android, turn off Block Connections without VPN in VPN settings and enable local network access in your VPN app. Alternatively turn it off temporarily.</p>
 <ol><li>Install <a href="https://developer.android.com/tools/releases/platform-tools">ADB</a> on your computer, and open a terminal (Command Prompt on Windows).</li><li>On the phone, turn on Settings → System → Developer options → Wireless debugging, then tap Pair device with pairing code.</li><li>On the computer, run <code>adb pair</code> followed by the IP address and port shown under the code, then type the code.</li><li>Run <code>adb connect</code> followed by the IP address and port under "IP address &amp; Port" on the Wireless debugging screen.</li><li>Run step 5's command.</li></ol>
       </div>
       <div class="card sheet">

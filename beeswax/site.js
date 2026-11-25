@@ -9,29 +9,24 @@ for (const b of document.querySelectorAll('[data-copy]')) {
     setTimeout(() => { b.classList.remove('ok'); b.setAttribute('aria-label', 'Copy'); }, 1600);
   });
 }
-// Long buzzes shake one letter after another, "bzz bzz" one word after another, so a long word isn't one solid block
-for (const z of document.querySelectorAll('.bzz')) {
-  const t = z.textContent.trim();
-  const parts = t.includes(' ') ? t.split(' ') : t.length > 3 ? [...t] : null;
-  if (!parts) continue;
-  z.textContent = '';
-  parts.forEach((p, i) => {
-    const s = document.createElement('span');
-    s.textContent = p; s.style.setProperty('--i', i);
-    s.className = t.includes(' ') ? 'w' : 'l';
-    z.append(s, t.includes(' ') && i < parts.length - 1 ? ' ' : '');
-  });
-  z.classList.add('split');
-}
-// A tap or click plays the buzz again; with a mouse, pointing at the bee plays it too
+// A tap, or pointing at the bee with a mouse, shows its buzz for a moment; moving the mouse on the bee shows it again
 const canHover = matchMedia('(hover: hover)');
 for (const b of document.querySelectorAll('.buzz')) {
+  b.classList.add('live');
   const say = () => {
-    b.classList.remove('say'); void b.offsetWidth; b.classList.add('say');
+    b.classList.add('say');
     clearTimeout(b.t); b.t = setTimeout(() => b.classList.remove('say'), 1400);
   };
-  b.addEventListener('click', say);
-  b.addEventListener('mouseenter', () => { if (canHover.matches) say(); });
+  // A click plays the coming in again, even while it shows: hide it at once, then let it come in
+  b.addEventListener('click', () => {
+    const z = b.querySelector('.bzz');
+    z.style.transition = 'none';
+    b.classList.remove('say');
+    void z.offsetWidth;
+    z.style.transition = '';
+    say();
+  });
+  b.addEventListener('mousemove', () => { if (canHover.matches) say(); });
 }
 
 // FAQ: a link to a question opens it
