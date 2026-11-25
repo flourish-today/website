@@ -155,7 +155,6 @@
 <div class="opt-h"><svg class="ic" aria-hidden="true"><use href="#i-phone"/></svg><h3 id="without-a-computer">Without a computer</h3></div>
 <p>You can use <a href="https://f-droid.org/packages/com.termux/">Termux</a>, a terminal app, and wireless debugging to activate Beeswax without a second device.</p>
 <ol><li>Install Termux, open it and run <code>pkg install android-tools</code>.</li><li>Turn on Settings → System → Developer options → Wireless debugging.</li><li>Put Settings and Termux side by side in split screen. In Wireless debugging, tap Pair device with pairing code. In Termux, run <code>adb pair localhost:</code> followed by the port shown under the code, then type the code.</li><li>Run <code>adb connect localhost:</code> followed by the port under "IP address &amp; Port" on the Wireless debugging screen.</li><li>Run step 5's command in Termux.</li></ol>
-<div class="note"><svg aria-hidden="true"><use href="#i-warn"/></svg><p>After setup, uninstall Termux or switch it off in Beeswax, because it can browse the web.</p></div>
       </div>
       </div>
     </div>
