@@ -1,10 +1,20 @@
 FlourishDev SSH key
 
+ssh-mldsa44-ed25519 AAAAE3NzaC1tbGRzYTQ0LWVkMjU1MTkAAAVALxnvqGM6z1K631UEpAGlCcLh5K7RV7OP8Xz1tmH7kltYV/G1UqeeMrxO9u+UpUtUxyByuY9EXdbh6EMlrG8r9mK1ZFacoRWwB4R/nhclSc1G2jFL5X/TlqnExrHkuHy9HM9jzyUMo4pRQrXpBEX3138E8ISTKb4fk2ZLk2z0MDADF+NTMFyNW+9YUQBBxJf1vVHJIV0ryK21v4235JNmekT3Yhha5UqJztIze0KzBcFOqHMVYIleIuFL3pkijfmU59YQD/tm+bhPKyUhkvWQIu2pfQBF+w9mmvVkJcX3mTbniSi3wQIWc81VT9ZNAU/fKPdVeSpOaczImLjwGX8VbxiQTRZabxr3VcZ2ZaAjkPQJo2ey8xjwybGWc6qdRzgvigNmn0hynYRb2AH/985rlOA5LdhlE3xv6wJvcSRs5exGH+edYjriRhRe/vpmsRqGUHkMAw5lkELlyl/jEhYUvTyFSZWDEsUUKmJ3E4BklozjZCMUMc0+HefLMAcxXZyOHvr2i064SSRDypSlgS0nr3LQsyYM4hQBLMhE9Glw+jwtldvdYpABqo3GeW3EZ5htKBoFkrMi3LJzqk7ham93JRuN+O3BHx6+gZ7lsEQsHud4par9lCQpluJYhDe54VKExXG6he/9D3JI7pnC22VHDMAXmH8ikhO2NZtpFLW5qBLOpFeG8MFVPcmW2QUQG/uTUnSLgKdIL0mHk+AV1g/kIcBIQi6PX40DupD0B5UgcKnttS2NaKwIq5Pawi0sL/iro+xde/+sPLh+7fhXAJpQRIbuo4kzHJSiLTsmrmbfU52wEeJ5L99toXpdmm0I4W4qIU2m1gz+xio7tp2ehzVFSLEQyG5GaRgygn+KeuqOjuJJuyKBYxdPotCxdPzZeoegt1DQqVphe9VaRSrOBI8HA9ontn9Fn/F2O7MS6B2CSoq5Z+Gx0kZZkmlL0gHo5usLdGjaTwkkjmBaA4a1skbzeJ40aCF9pIUkC5DZHMAa6W8mhEsyhQZnzrrbqdgGky3LnPQlzb9rICb0lI+AA1aCUxVUmvipkXvmX+13UZKl66/MUpPonyNStl0blam5Tsuuz5nMDVWfBTgvfOuBbQ1U4UYWNUxghmP76dc7s35V/J/kKm04FmFaDqteZgoZGzpAbotph5pkV3mjH+pZNuuBKTpfNFoNqXM7iyp17svx+tt65iIpMypBF/rQK8ro6ELQouHrxh0xuVJiCUtyI5xnfzAFEueut1ZCyJgyy+qMBRy3oLOF0LqRYYARE99paThLNVfmgID82nwoWFcILde8I9ETsbQfirvYlbzxPsxmfJEY6Ia2SQtxqf5a6gf6Yp+UbXxU5AOBodjSdz7MKvuRMNlvX/9SmvYf1fM67UUQy5PIJ4frB18TyX2QOZzVRGaVIQ3OjLoXBeJ/s/PoXHEc8MvPpqjIvc2EOGVTCrwgaDxT1fAuKE2UIPTJyBE7Or//Zfof4NZeKGiEBvf365z8cOg2htW3DgW434uemXQa2KPtQlZSax/7E0HjLU62uDsRtuoTDOw5ZHXNojSu7VjE0W23cjJN3IvOX+Rx8EqiDN4kjQNUlAUB0yDtdVKXst0KhFrMxVAqyNK5pb3W40+PforlJxilxDHOqdGV3v/ZKW2Ouno02KTaXiWHZ/idQrOnsH7xldUKYu8ss3b/MoHUY4FrNo9Ov//ou/EpRrYcE3DcQTCs5pLJYOOCxcLahA52/cDKcMV3Hkb/vVizWox3VdSfEN6jA11i8P3Yp7SSoO8jBCHMIjObH3uNIizWir1a
+Fingerprint: SHA256:2DeOM27JiU4WxWlfV1Gqse1I7seRzBALTg4d5Id/4OM
+
+- I won't lose this SSH key.
+- If a message is signed with this key, it proves that I wrote it.
+- If I ever replace it, I'll sign the new key with this one.
+- The same fingerprint is on my GitHub profile: https://github.com/flourish-today
+- Copies of these pages are saved on the big web archives.
+- This is a post-quantum SSH key. You need OpenSSH 10.6 or newer to check it.
+
+This is the old key and it was retired December 3, 2026
 ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIE3JbueO4Qsdkpgk2JsHIUMU4FVniGQoQh//E9hJPCPg
 Fingerprint: SHA256:JIKl/R/Y0xf8TngOPgf+LGlrbN3DUnBiQaebSjRgRS4
 
-- I won't lose this SSH key. 
-- If a message is signed with this key, it proves that I wrote it. 
-- If I ever replace it, I'll sign the new key with this one. 
-- The same fingerprint is on my GitHub profile: https://github.com/flourish-today
-- Copies of these pages are saved on the big web archives.
+The change is signed with both keys:
+https://beeswax.getflourish.org/key-change.txt
+https://beeswax.getflourish.org/key-change.txt.old.sig
+https://beeswax.getflourish.org/key-change.txt.new.sig
