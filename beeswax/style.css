@@ -346,6 +346,8 @@ footer a.xmr-label:hover { color: var(--ink); text-decoration: underline; text-d
 .sheet ul { margin-bottom: 0; padding-left: 1.25em; display: grid; gap: 10px; }
 .sheet > ul:first-child, .sheet > ol:first-child { margin-top: 0; }
 .sheet li::marker { color: var(--ink); }
+/* A small icon at the start of a link, sized to the text */
+.sheet .inline-icon { width: 1.1em; height: 1.1em; vertical-align: -0.2em; margin-right: 0.35em; }
 .sheet li > * + * { margin-top: 12px; }
 .page code { background: #EDF0F4; }
 .sheet pre { margin: 0; background: #1D2229; color: #EEF1F5; border-radius: 14px; padding: 16px 64px 16px 20px; font: 500 0.84rem/1.75 var(--mono); white-space: pre-wrap; overflow-wrap: anywhere; }
