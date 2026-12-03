@@ -6,15 +6,16 @@
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; connect-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; base-uri 'none'; form-action 'none'">
 <meta name="referrer" content="no-referrer">
 <meta name="color-scheme" content="light">
-<title>Human Blog – Beeswax</title>
-<meta name="description" content="My thoughts about Beeswax.">
-<link rel="canonical" href="https://beeswax.getflourish.org/human-blog/">
-<link rel="alternate" type="application/rss+xml" title="Beeswax Human Blog" href="/human-blog/rss.xml">
-<meta property="og:type" content="website">
+<title>Beeswax 1.04: scheduled blocks and a lot of thoughts – Beeswax</title>
+<meta name="description" content="Scheduled blocks now suspend apps instead of hiding them, and developer options turn off as soon as Beeswax is activated.">
+<link rel="canonical" href="https://beeswax.getflourish.org/blog/beeswax-1-04/">
+<link rel="alternate" type="application/rss+xml" title="Beeswax Human Blog" href="/blog/rss.xml">
+<meta property="article:published_time" content="2026-12-02">
+<meta property="og:type" content="article">
 <meta property="og:site_name" content="Beeswax">
-<meta property="og:title" content="Human Blog – Beeswax">
-<meta property="og:description" content="My thoughts about Beeswax.">
-<meta property="og:url" content="https://beeswax.getflourish.org/human-blog/">
+<meta property="og:title" content="Beeswax 1.04: scheduled blocks and a lot of thoughts – Beeswax">
+<meta property="og:description" content="Scheduled blocks now suspend apps instead of hiding them, and developer options turn off as soon as Beeswax is activated.">
+<meta property="og:url" content="https://beeswax.getflourish.org/blog/beeswax-1-04/">
 <meta property="og:image" content="https://beeswax.getflourish.org/og.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -92,6 +93,9 @@
     <path fill="#F16822" d="M715 0C320 0 0 320 0 715C0 794 13 870 36 941L250 941L250 339L715 804L1180 339L1180 941L1394 941C1418 870 1430 794 1430 715C1431 320 1110 0 715 0Z"/>
     <path fill="#000000" d="M608 911L406 708L406 1087L250 1087L104 1087C230 1292 456 1430 715 1430C974 1430 1201 1292 1326 1087L1180 1087L1025 1087L1025 708L822 911L715 1018L608 911Z"/>
   </symbol>
+  <!-- Obtainium mark by Imran Remtulla. Cropped and recolored for Beeswax. GPL-3.0, see obtainium-LICENSE.txt.
+       https://github.com/ImranR98/Obtainium/blob/35c3e7fea4f341a716eca4bb3fc625319ce965ab/assets/graphics/icon.svg -->
+  <symbol id="obtainium" viewBox="67 94 66 66"><path fill="currentColor" d="m 109.8808,153.22596 c -0.73146,-0.38777 -5.00657,-2.75679 -25.032416,-13.87149 -5.57273,-3.09297 -10.93823,-6.06723 -11.92332,-6.60948 -2.23728,-1.23152 -2.58105,-1.53456 -2.58105,-2.27528 0,-0.3879 0.89293,-2.87231 2.98561,-8.30689 1.64209,-4.2644 3.09426,-8.0014 3.22705,-8.30444 0.3024,-0.69008 0.78972,-1.27621 1.26573,-1.52236 0.44558,-0.23042 11.58052,-4.29685 12.14814,-4.43644 0.61355,-0.1509 1.1428,0.13977 1.45487,0.79901 0.14976,0.31638 0.77213,1.94934 1.38303,3.6288 0.6109,1.67945 1.52036,4.16275 2.02104,5.51844 1.14709,3.10604 1.18992,3.54589 0.3912,4.01771 -0.2117,0.12505 -1.58874,0.66539 -3.06009,1.20075 -1.47136,0.53536 -2.87533,1.08982 -3.11993,1.23213 -0.56422,0.32826 -0.64913,0.83523 -0.20815,1.24273 0.17523,0.16193 3.00434,1.77571 6.28691,3.58618 9.174936,5.06035 8.665596,4.83136 9.277626,4.17097 0.29987,-0.32356 5.78141,-14.266 6.09596,-15.50521 0.1344,-0.5295 0.11969,-0.60308 -0.16695,-0.83519 -0.39165,-0.31714 -0.335,-0.33071 -3.93797,0.9431 -3.56937,1.26192 -3.90926,1.28864 -4.38744,0.34488 -0.25108,-0.49556 -4.095796,-11.05481 -4.334456,-11.90432 -0.15438,-0.5495 0.0344,-1.0717 0.49701,-1.37482 0.19228,-0.12598 2.990116,-1.19935 6.217406,-2.38526 4.78924,-1.75986 6.0081,-2.15842 6.63117,-2.16837 0.8037,-0.0128 0.90917,0.0424 15.64514,8.19599 1.02104,0.56495 1.56579,1.15961 1.56579,1.70925 0,0.21814 -3.6538,9.91011 -8.11957,21.53771 -6.2982,16.39877 -8.19916,21.21114 -8.4744,21.45338 -0.46789,0.41179 -0.8512,0.39392 -1.74794,-0.0815 z"/></symbol>
   <symbol id="gh" viewBox="0 0 24 24"><path fill="currentColor" d="M12 .5a11.5 11.5 0 0 0-3.64 22.41c.58.1.79-.25.79-.56v-2c-3.2.7-3.870-1.370-3.87-1.37-.53-1.330-1.280-1.690-1.280-1.690-1.050-.71.080-.7.080-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.550-2.550-.290-5.240-1.280-5.240-5.680 0-1.26.45-2.28 1.190-3.090-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.83 1.19 3.09 0 4.41-2.69 5.38-5.25 5.67.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 12 .5Z"/></symbol>
   <symbol id="dl" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" d="M12 3v12m0 0-5-5m5 5 5-5M4 20h16"/></symbol>
   <symbol id="copy" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2.4" stroke-linejoin="round"><rect x="8.5" y="8.5" width="12" height="12" rx="2.5"/><path d="M15.5 8.5V6a2.5 2.5 0 0 0-2.5-2.5H6A2.5 2.5 0 0 0 3.5 6v7A2.5 2.5 0 0 0 6 15.5h2.5"/></g></symbol>
@@ -111,7 +115,7 @@
   <div class="wrap">
     <a class="brand" href="/" aria-label="Beeswax home"><svg aria-hidden="true"><use href="#icon"/></svg>Beeswax</a>
     <div class="acts">
-      <a class="btn btn-sm btn-sky nav" href="/human-blog/"><span><span class="wide-only">Human </span>Blog</span></a>
+      <a class="btn btn-sm btn-sky nav" href="/blog/"><span><span class="wide-only">Human </span>Blog</span></a>
       <a class="btn btn-sm btn-light" href="https://github.com/flourish-today/beeswax"><svg aria-hidden="true"><use href="#gh"/></svg>Source</a>
     </div>
   </div>
@@ -119,22 +123,47 @@
 
 <main id="main" class="page">
   <header class="page-head">
-    <div class="flight b-l flip wide" style="--dx:380px;--y:-6px;--w:150px;--tilt:4deg;--ym:-44px" aria-hidden="true"><svg class="path" viewBox="0 0 200 90"><path d="M196 38C160 38 140 50 100 60C60 70 40 0 4 20" fill="none" stroke="#5E8FBA" stroke-width="2.5" stroke-linecap="round" stroke-dasharray="2 9" stroke-dashoffset="-4" opacity=".7" vector-effect="non-scaling-stroke"/></svg><span class="buzz"><svg><use href="#bee"/></svg><span class="bzz">bz</span></span></div>
-    <div class="flight b-r to-left" style="--dx:230px;--y:-4px;--w:170px;--tilt:-6deg;--ym:-46px" aria-hidden="true"><svg class="path" viewBox="0 0 200 90"><path d="M196 38C160 38 126 66 88 68C50 70 32 38 48 30C64 22 76 38 64 56C52 74 26 84 4 70" fill="none" stroke="#5E8FBA" stroke-width="2.5" stroke-linecap="round" stroke-dasharray="2 9" stroke-dashoffset="-4" opacity=".7" vector-effect="non-scaling-stroke"/></svg><span class="buzz"><svg><use href="#bee"/></svg><span class="bzz">bzzz</span></span></div>
     <svg class="cloud nm" aria-hidden="true" style="top:-40px;right:-40px;width:180px;height:72px;opacity:0.55"><use href="#cloud-b"/></svg>
     <svg class="cloud nm" aria-hidden="true" style="top:300px;left:-60px;width:220px;height:84px;opacity:0.6"><use href="#cloud"/></svg>
     <div class="wrap">
-      <h1>Human Blog</h1>
-      <p class="lead">My thoughts about Beeswax. <a href="/human-blog/rss.xml">RSS</a></p>
+      <h1>Beeswax 1.04: scheduled blocks and a lot of thoughts</h1>
+      <p class="lead"><time datetime="2026-12-02">December 2, 2026</time><span class="flight b-r" style="--dx:140px;--y:-6px;--w:130px;--tilt:-6deg;--ym:-6px" aria-hidden="true"><svg class="path" viewBox="0 0 200 90"><path d="M196 38C160 38 140 50 100 60C60 70 40 0 4 20" fill="none" stroke="#5E8FBA" stroke-width="2.5" stroke-linecap="round" stroke-dasharray="2 9" stroke-dashoffset="-4" opacity=".7" vector-effect="non-scaling-stroke"/></svg><span class="buzz"><svg><use href="#bee"/></svg><span class="bzz">bz</span></span></span></p>
     </div>
   </header>
   <section class="part">
     <svg class="cloud" aria-hidden="true" style="top:420px;left:3%;width:150px;height:57px;opacity:0.45"><use href="#cloud"/></svg>
+    <div class="flight b-r to-left wide" style="--dx:470px;--y:300px;--w:160px;--tilt:-10deg" aria-hidden="true"><svg class="path" viewBox="0 0 200 90"><path d="M196 38C160 38 126 66 88 68C50 70 32 38 48 30C64 22 76 38 64 56C52 74 26 84 4 70" fill="none" stroke="#5E8FBA" stroke-width="2.5" stroke-linecap="round" stroke-dasharray="2 9" stroke-dashoffset="-4" opacity=".7" vector-effect="non-scaling-stroke"/></svg><span class="buzz"><svg><use href="#bee"/></svg><span class="bzz">bzzz</span></span></div>
+    <div class="flight b-l flip wide" style="--dx:470px;--y:820px;--w:150px;--tilt:8deg" aria-hidden="true"><svg class="path" viewBox="0 0 200 90"><path d="M196 38C160 38 140 50 100 60C60 70 40 0 4 20" fill="none" stroke="#5E8FBA" stroke-width="2.5" stroke-linecap="round" stroke-dasharray="2 9" stroke-dashoffset="-4" opacity=".7" vector-effect="non-scaling-stroke"/></svg><span class="buzz"><svg><use href="#bee"/></svg><span class="bzz">bz</span></span></div>
+    <div class="flight b-r to-left flip wide" style="--dx:470px;--y:1300px;--w:140px;--tilt:6deg" aria-hidden="true"><svg class="path" viewBox="0 0 200 90"><path d="M196 38C160 38 126 66 88 68C50 70 32 38 48 30C64 22 76 38 64 56C52 74 26 84 4 70" fill="none" stroke="#5E8FBA" stroke-width="2.5" stroke-linecap="round" stroke-dasharray="2 9" stroke-dashoffset="-4" opacity=".7" vector-effect="non-scaling-stroke"/></svg><span class="buzz"><svg><use href="#bee"/></svg><span class="bzz">bzz</span></span></div>
     <div class="wrap">
       <div class="card sheet">
-<h3><a href="/human-blog/beeswax-1-04/">Beeswax 1.04: scheduled blocks and a lot of thoughts</a></h3>
-<p><time datetime="2026-12-02">December 2, 2026</time></p>
-<p>Scheduled blocks now suspend apps instead of hiding them, and developer options turn off as soon as Beeswax is activated.</p>
+<div class="note"><svg aria-hidden="true"><use href="#icon"/></svg><p><strong>New to Beeswax?</strong> It turns an Android phone into a dumbphone by blocking web browsers, newly installed apps and any app you pick until you enter your lock code. The <a href="/">homepage</a> has pictures!</p></div>
+<p>Beeswax 1.04 is quite a nice update. Scheduled blocks are now actually usable, because they use Suspend instead of Hide.</p>
+<h3>Scheduled blocks suspend apps instead of hiding them</h3>
+<p>With Hide, it's as if the app were uninstalled, so it loses its permissions and disappears from the home screen. Hiding apps during scheduled blocks was a bad idea, because every time a block ended you'd have to give the permissions back and put the app back on the home screen.</p>
+<p>Suspend greys the app out and shows a screen indicating the app is blocked when you tap it, so it can't be opened, but it stays where it was and keeps its permissions. If you're updating from 1.03, apps that a schedule hid come back by themselves after the update, but you may need to put them back on your home screen and grant their permissions again.</p>
+<p>Apps blocked all the time, not just on a schedule, still use Hide. I think it's nice for the apps you really want blocked to disappear completely, and the preinstalled browser, one of the most commonly blocked apps, doesn't really need permissions for most uses.</p>
+<p>Let me know what you think about Hide vs Suspend for all-the-time blocks.</p>
+<h3>Developer options turn off at activation</h3>
+<p>Developer options (and therefore ADB) now turn off as soon as Beeswax is activated, instead of when you lock it, so there's no gap where they're on and you don't have to remember to turn them off. They add attack surface, so it's safer to have them off.</p>
+<p>This is in 1.04, but since turning them off automatically could temporarily break some people's setups, I may replace it with a screen that strongly recommends turning them off (like the one GrapheneOS shows for OEM unlocking during setup).</p>
+<h3>What's next</h3>
+<p>I'm considering a Material 3 redesign to make the app prettier and as easy to use as possible, though I've been pleasantly surprised by how good the basic, older design looks.</p>
+<p>I'm also considering support for Android 11. Beeswax currently needs Android 13 or newer. It's hard because I don't have a phone running Android 11 to test on, and I really don't recommend people running outdated versions of Android, since they no longer get security updates. Someone kindly offered to test it, and I may take them up on that offer.</p>
+<p>Other ideas are timed blocks (block apps for a set amount of time) and more than one scheduled block. I'm going to look at <a href="https://getcoldturkey.com/">Cold Turkey</a>, a desktop app and website blocker, for inspiration. Cold Turkey Blocker has a lot of customization like that.</p>
+<p>If you have any feature requests or thoughts, I'd be glad to consider them. You can <a href="https://github.com/flourish-today/beeswax/issues">open an issue on GitHub</a> or email flourish.today@protonmail.com.</p>
+<h3>Looking back</h3>
+<p>Overall, the app is maturing well, and I'm quite pleased with the foundation it's building on. I'm still really happy with the idea of blocking newly installed apps: you can keep using app stores and getting updates, while new apps can't be used to get around your blocks. Without that innovation, if I can call it that, Beeswax would be far less helpful and usable.</p>
+<h3>Gratitude</h3>
+<p>I'm grateful to the GrapheneOS developers and their <a href="https://discuss.grapheneos.org/d/42598-odysseus-make-your-grapheneos-a-dumbphone/31">amazing community</a> for getting me onto Android, on top of everything else they've done for phone security and privacy. On iOS, a similar (but less good) setup means factory resetting your phone and using a Mac, which is a pain in the butt.</p>
+<p>I'm also grateful to the <a href="https://jtechforums.org/t/beeswax-create-a-dumbphone-on-android/10535">JTech Forums</a> for their support and welcoming community. Many of their ideas and suggestions became features.</p>
+<p>With all the AI slop going around, it's hard to find places that welcome people sharing their apps, and understandably many communities have stopped allowing it. It's a hard problem, and there's no clear right answer. Beeswax is built with AI, and I hope it shows that AI-assisted software can be made carefully and be really useful.</p>
+<h3>Download</h3>
+<ul>
+<li><a href="https://github.com/flourish-today/beeswax/releases/tag/v1.04">Beeswax 1.04 on GitHub</a></li>
+<li><a href="https://forgejo.sungrazing-parrotfish.ts.net/flourish-today/Beeswax/releases/tag/v1.04">Beeswax 1.04 on Forgejo</a></li>
+<li><a href="https://apps.obtainium.imranr.dev/redirect?r=obtainium://add/https://github.com/flourish-today/beeswax/releases"><svg class="inline-icon" aria-hidden="true"><use href="#obtainium"/></svg>Add to Obtainium</a></li>
+</ul>
       </div>
     </div>
   </section>
@@ -163,7 +192,7 @@
         <li><a href="/setup/">Setup guide</a></li>
         <li><a href="/faq/">FAQ</a></li>
         <li><a href="/privacy/">Privacy and security</a></li>
-        <li><a href="/human-blog/">Human Blog</a></li>
+        <li><a href="/blog/">Human Blog</a></li>
       </ul>
     </div>
     <div>

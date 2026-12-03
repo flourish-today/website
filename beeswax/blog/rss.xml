@@ -2,14 +2,14 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
     <title>Beeswax Human Blog</title>
-    <link>https://beeswax.getflourish.org/human-blog/</link>
+    <link>https://beeswax.getflourish.org/blog/</link>
     <description>My thoughts about Beeswax.</description>
     <language>en</language>
-    <atom:link href="https://beeswax.getflourish.org/human-blog/rss.xml" rel="self" type="application/rss+xml"/>
+    <atom:link href="https://beeswax.getflourish.org/blog/rss.xml" rel="self" type="application/rss+xml"/>
     <item>
       <title>Beeswax 1.04: scheduled blocks and a lot of thoughts</title>
-      <link>https://beeswax.getflourish.org/human-blog/beeswax-1-04/</link>
-      <guid>https://beeswax.getflourish.org/human-blog/beeswax-1-04/</guid>
+      <link>https://beeswax.getflourish.org/blog/beeswax-1-04/</link>
+      <guid>https://beeswax.getflourish.org/blog/beeswax-1-04/</guid>
       <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
       <description>&lt;p&gt;&lt;strong&gt;New to Beeswax?&lt;/strong&gt; It turns an Android phone into a dumbphone by blocking web browsers, newly installed apps and any app you pick until you enter your lock code. The &lt;a href="https://beeswax.getflourish.org/"&gt;homepage&lt;/a&gt; has pictures!&lt;/p&gt;
 &lt;p&gt;Beeswax 1.04 is quite a nice update. Scheduled blocks are now actually usable, because they use Suspend instead of Hide.&lt;/p&gt;
