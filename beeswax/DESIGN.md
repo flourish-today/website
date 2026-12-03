@@ -44,13 +44,13 @@ Bee stickers: everything looks like a die-cut sticker. Flat fills and dark ink o
 - Privacy lists its parts under the lede as quiet links, like the download card's.
 - Monero: orange only in the symbol at the top. The address is the dark code box with a copy button, and Learn more is three columns.
 - The FAQ page is the main page's FAQ: every question a card that opens with the green "+". A link to a question opens it.
-- Bees and clouds are placed by hand in each page's markup, like the main page's, not at random. A bee sits beside a heading (`--dx` from the centre, `--y` from the top of its part); "wide" bees beside the cards show only from 1200px. Below 720px bees sit above their heading at the edge, and clouds marked `nm` hide where they'd sit behind a heading. Nothing overlaps: bees stay off text, cards, clouds and each other. Density is about the main page's.
+- Bees and clouds are placed by hand in each page's markup, like the main page's, not at random. A bee sits beside a heading (`--dx` from the centre, `--y` from the top of its part); "wide" bees beside the cards keep their full distance from the centre and show only from 1280px, where the margin fits them. Up to 900px wide, bees sit above their heading at the edge, and clouds marked `nm` hide where they'd sit behind a heading. Nothing overlaps: bees stay off text, cards, clouds and each other. Density is about the main page's.
 - `style.css` and `site.js` are linked with `?v=` and the first 8 characters of their SHA-256, so browsers fetch new versions.
 
 ## Shapes
 
 - Cards: white, 2px ink border, 22px radius, no shadow.
-- Buttons: 2.5px ink border (2px for small ones), 16px radius (12px small), no shadow. Main buttons are honey; the Source button is green.
+- Buttons: 2.5px ink border (2px for small ones), 16px radius (12px small), no shadow. Main buttons are honey; the Source button is green, and the Human Blog button beside it in the top bar is sky blue `#A6C8E4` (the logo's circle; hover `#BDD6EC`) (just "Blog" on phones, hidden below 360px, where the footer still links it).
 - Hexagons with an ink outline for numbers and the step picker; round icons with an ink outline.
 - Illustrations: bees, a skep hive, daisies, honeycomb, clouds, dotted flight paths. All drawn in the same outline style.
 

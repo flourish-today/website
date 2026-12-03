@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Beeswax Human Blog</title>
+    <link>https://beeswax.getflourish.org/human-blog/</link>
+    <description>My thoughts about Beeswax.</description>
+    <language>en</language>
+    <atom:link href="https://beeswax.getflourish.org/human-blog/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Beeswax 1.04: scheduled blocks</title>
+      <link>https://beeswax.getflourish.org/human-blog/beeswax-1-04/</link>
+      <guid>https://beeswax.getflourish.org/human-blog/beeswax-1-04/</guid>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
+      <description>&lt;p&gt;New to Beeswax? It turns an Android phone into a dumbphone by blocking web browsers, newly installed apps and any app you pick until you enter your lock code. The &lt;a href="https://beeswax.getflourish.org/"&gt;homepage&lt;/a&gt; has pictures!&lt;/p&gt;
+&lt;p&gt;Beeswax 1.04 is quite a nice update. Scheduled blocks are now actually usable, because they use Suspend instead of Hide.&lt;/p&gt;
+&lt;h3&gt;Scheduled blocks suspend apps instead of hiding them&lt;/h3&gt;
+&lt;p&gt;With Hide, it's as if the app were uninstalled, so it loses its permissions and disappears from the home screen. Hiding apps during scheduled blocks was a bad idea, because every time a block ended you'd have to give the permissions back and put the app back on the home screen.&lt;/p&gt;
+&lt;p&gt;Suspend greys the app out and shows a screen indicating the app is blocked when you tap it, so it can't be opened, but it stays where it was and keeps its permissions. If you're updating from 1.03, apps that a schedule hid come back by themselves after the update, but you may need to put them back on your home screen and grant their permissions again.&lt;/p&gt;
+&lt;p&gt;Apps blocked all the time, not just on a schedule, still use Hide. I think it's nice for the apps you really want blocked to disappear completely, and the preinstalled browser, one of the most commonly blocked apps, doesn't really need permissions for most uses.&lt;/p&gt;
+&lt;p&gt;Let me know what you think about Hide vs Suspend for all-the-time blocks.&lt;/p&gt;
+&lt;h3&gt;Developer options turn off at activation&lt;/h3&gt;
+&lt;p&gt;Developer options (and therefore ADB) now turn off as soon as Beeswax is activated, instead of when you lock it, so there's no gap where they're on and you don't have to remember to turn them off. They add attack surface, so it's safer to have them off.&lt;/p&gt;
+&lt;p&gt;This is in 1.04, but since turning them off automatically could temporarily break some people's setups, I may replace it with a screen that strongly recommends turning them off (like the one GrapheneOS shows for OEM unlocking during setup).&lt;/p&gt;
+&lt;h3&gt;What's next&lt;/h3&gt;
+&lt;p&gt;I'm considering a Material 3 redesign to make the app prettier and as easy to use as possible, though I've been pleasantly surprised by how good the basic, older design looks.&lt;/p&gt;
+&lt;p&gt;I'm also considering support for Android 11. Beeswax currently needs Android 13 or newer. It's hard because I don't have a phone running Android 11 to test on, and I really don't recommend people running outdated versions of Android, since they no longer get security updates. Someone kindly offered to test it, and I may take them up on that offer.&lt;/p&gt;
+&lt;p&gt;Other ideas are timed blocks (block apps for a set amount of time) and more than one scheduled block. I'm going to look at &lt;a href="https://getcoldturkey.com/"&gt;Cold Turkey&lt;/a&gt;, a desktop app and website blocker, for inspiration. Cold Turkey Blocker has a lot of customization like that.&lt;/p&gt;
+&lt;p&gt;If you have any feature requests or thoughts, I'd be glad to consider them. You can &lt;a href="https://github.com/flourish-today/beeswax/issues"&gt;open an issue on GitHub&lt;/a&gt; or email flourish.today@protonmail.com.&lt;/p&gt;
+&lt;h3&gt;Looking back&lt;/h3&gt;
+&lt;p&gt;Overall, the app is maturing well, and I'm quite pleased with the foundation it's building on. I'm still really happy with the idea of blocking newly installed apps: you can keep using app stores and getting updates, while new apps can't be used to get around your blocks. Without that innovation, if I can call it that, Beeswax would be far less helpful and usable.&lt;/p&gt;
+&lt;h3&gt;Gratitude&lt;/h3&gt;
+&lt;p&gt;I'm grateful to the GrapheneOS developers and their &lt;a href="https://discuss.grapheneos.org/d/42598-odysseus-make-your-grapheneos-a-dumbphone/31"&gt;amazing community&lt;/a&gt; for getting me onto Android, on top of everything else they've done for phone security and privacy. On iOS, a similar (but less good) setup means factory resetting your phone and using a Mac, which is a pain in the butt.&lt;/p&gt;
+&lt;p&gt;I'm also grateful to the &lt;a href="https://jtechforums.org/t/beeswax-create-a-dumbphone-on-android/10535"&gt;JTech Forums&lt;/a&gt; for their support and welcoming community. Many of their ideas and suggestions became features.&lt;/p&gt;
+&lt;p&gt;With all the AI slop going around, it's hard to find places that welcome people sharing their apps, and understandably many communities have stopped allowing it. It's a hard problem, and there's no clear right answer. Beeswax is built with AI, and I hope it shows that AI-assisted software can be made carefully and be really useful.&lt;/p&gt;
+&lt;h3&gt;Download&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://github.com/flourish-today/beeswax/releases/tag/v1.04"&gt;Beeswax 1.04 on GitHub&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://forgejo.sungrazing-parrotfish.ts.net/flourish-today/Beeswax/releases/tag/v1.04"&gt;Beeswax 1.04 on Forgejo&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;</description>
+    </item>
+  </channel>
+</rss>

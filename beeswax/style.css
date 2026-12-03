@@ -84,7 +84,20 @@ section { padding: 84px 0; scroll-margin-top: 76px; }
 .brand { display: inline-flex; align-items: center; gap: 10px; font: 700 1.5rem/1 var(--display); color: var(--ink); text-decoration: none; letter-spacing: -0.01em; }
 .brand svg { width: 40px; height: 40px; }
 .top .brand { min-height: 44px; }
-.acts { display: flex; gap: 12px; margin-left: auto; }
+.acts { display: flex; align-items: center; gap: 12px; margin-left: auto; }
+/* The blog button: a sky blue sticker (the logo's circle) beside the green Source one */
+.btn-sky { background: #A6C8E4; white-space: nowrap; }
+.top .btn-sky { min-height: 48px; } /* as tall as Source, whose icon makes it 48px */
+.btn-sky:hover { background: #BDD6EC; }
+.btn-sky:active { background: #8FB8DA; }
+@media (max-width: 440px) { .top .nav .wide-only { display: none; } }
+/* Small phones: a little less room around the top bar's buttons so both fit */
+@media (max-width: 389px) {
+  .top .wrap, .top .acts { gap: 8px; }
+  .top .btn-sm { padding-left: 10px; padding-right: 10px; }
+}
+/* The smallest phones have room only for the logo and Source; the footer still links the blog */
+@media (max-width: 359px) { .top .nav { display: none; } }
 
 /* Hero */
 .hero { position: relative; overflow: hidden; padding: 56px 0 24px; }
@@ -317,7 +330,7 @@ footer a.xmr-label:hover { color: var(--ink); text-decoration: underline; text-d
 .page { padding: 60px 0 16px; }
 .page-head { position: relative; text-align: center; }
 .page h1 { font-weight: 700; font-size: clamp(2.6rem, 6.6vw, 4.1rem); line-height: 1.04; letter-spacing: -0.02em; }
-.page-head .lead { margin-top: 18px; }
+.page-head .lead { margin-top: 18px; position: relative; }
 .page-mark { display: block; width: 84px; height: 84px; margin: 0 auto 22px; }
 .part { position: relative; padding-top: 76px; }
 .page-head + .part { padding-top: 44px; }
@@ -394,8 +407,11 @@ footer a.xmr-label:hover { color: var(--ink); text-decoration: underline; text-d
 .page .flight { top: var(--y, 0px); }
 .page .flight.b-l { right: calc(50% + min(var(--dx), 50% - 215px)); }
 .page .flight.b-r { left: calc(50% + min(var(--dx), 50% - 215px)); }
+/* Wide bees keep their full --dx so they stay clear of the cards, and show only where the margin fits them */
 .page .flight.wide { display: none; }
-@media (min-width: 1200px) { .page .flight.wide { display: block; } }
+.page .flight.wide.b-l { right: calc(50% + var(--dx)); }
+.page .flight.wide.b-r { left: calc(50% + var(--dx)); }
+@media (min-width: 1280px) { .page .flight.wide { display: block; } }
 
 @media (max-width: 720px) {
   .page { padding-top: 48px; }
@@ -408,7 +424,10 @@ footer a.xmr-label:hover { color: var(--ink); text-decoration: underline; text-d
   .opt-h .ic { width: 48px; height: 48px; }
   .cols { grid-template-columns: 1fr; gap: 20px; }
   .contents { gap: 0 22px; }
+}
+/* Up to here a bee beside a heading would be pulled onto it, so bees sit above their heading at the edge */
+@media (max-width: 900px) {
   .page .flight.b-l { right: auto; left: 3%; top: var(--ym, 0px); }
   .page .flight.b-r { left: auto; right: 3%; top: var(--ym, 0px); }
+  .page .cloud.nm { display: none; }
 }
-@media (max-width: 720px) { .page .cloud.nm { display: none; } }
