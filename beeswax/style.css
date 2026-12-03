@@ -199,7 +199,7 @@ main > .hero { z-index: 2; }
 .stats b { display: flex; align-items: center; height: 72px; font: 700 4.2rem/1 var(--display); color: var(--ink); }
 .stats b svg { width: 64px; height: 64px; }
 .stats span { display: block; margin-top: 10px; font: 600 1.05rem/1.3 var(--display); color: #1E3517; }
-.faq summary { cursor: pointer; list-style: none; display: flex; justify-content: space-between; align-items: center; gap: 18px; font: 600 1.18rem/1.35 var(--display); color: var(--ink); }
+.faq summary, .sheet summary { cursor: pointer; list-style: none; display: flex; justify-content: space-between; align-items: center; gap: 18px; font: 600 1.18rem/1.35 var(--display); color: var(--ink); }
 summary::-webkit-details-marker { display: none; }
 .plus { flex: none; width: 34px; height: 34px; border-radius: 50%; background: #99D27F; border: 2px solid var(--ink); display: grid; place-items: center; }
 .plus::before { content: "+"; font: 700 1.3rem/1 var(--display); color: var(--ink); margin-top: -2px; }
@@ -368,6 +368,7 @@ footer a.xmr-label:hover { color: var(--ink); text-decoration: underline; text-d
 .sheet td:first-child { color: var(--ink); width: 31%; }
 .sheet td:nth-child(2) { width: 33%; }
 .sheet td code { overflow-wrap: normal; }
+.sheet details[open] > summary { margin-bottom: 18px; }
 .sheet blockquote { margin: 0; padding: 2px 0 2px 20px; border-left: 4px solid #D3DAE2; }
 .sheet p + blockquote { margin-top: 10px; }
 /* A short exchange shown as chat bubbles: the question on the left, the answer on the right */
