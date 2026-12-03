@@ -2,6 +2,13 @@
 // _routes.json sends only /-/ here; everything else is a static file.
 const ANALYTICS = "https://forgejo.sungrazing-parrotfish.ts.net";
 const PASSED_ON = ["content-type", "user-agent", "accept-language", "x-umami-cache"];
+// Big cloud providers, where most bots that run a real browser live. Consumer VPNs aren't listed, so
+// their users still count as people. By network number: Google, Amazon, Microsoft, DigitalOcean, Hetzner,
+// OVH, Linode, Oracle, Vultr, Alibaba, Tencent, Scaleway, Contabo.
+const CLOUD_NETWORKS = new Set([
+  15169, 396982, 19527, 16509, 14618, 8075, 14061, 24940, 213230, 16276, 63949, 31898, 20473, 45102, 37963,
+  132203, 12876, 51167,
+]);
 
 export default {
   async fetch(request, env) {
@@ -24,8 +31,13 @@ export default {
     // Umami would otherwise see Cloudflare's address instead of the visitor's.
     headers.set("x-visitor-ip", request.headers.get("cf-connecting-ip") ?? "");
 
+    // Tags show in Umami's filters; "contains" finds a tag even when a visit has both.
+    const tags = [];
+    if (optedOut) tags.push("Opted out");
+    if (CLOUD_NETWORKS.has(request.cf?.asn)) tags.push("Cloud server");
+
     let body = request.method === "POST" ? request.body : null;
-    if (optedOut && url.pathname === "/-/ux" && request.method === "POST") body = await tagged(request);
+    if (tags.length && url.pathname === "/-/ux" && request.method === "POST") body = await tagged(request, tags.join(", "));
 
     const upstream = await fetch(ANALYTICS + url.pathname + url.search, { method: request.method, headers, body });
     const response = new Headers();
@@ -37,9 +49,8 @@ export default {
   },
 };
 
-// Marks an opted-out visitor's page views, so the dashboard can show how many there are.
-async function tagged(request) {
+async function tagged(request, tag) {
   const event = await request.json().catch(() => null);
-  if (event?.payload) event.payload.tag = "Opted out";
+  if (event?.payload) event.payload.tag = tag;
   return JSON.stringify(event);
 }
