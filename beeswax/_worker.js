@@ -2,12 +2,13 @@
 // _routes.json sends only /-/ here; everything else is a static file.
 const ANALYTICS = "https://forgejo.sungrazing-parrotfish.ts.net";
 const PASSED_ON = ["content-type", "user-agent", "accept-language", "x-umami-cache"];
-// Big cloud providers, where most bots that run a real browser live. Consumer VPNs aren't listed, so
-// their users still count as people. By network number: Google, Amazon, Microsoft, DigitalOcean, Hetzner,
-// OVH, Linode, Oracle, Vultr, Alibaba, Tencent, Scaleway, Contabo.
-const CLOUD_NETWORKS = new Set([
-  15169, 396982, 19527, 16509, 14618, 8075, 14061, 24940, 213230, 16276, 63949, 31898, 20473, 45102, 37963,
-  132203, 12876, 51167,
+// Big cloud providers, where most bots that run a real browser live, by network number. VPN and Nym
+// servers rent from some of them too, so the tag names the company and says nothing about being a bot.
+const CLOUD_NETWORKS = new Map([
+  [15169, "Google"], [396982, "Google"], [19527, "Google"], [16509, "Amazon"], [14618, "Amazon"],
+  [8075, "Microsoft"], [14061, "DigitalOcean"], [24940, "Hetzner"], [213230, "Hetzner"], [16276, "OVH"],
+  [63949, "Linode"], [31898, "Oracle"], [20473, "Vultr"], [45102, "Alibaba"], [37963, "Alibaba"],
+  [132203, "Tencent"], [12876, "Scaleway"], [51167, "Contabo"],
 ]);
 
 export default {
@@ -34,7 +35,8 @@ export default {
     // Tags show in Umami's filters; "contains" finds a tag even when a visit has both.
     const tags = [];
     if (optedOut) tags.push("Opted out");
-    if (CLOUD_NETWORKS.has(request.cf?.asn)) tags.push("Cloud server");
+    const cloud = CLOUD_NETWORKS.get(request.cf?.asn);
+    if (cloud) tags.push(`Cloud server: ${cloud}`);
 
     let body = request.method === "POST" ? request.body : null;
     if (tags.length && url.pathname === "/-/ux" && request.method === "POST") body = await tagged(request, tags.join(", "));
