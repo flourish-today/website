@@ -42,6 +42,7 @@ Bee stickers: everything looks like a die-cut sticker. Flat fills and dark ink o
 - Accents stay quiet and match the main page: honey link underlines, inline code on light grey, tables framed by the card (an ink rule under the header, hairlines between rows). Numbered steps are plain bold Fredoka numbers. A note is one round sticker icon (green tick, honey "!") on a pale grey panel.
 - Setup's three ways to connect ADB are three cards like the main page's features, each with a round honey icon.
 - Privacy lists its parts under the lede as quiet links, like the download card's.
+- `/license/` is the CC0 1.0 legal code word for word, so the footer's CC0 link stays on the site. Its i–vii and a–d lists are numbered by a small `<style>` in that page.
 - Monero: orange only in the symbol at the top. The address is the dark code box with a copy button, and Learn more is three columns.
 - The FAQ page is the main page's FAQ: every question a card that opens with the green "+". A link to a question opens it.
 - Bees and clouds are placed by hand in each page's markup, like the main page's, not at random. A bee sits beside a heading (`--dx` from the centre, `--y` from the top of its part); "wide" bees beside the cards keep their full distance from the centre and show only from 1280px, where the margin fits them. Up to 900px wide, bees sit above their heading at the edge, and clouds marked `nm` hide where they'd sit behind a heading. Nothing overlaps: bees stay off text, cards, clouds and each other. Density is about the main page's.
