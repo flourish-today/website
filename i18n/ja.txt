@@ -592,7 +592,7 @@ en: This is already happening. Your bank, the card network, and advertisers see,
 ja: これはもう起きています。銀行、カード会社、広告主は、あなたの取引を見て、保存し、共有しています。間違いもすれば買収もされうる生身の人間がそれを確認しています。AI はすべての買い物を分析し、あなたの友人、行く場所、好きなもの、デートの相手を予測します。あなたの友人よりもあなたのことをよく知っているのです。
 en: Do you give your best friend lists of all your purchases and where you made them?&nbsp;
 ja: 親友に、すべての買い物とその場所のリストを渡しますか？
-en: Should companies who's only focus is making money off you know more about you than your best friend?
+en: Should companies whose only focus is making money off you know more about you than your best friend?
 ja: あなたからお金を稼ぐことしか考えていない企業が、親友よりもあなたのことを知っているべきでしょうか？
 en: Monero is secure, confidential, and decentralized. No data breaches, no censorship. It's just money: always the same (fungible) and always available.
 ja: Monero は安全で、秘匿性が高く、分散型です。データ漏洩も検閲もありません。ただのお金です。いつも同じ価値（代替可能）で、いつでも使えます。
@@ -690,9 +690,5 @@ en: Language
 ja: 言語
 en: Human-written
 ja: 人間が執筆
-en: Translated by AI
-ja: AI による翻訳
-en: Translated by AI from English.
-ja: このページは英語から AI で翻訳されています。
-en: Read the English original
-ja: 英語の原文を読む
+en: Translated
+ja: 翻訳

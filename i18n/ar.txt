@@ -592,7 +592,7 @@ en: This is already happening. Your bank, the card network, and advertisers see,
 ar: هذا يحدث بالفعل. مصرفك وشبكة البطاقات والمعلنون يرون معاملاتك ويخزّنونها ويتشاركونها. بشر حقيقيون، يخطئون ويمكن إفسادهم، يراجعونها. والذكاء الاصطناعي يحلل كل عملية شراء ويتنبأ بمن هم أصدقاؤك، وأين تذهب، وما الذي تحبه، ومن تواعد. إنه يعرفك أكثر مما يعرفك أصدقاؤك.
 en: Do you give your best friend lists of all your purchases and where you made them?&nbsp;
 ar: هل تعطي أعز أصدقائك قوائم بكل مشترياتك وأماكن شرائها؟
-en: Should companies who's only focus is making money off you know more about you than your best friend?
+en: Should companies whose only focus is making money off you know more about you than your best friend?
 ar: هل ينبغي لشركات كل همّها جني المال منك أن تعرف عنك أكثر مما يعرفه أعز أصدقائك؟
 en: Monero is secure, confidential, and decentralized. No data breaches, no censorship. It's just money: always the same (fungible) and always available.
 ar: Monero آمنة وسرية ولا مركزية. لا تسريبات بيانات، ولا رقابة. إنها مجرد نقود: كل وحدة منها مثل الأخرى (قابلة للاستبدال) ومتاحة دائمًا.
@@ -690,9 +690,5 @@ en: Language
 ar: اللغة
 en: Human-written
 ar: كتبه إنسان
-en: Translated by AI
-ar: ترجمة بالذكاء الاصطناعي
-en: Translated by AI from English.
-ar: تُرجمت هذه الصفحة من الإنجليزية بالذكاء الاصطناعي.
-en: Read the English original
-ar: اقرأ النص الأصلي بالإنجليزية
+en: Translated
+ar: مترجم

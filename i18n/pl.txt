@@ -592,7 +592,7 @@ en: This is already happening. Your bank, the card network, and advertisers see,
 pl: To już się dzieje. Twój bank, operator kart i reklamodawcy widzą, przechowują i udostępniają twoje transakcje. Przeglądają je prawdziwi, omylni i przekupni ludzie. AI analizuje każdy zakup i przewiduje, kim są twoi przyjaciele, dokąd chodzisz, co lubisz i z kim się spotykasz. Zna cię lepiej niż twoi przyjaciele.
 en: Do you give your best friend lists of all your purchases and where you made them?&nbsp;
 pl: Czy dajesz najlepszemu przyjacielowi listy wszystkich swoich zakupów i miejsc, w których ich dokonałeś?
-en: Should companies who's only focus is making money off you know more about you than your best friend?
+en: Should companies whose only focus is making money off you know more about you than your best friend?
 pl: Czy firmy, którym zależy tylko na zarabianiu na tobie, powinny wiedzieć o tobie więcej niż twój najlepszy przyjaciel?
 en: Monero is secure, confidential, and decentralized. No data breaches, no censorship. It's just money: always the same (fungible) and always available.
 pl: Monero jest bezpieczne, poufne i zdecentralizowane. Żadnych wycieków danych, żadnej cenzury. To po prostu pieniądz: zawsze taki sam (zamienny) i zawsze dostępny.
@@ -690,9 +690,5 @@ en: Language
 pl: Język
 en: Human-written
 pl: Napisane przez człowieka
-en: Translated by AI
-pl: Przetłumaczone przez AI
-en: Translated by AI from English.
-pl: Przetłumaczone przez AI z angielskiego.
-en: Read the English original
-pl: Przeczytaj angielski oryginał
+en: Translated
+pl: Przetłumaczone

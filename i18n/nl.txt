@@ -592,7 +592,7 @@ en: This is already happening. Your bank, the card network, and advertisers see,
 nl: Dat gebeurt al. Je bank, het kaartnetwerk en adverteerders zien, bewaren en delen je transacties. Echte, feilbare, omkoopbare mensen bekijken ze. AI analyseert elke aankoop en voorspelt wie je vrienden zijn, waar je heen gaat, wat je leuk vindt en met wie je date. Het kent je beter dan je vrienden.
 en: Do you give your best friend lists of all your purchases and where you made them?&nbsp;
 nl: Geef jij je beste vriend lijsten van al je aankopen en waar je ze deed?&nbsp;
-en: Should companies who's only focus is making money off you know more about you than your best friend?
+en: Should companies whose only focus is making money off you know more about you than your best friend?
 nl: Moeten bedrijven die alleen maar aan je willen verdienen meer over je weten dan je beste vriend?
 en: Monero is secure, confidential, and decentralized. No data breaches, no censorship. It's just money: always the same (fungible) and always available.
 nl: Monero is veilig, vertrouwelijk en gedecentraliseerd. Geen datalekken, geen censuur. Het is gewoon geld: altijd hetzelfde (fungibel) en altijd beschikbaar.
@@ -690,9 +690,5 @@ en: Language
 nl: Taal
 en: Human-written
 nl: Door een mens geschreven
-en: Translated by AI
-nl: Vertaald door AI
-en: Translated by AI from English.
-nl: Vertaald door AI uit het Engels.
-en: Read the English original
-nl: Lees het Engelse origineel
+en: Translated
+nl: Vertaald

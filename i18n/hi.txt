@@ -592,7 +592,7 @@ en: This is already happening. Your bank, the card network, and advertisers see,
 hi: यह पहले से हो रहा है। आपका बैंक, कार्ड नेटवर्क और विज्ञापनदाता आपके लेनदेन देखते हैं, स्टोर करते हैं और शेयर करते हैं। असली इंसान, जो ग़लती कर सकते हैं और भ्रष्ट हो सकते हैं, उनकी समीक्षा करते हैं। AI हर ख़रीदारी का विश्लेषण करता है और अंदाज़ा लगाता है कि आपके दोस्त कौन हैं, आप कहां जाते हैं, आपको क्या पसंद है, और आप किसे डेट कर रहे हैं। वह आपको आपके दोस्तों से बेहतर जानता है।
 en: Do you give your best friend lists of all your purchases and where you made them?&nbsp;
 hi: क्या आप अपने सबसे अच्छे दोस्त को अपनी सारी ख़रीदारी और उनकी जगहों की सूची देते हैं?&nbsp;
-en: Should companies who's only focus is making money off you know more about you than your best friend?
+en: Should companies whose only focus is making money off you know more about you than your best friend?
 hi: क्या उन कंपनियों को, जिनका एकमात्र मक़सद आपसे पैसा कमाना है, आपके बारे में आपके सबसे अच्छे दोस्त से ज़्यादा पता होना चाहिए?
 en: Monero is secure, confidential, and decentralized. No data breaches, no censorship. It's just money: always the same (fungible) and always available.
 hi: Monero सुरक्षित, गोपनीय और विकेंद्रीकृत है। कोई डेटा लीक नहीं, कोई सेंसरशिप नहीं। यह बस पैसा है: हमेशा एक जैसा (फ़ंजिबल) और हमेशा उपलब्ध।
@@ -690,9 +690,5 @@ en: Language
 hi: भाषा
 en: Human-written
 hi: इंसान का लिखा
-en: Translated by AI
-hi: AI से अनुवादित
-en: Translated by AI from English.
-hi: यह पेज AI से अंग्रेज़ी से अनुवाद किया गया है।
-en: Read the English original
-hi: अंग्रेज़ी में मूल पढ़ें
+en: Translated
+hi: अनुवादित

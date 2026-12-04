@@ -437,11 +437,11 @@ footer a.xmr-label:hover { color: var(--ink); text-decoration: underline; text-d
   .page .cloud.nm { display: none; }
 }
 
-/* Language menu: a round globe in the top bar that opens a list of the site's languages */
+/* Language menu: a quiet globe in the top bar (a circle shows behind it only on hover or when open) */
 .langs { position: relative; }
-.langs summary { list-style: none; display: grid; place-items: center; width: 48px; height: 48px; border: 2px solid var(--ink); border-radius: 50%; background: var(--white); color: var(--ink); cursor: pointer; }
+.langs summary { list-style: none; display: grid; place-items: center; width: 48px; height: 48px; border-radius: 50%; color: var(--text); cursor: pointer; }
 .langs summary::-webkit-details-marker { display: none; }
-.langs summary:hover, .langs[open] summary { background: var(--sky-pale); }
+.langs summary:hover, .langs[open] summary { background: var(--sky-pale); color: var(--ink); }
 .langs summary:focus-visible { border-radius: 50%; }
 .langs summary svg { width: 24px; height: 24px; }
 .lang-menu { position: absolute; right: 0; top: calc(100% + 10px); z-index: 11; width: max-content; min-width: 200px; max-height: calc(100vh - 100px); overflow-y: auto; padding: 10px; border-radius: 16px; }
@@ -459,11 +459,6 @@ footer a.xmr-label:hover { color: var(--ink); text-decoration: underline; text-d
   .langs { position: static; }
   .lang-menu { right: 16px; top: calc(100% + 8px); }
 }
-
-/* Translated pages: a slim line under the top bar saying so, with the way back to English */
-.mt-note { display: flex; align-items: center; justify-content: center; gap: 8px; padding: 9px 16px; background: var(--white); border-bottom: 2px solid var(--ink); font-size: 0.95rem; line-height: 1.4; text-align: center; }
-.mt-note svg { width: 20px; height: 20px; flex: none; color: var(--ink); }
-.mt-note a { white-space: nowrap; }
 
 /* Fredoka has no Polish letters with marks (ą, ę, ś…): Polish headings use the system's font, so no word mixes two */
 :root:lang(pl) { --display: ui-rounded, system-ui, sans-serif; }

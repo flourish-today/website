@@ -592,7 +592,7 @@ en: This is already happening. Your bank, the card network, and advertisers see,
 zh-hant: 這件事已經在發生了。你的銀行、信用卡組織和廣告商會看到、保存並分享你的交易。真實的、會犯錯、也可能被收買的人會檢視這些交易。AI 會分析每一筆消費，推測你的朋友是誰、你去了哪裡、你喜歡什麼，以及你在和誰約會。它比你的朋友更了解你。
 en: Do you give your best friend lists of all your purchases and where you made them?&nbsp;
 zh-hant: 你會把所有消費和消費地點的清單交給你最好的朋友嗎？
-en: Should companies who's only focus is making money off you know more about you than your best friend?
+en: Should companies whose only focus is making money off you know more about you than your best friend?
 zh-hant: 一心只想從你身上賺錢的公司，應該比你最好的朋友更了解你嗎？
 en: Monero is secure, confidential, and decentralized. No data breaches, no censorship. It's just money: always the same (fungible) and always available.
 zh-hant: Monero 安全、保密且去中心化。沒有資料外洩，沒有審查。它就是錢：每一枚都一樣（可替代），而且隨時可用。
@@ -690,9 +690,5 @@ en: Language
 zh-hant: 語言
 en: Human-written
 zh-hant: 真人撰寫
-en: Translated by AI
-zh-hant: AI 翻譯
-en: Translated by AI from English.
-zh-hant: 本頁由 AI 從英文翻譯。
-en: Read the English original
-zh-hant: 閱讀英文原文
+en: Translated
+zh-hant: 翻譯

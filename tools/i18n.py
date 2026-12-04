@@ -51,8 +51,7 @@ PAGES = [
 ]
 PAGE_PATHS = {path for _, path in PAGES if path}
 # Text that only appears on translated pages, so it's never found in the English ones.
-NOTE, READ_ENGLISH = "Translated by AI from English.", "Read the English original"
-UI = ["Language", "Human-written", "Translated by AI", NOTE, READ_ENGLISH]
+UI = ["Language", "Human-written", "Translated"]
 
 VOID = {"area", "base", "br", "col", "embed", "hr", "img", "input", "link", "meta", "source", "track", "wbr"}
 SKIP = {"script", "style", "svg", "pre", "code", "template", "head"}
@@ -277,7 +276,7 @@ def menu(path, current, t):
     others = "".join(link(c, tag, name, f"/{c}{path}") for c, tag, name, _, _ in LANGUAGES)
     return (f'<details class="langs"><summary aria-label="{t("Language")}" title="{t("Language")}">{GLOBE}</summary>'
             f'<div class="lang-menu card"><p>{HUMAN}{t("Human-written")}</p><ul>{link("en", "en", "English", path)}</ul>'
-            f'<p>{ROBOT}{t("Translated by AI")}</p><ul translate="no">{others}</ul></div></details>')
+            f'<p>{ROBOT}{t("Translated")}</p><ul translate="no">{others}</ul></div></details>')
 
 
 def alternates(path):
@@ -339,11 +338,7 @@ def translate(page, path, code, tag, direction, pairs, missing, bad):
     page = page.replace('<html lang="en">', f'<html lang="{tag}"' + (' dir="rtl"' if direction == "rtl" else "") + ">", 1)
     page = localize_links(page, path, code)
     t = lambda s: html.escape(pairs.get(s) or s)
-    page = with_blocks(page, path, code, t)
-    if path:
-        note = (f'<div class="mt-note">{ROBOT}<p>{t(NOTE)} <a href="{path}" hreflang="en" lang="en">{t(READ_ENGLISH)}</a></p></div>\n')
-        page = re.sub(r'(<header class="top">.*?</header>\n)', lambda m: m.group(1) + note, page, count=1, flags=re.S)
-    return page
+    return with_blocks(page, path, code, t)
 
 
 def worker_block():
