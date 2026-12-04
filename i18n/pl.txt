@@ -522,38 +522,16 @@ pl: Za każdym razem, gdy ekran Beeswax się otwiera lub zmienia
 # /privacy-policy/
 en: What this website records about visits, where it goes and how long it's kept.
 pl: Co ta strona zapisuje o wizytach, dokąd to trafia i jak długo jest przechowywane.
-en: Last updated: December 2, 2026
-pl: Ostatnia aktualizacja: 2 grudnia 2026
-en: This is about this website. The Beeswax app collects nothing and shares nothing. See <a href="/privacy/">Privacy and security</a> for the app.
-pl: Ta polityka dotyczy tej strony. Aplikacja Beeswax niczego nie zbiera i niczego nie udostępnia. O aplikacji przeczytasz w <a href="/privacy/">Prywatność i bezpieczeństwo</a>.
-en: If your browser has Global Privacy Control (GPC) or Do Not Track (DNT) turned on, your visit is never replayed and your clicks and scrolling aren't recorded.
-pl: Jeśli twoja przeglądarka ma włączone Global Privacy Control (GPC) albo Do Not Track (DNT), twoja wizyta nigdy nie jest odtwarzana, a twoje kliknięcia i przewijanie nie są zapisywane.
 en: What's recorded
 pl: Co jest zapisywane
-en: Which pages you visit, which site sent you here, and when.
-pl: Które strony odwiedzasz, która strona cię tu skierowała i kiedy.
 en: Your browser (like Chrome), system (like Windows), type of device, screen size and language.
 pl: Twoja przeglądarka (np. Chrome), system (np. Windows), rodzaj urządzenia, rozmiar ekranu i język.
-en: Your rough location (country, region and city), worked out from your IP address.
-pl: Twoja przybliżona lokalizacja (kraj, region i miasto), ustalona na podstawie adresu IP.
 en: Where you click and how far you scroll, only shown mixed with everyone else's.
 pl: Gdzie klikasz i jak daleko przewijasz, pokazywane tylko razem z danymi wszystkich innych.
-en: For about 1 in 5 visits, a replay of your visit: your mouse, scrolling and clicks. Anything you type is hidden.
-pl: W mniej więcej 1 na 5 wizyt nagranie twojej wizyty: mysz, przewijanie i kliknięcia. Wszystko, co wpisujesz, jest ukryte.
 en: What isn't recorded
 pl: Czego się nie zapisuje
-en: Your IP address. It's only used to work out your rough location, to tell which cloud hosting company it belongs to, if any (where most bots run), and to recognise repeat visits for up to a month.
-pl: Twojego adresu IP. Służy tylko do ustalenia przybliżonej lokalizacji, do sprawdzenia, do której firmy hostingu w chmurze należy, jeśli do jakiejś (tam działa większość botów), i do rozpoznawania powtórnych wizyt przez maksymalnie miesiąc.
-en: No cookies.
-pl: Żadnych plików cookie.
 en: Where it goes
 pl: Dokąd to trafia
-en: To Umami, open source analytics on a private server. No analytics company gets it. Cloudflare, which hosts this site, passes it along.
-pl: Do Umami, narzędzia analitycznego o otwartym kodzie, na prywatnym serwerze. Żadna firma analityczna nie dostaje tych danych. Przekazuje je Cloudflare, który hostuje tę stronę.
-en: How long it's kept
-pl: Jak długo jest przechowywane
-en: Replays and clicks for 30 days. Everything else for 1 year or less.
-pl: Nagrania i kliknięcia przez 30 dni. Wszystko inne przez rok lub krócej.
 
 # /monero/
 en: Donate with Monero – Beeswax
@@ -698,3 +676,55 @@ pl: <svg aria-hidden="true"><use href="#doc"/></svg>Polityka prywatności strony
 # /privacy-policy/
 en: Website privacy policy – Beeswax
 pl: Polityka prywatności strony – Beeswax
+
+# /privacy-policy/
+en: Last updated: December 4, 2026
+pl: Ostatnia aktualizacja: 4 grudnia 2026
+en: This policy is about this website. The Beeswax app does not collect or share any personal data and does not connect to the internet at all. See <a href="/privacy/">Privacy and security</a>.
+pl: Ta polityka dotyczy tej strony. Aplikacja Beeswax nie zbiera ani nie udostępnia żadnych danych osobowych i w ogóle nie łączy się z internetem. Zobacz <a href="/privacy/">Prywatność i bezpieczeństwo</a>.
+en: The goal of the website's analytics is to see how people use the website so that I can improve it, while visitors stay fairly anonymous, and to protect what's collected by never sharing it and deleting it regularly.
+pl: Celem analityki strony jest zobaczyć, jak ludzie z niej korzystają, żebym mógł ją ulepszać, przy czym odwiedzający pozostają w dużej mierze anonimowi, oraz chronić zebrane dane, nigdy ich nie udostępniając i regularnie je usuwając.
+en: Like a restaurant owner watching how the waiters and customers move through the line, without knowing who any of the customers are.
+pl: Jak właściciel restauracji, który patrzy, jak kelnerzy i klienci przesuwają się w kolejce, nie wiedząc, kim są klienci.
+en: If your browser has Global Privacy Control (GPC) turned on, replays of your visit and your clicks and scrolling are kept for 3 days instead of 7. GPC asks websites not to sell, share your data, or use it for advertising. This website never does those to any user's data. The shorter storage time is an extra protection.
+pl: Jeśli twoja przeglądarka ma włączone Global Privacy Control (GPC), nagrania twojej wizyty oraz twoje kliknięcia i przewijanie są przechowywane 3 dni zamiast 7. GPC prosi strony, by nie sprzedawały ani nie udostępniały twoich danych i nie używały ich do reklam. Ta strona nie robi niczego z tego z niczyimi danymi. Krótszy czas przechowywania to dodatkowa ochrona.
+en: A replay of your visit: your mouse, scrolling and clicks.
+pl: Nagranie twojej wizyty: mysz, przewijanie i kliknięcia.
+en: Which pages you visit, your referrer, and when.
+pl: Które strony odwiedzasz, skąd przychodzisz i kiedy.
+en: Whether your browser looks like it's run by a program, such as a scraper, rather than a person. Your browser checks this itself and sends only the answer.
+pl: Czy twoja przeglądarka wygląda na sterowaną przez program, na przykład scraper, a nie przez człowieka. Twoja przeglądarka sprawdza to sama i wysyła tylko odpowiedź.
+en: Your country, and whether your IP address belongs to a big cloud company such as Google or Amazon, where most bots run. Both are worked out from your IP address.
+pl: Twój kraj oraz to, czy twój adres IP należy do dużej firmy chmurowej, takiej jak Google czy Amazon, gdzie działa większość botów. Oba ustala się na podstawie twojego adresu IP.
+en: Your IP address. It's only used to work out your country and whether it belongs to a big cloud company. To recognise repeat visits for up to a month, it's hashed irreversibly.
+pl: Twój adres IP. Służy tylko do ustalenia kraju i tego, czy należy do dużej firmy chmurowej. Aby rozpoznawać powtórne wizyty przez maksymalnie miesiąc, jest nieodwracalnie haszowany.
+en: Anything you type.
+pl: Niczego, co wpisujesz.
+en: Your name, email or any account.
+pl: Twojego imienia, adresu e-mail ani żadnego konta.
+en: Your city, region or internet provider.
+pl: Twojego miasta, regionu ani dostawcy internetu.
+en: What you do on other websites. This website loads nothing from other companies, so nothing follows you.
+pl: Tego, co robisz na innych stronach. Ta strona nie ładuje niczego od innych firm, więc nic za tobą nie podąża.
+en: Cookies or anything else stored in your browser to track you. If you opt out of tracking, a note is saved in your browser to respect that.
+pl: Plików cookie ani niczego innego zapisywanego w przeglądarce, by cię śledzić. Jeśli wyłączysz analitykę, w przeglądarce zapisuje się notatka, żeby to uszanować.
+en: To Umami, open source analytics on a private server. No analytics company gets it, and it's never sold or shared. Cloudflare, which hosts this site, is an intermediary.
+pl: Do Umami, narzędzia analitycznego o otwartym kodzie, na prywatnym serwerze. Żadna firma analityczna nie dostaje tych danych i nigdy nie są one sprzedawane ani udostępniane. Cloudflare, który hostuje tę stronę, jest pośrednikiem.
+en: How long it's kept (maximum)
+pl: Jak długo jest przechowywane (najdłużej)
+en: Replays, clicks and scrolling for 7 days, or 3 days with GPC turned on.
+pl: Nagrania, kliknięcia i przewijanie przez 7 dni lub 3 dni z włączonym GPC.
+en: The exact link that sent you here and any search terms in page addresses for 30 days.
+pl: Dokładny link, z którego tu trafiłeś, i wyszukiwane hasła w adresach stron przez 30 dni.
+en: Everything else, like which pages were visited, from which country and with which browser, for 1 year or less.
+pl: Wszystko inne, na przykład które strony odwiedzono, z jakiego kraju i w jakiej przeglądarce, przez najwyżej 1 rok.
+en: Turn analytics off
+pl: Wyłączanie analityki
+en: Turn off analytics for this website in this browser. If you have JavaScript turned off, analytics are already turned off.
+pl: Wyłącz analitykę tej strony w tej przeglądarce. Jeśli JavaScript jest wyłączony, analityka już jest wyłączona.
+en: Turn off analytics in this browser
+pl: Wyłącz analitykę w tej przeglądarce
+en: Turn analytics back on
+pl: Włącz analitykę z powrotem
+en: Analytics is off in this browser.
+pl: Analityka jest wyłączona w tej przeglądarce.

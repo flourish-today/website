@@ -237,7 +237,7 @@ details[open] > summary .plus { transform: rotate(45deg); }
 .copy.ok .idle { display: none; }
 .copy.ok .done { display: block; }
 .copy.ok { background: #93C77E; }
-.copy[hidden] { display: none; }
+.copy[hidden], .btn[hidden] { display: none; }
 .verify pre { user-select: all; -webkit-user-select: all; cursor: text; margin: 0; padding-right: 64px !important; text-align: left; background: #1D2229; color: #EEF1F5; padding: 20px 24px; font: 500 0.82rem/1.75 var(--mono); white-space: pre-wrap; overflow-wrap: anywhere; }
 .comb-c { left: 4%; top: 60px; width: 120px; height: 106px; transform: rotate(-10deg); }
 .comb-d { right: 4%; top: 64px; width: 120px; height: 106px; transform: rotate(10deg); }

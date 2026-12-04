@@ -43,3 +43,24 @@ if (langs) {
   addEventListener('click', (e) => { if (langs.open && !langs.contains(e.target)) langs.open = false; });
   addEventListener('keydown', (e) => { if (e.key === 'Escape' && langs.open) { langs.open = false; langs.querySelector('summary').focus(); } });
 }
+
+// The privacy policy's button switches analytics off in this browser, with Umami's own setting
+const optout = document.getElementById('optout');
+if (optout) {
+  const key = 'umami.disabled';
+  // The page holds both wordings, so each language's page shows its own
+  const [turnOff, turnOn] = optout.children;
+  const state = document.getElementById('optout-state');
+  const show = () => {
+    const off = Boolean(localStorage.getItem(key));
+    turnOff.hidden = off;
+    turnOn.hidden = !off;
+    state.hidden = !off;
+  };
+  optout.hidden = false;
+  optout.addEventListener('click', () => {
+    if (localStorage.getItem(key)) localStorage.removeItem(key); else localStorage.setItem(key, '1');
+    show();
+  });
+  show();
+}

@@ -522,38 +522,16 @@ nl: Telkens als het scherm van Beeswax opent of verandert
 # /privacy-policy/
 en: What this website records about visits, where it goes and how long it's kept.
 nl: Wat deze website over bezoeken vastlegt, waar dat naartoe gaat en hoe lang het wordt bewaard.
-en: Last updated: December 2, 2026
-nl: Laatst bijgewerkt: 2 december 2026
-en: This is about this website. The Beeswax app collects nothing and shares nothing. See <a href="/privacy/">Privacy and security</a> for the app.
-nl: Dit gaat over deze website. De Beeswax-app verzamelt niets en deelt niets. Zie <a href="/privacy/">Privacy en beveiliging</a> voor de app.
-en: If your browser has Global Privacy Control (GPC) or Do Not Track (DNT) turned on, your visit is never replayed and your clicks and scrolling aren't recorded.
-nl: Als Global Privacy Control (GPC) of Do Not Track (DNT) aan staat in je browser, wordt je bezoek nooit opnieuw afgespeeld en worden je klikken en scrollen niet vastgelegd.
 en: What's recorded
 nl: Wat wordt vastgelegd
-en: Which pages you visit, which site sent you here, and when.
-nl: Welke pagina's je bezoekt, welke site je hierheen stuurde, en wanneer.
 en: Your browser (like Chrome), system (like Windows), type of device, screen size and language.
 nl: Je browser (zoals Chrome), systeem (zoals Windows), type apparaat, schermgrootte en taal.
-en: Your rough location (country, region and city), worked out from your IP address.
-nl: Je globale locatie (land, regio en stad), afgeleid van je IP-adres.
 en: Where you click and how far you scroll, only shown mixed with everyone else's.
 nl: Waar je klikt en hoe ver je scrolt, alleen getoond samen met die van alle anderen.
-en: For about 1 in 5 visits, a replay of your visit: your mouse, scrolling and clicks. Anything you type is hidden.
-nl: Bij ongeveer 1 op de 5 bezoeken een opname van je bezoek: je muis, scrollen en klikken. Alles wat je typt, wordt verborgen.
 en: What isn't recorded
 nl: Wat niet wordt vastgelegd
-en: Your IP address. It's only used to work out your rough location, to tell which cloud hosting company it belongs to, if any (where most bots run), and to recognise repeat visits for up to a month.
-nl: Je IP-adres. Dat wordt alleen gebruikt om je globale locatie af te leiden, om te zien bij welk cloudhostingbedrijf het hoort, als dat zo is (daar draaien de meeste bots), en om herhaalde bezoeken tot een maand lang te herkennen.
-en: No cookies.
-nl: Geen cookies.
 en: Where it goes
 nl: Waar het naartoe gaat
-en: To Umami, open source analytics on a private server. No analytics company gets it. Cloudflare, which hosts this site, passes it along.
-nl: Naar Umami, open source analytics op een privéserver. Geen enkel analyticsbedrijf krijgt deze gegevens. Cloudflare, dat deze site host, geeft ze door.
-en: How long it's kept
-nl: Hoe lang het wordt bewaard
-en: Replays and clicks for 30 days. Everything else for 1 year or less.
-nl: Opnames en klikken 30 dagen. Al het andere 1 jaar of korter.
 
 # /monero/
 en: Donate with Monero – Beeswax
@@ -698,3 +676,55 @@ nl: <svg aria-hidden="true"><use href="#doc"/></svg>Privacybeleid van de website
 # /privacy-policy/
 en: Website privacy policy – Beeswax
 nl: Privacybeleid van de website – Beeswax
+
+# /privacy-policy/
+en: Last updated: December 4, 2026
+nl: Laatst bijgewerkt: 4 december 2026
+en: This policy is about this website. The Beeswax app does not collect or share any personal data and does not connect to the internet at all. See <a href="/privacy/">Privacy and security</a>.
+nl: Dit beleid gaat over deze website. De Beeswax-app verzamelt of deelt geen persoonsgegevens en maakt helemaal geen verbinding met internet. Zie <a href="/privacy/">Privacy en beveiliging</a>.
+en: The goal of the website's analytics is to see how people use the website so that I can improve it, while visitors stay fairly anonymous, and to protect what's collected by never sharing it and deleting it regularly.
+nl: Het doel van de analytics van de website is te zien hoe mensen de website gebruiken, zodat ik die kan verbeteren, terwijl bezoekers vrij anoniem blijven, en wat er verzameld wordt te beschermen door het nooit te delen en regelmatig te wissen.
+en: Like a restaurant owner watching how the waiters and customers move through the line, without knowing who any of the customers are.
+nl: Zoals een restauranteigenaar die kijkt hoe obers en klanten door de rij bewegen, zonder te weten wie de klanten zijn.
+en: If your browser has Global Privacy Control (GPC) turned on, replays of your visit and your clicks and scrolling are kept for 3 days instead of 7. GPC asks websites not to sell, share your data, or use it for advertising. This website never does those to any user's data. The shorter storage time is an extra protection.
+nl: Als Global Privacy Control (GPC) in je browser aanstaat, worden opnames van je bezoek en je klikken en scrollen 3 dagen bewaard in plaats van 7. GPC vraagt websites je gegevens niet te verkopen, niet te delen en niet voor advertenties te gebruiken. Deze website doet dat met niemands gegevens. De kortere bewaartijd is een extra bescherming.
+en: A replay of your visit: your mouse, scrolling and clicks.
+nl: Een opname van je bezoek: je muis, scrollen en klikken.
+en: Which pages you visit, your referrer, and when.
+nl: Welke pagina's je bezoekt, waar je vandaan komt en wanneer.
+en: Whether your browser looks like it's run by a program, such as a scraper, rather than a person. Your browser checks this itself and sends only the answer.
+nl: Of je browser eruitziet alsof hij door een programma wordt bestuurd, zoals een scraper, in plaats van door een mens. Je browser controleert dit zelf en stuurt alleen het antwoord.
+en: Your country, and whether your IP address belongs to a big cloud company such as Google or Amazon, where most bots run. Both are worked out from your IP address.
+nl: Je land, en of je IP-adres van een groot cloudbedrijf zoals Google of Amazon is, waar de meeste bots draaien. Beide worden afgeleid uit je IP-adres.
+en: Your IP address. It's only used to work out your country and whether it belongs to a big cloud company. To recognise repeat visits for up to a month, it's hashed irreversibly.
+nl: Je IP-adres. Het wordt alleen gebruikt om je land af te leiden en of het van een groot cloudbedrijf is. Om herhaalde bezoeken tot een maand lang te herkennen, wordt het onomkeerbaar gehasht.
+en: Anything you type.
+nl: Alles wat je typt.
+en: Your name, email or any account.
+nl: Je naam, e-mailadres of een account.
+en: Your city, region or internet provider.
+nl: Je stad, regio of internetprovider.
+en: What you do on other websites. This website loads nothing from other companies, so nothing follows you.
+nl: Wat je op andere websites doet. Deze website laadt niets van andere bedrijven, dus niets volgt je.
+en: Cookies or anything else stored in your browser to track you. If you opt out of tracking, a note is saved in your browser to respect that.
+nl: Cookies of iets anders dat in je browser wordt opgeslagen om je te volgen. Als je analytics uitzet, wordt er in je browser een notitie opgeslagen om dat te respecteren.
+en: To Umami, open source analytics on a private server. No analytics company gets it, and it's never sold or shared. Cloudflare, which hosts this site, is an intermediary.
+nl: Naar Umami, open source analytics op een privéserver. Geen enkel analyticsbedrijf krijgt deze gegevens, en ze worden nooit verkocht of gedeeld. Cloudflare, dat deze site host, is een tussenpersoon.
+en: How long it's kept (maximum)
+nl: Hoe lang het wordt bewaard (hoogstens)
+en: Replays, clicks and scrolling for 7 days, or 3 days with GPC turned on.
+nl: Opnames, klikken en scrollen 7 dagen, of 3 dagen met GPC aan.
+en: The exact link that sent you here and any search terms in page addresses for 30 days.
+nl: De precieze link die je hierheen bracht en zoektermen in pagina-adressen 30 dagen.
+en: Everything else, like which pages were visited, from which country and with which browser, for 1 year or less.
+nl: Al het andere, zoals welke pagina's bezocht zijn, vanuit welk land en met welke browser, 1 jaar of korter.
+en: Turn analytics off
+nl: Analytics uitzetten
+en: Turn off analytics for this website in this browser. If you have JavaScript turned off, analytics are already turned off.
+nl: Zet analytics voor deze website in deze browser uit. Als JavaScript uitstaat, staat analytics al uit.
+en: Turn off analytics in this browser
+nl: Analytics uitzetten in deze browser
+en: Turn analytics back on
+nl: Analytics weer aanzetten
+en: Analytics is off in this browser.
+nl: Analytics staat uit in deze browser.

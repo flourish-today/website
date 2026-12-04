@@ -522,38 +522,16 @@ hi: जब भी Beeswax की स्क्रीन खुलती या �
 # /privacy-policy/
 en: What this website records about visits, where it goes and how long it's kept.
 hi: यह वेबसाइट विज़िट के बारे में क्या रिकॉर्ड करती है, वह जानकारी कहां जाती है और कितने समय तक रखी जाती है।
-en: Last updated: December 2, 2026
-hi: आख़िरी अपडेट: 2 दिसंबर 2026
-en: This is about this website. The Beeswax app collects nothing and shares nothing. See <a href="/privacy/">Privacy and security</a> for the app.
-hi: यह इस वेबसाइट के बारे में है। Beeswax ऐप कुछ भी इकट्ठा या शेयर नहीं करता। ऐप के लिए <a href="/privacy/">निजता और सुरक्षा</a> देखें।
-en: If your browser has Global Privacy Control (GPC) or Do Not Track (DNT) turned on, your visit is never replayed and your clicks and scrolling aren't recorded.
-hi: अगर आपके ब्राउज़र में Global Privacy Control (GPC) या Do Not Track (DNT) चालू है, तो आपकी विज़िट कभी रीप्ले नहीं होती और आपके क्लिक और स्क्रॉल रिकॉर्ड नहीं होते।
 en: What's recorded
 hi: क्या रिकॉर्ड होता है
-en: Which pages you visit, which site sent you here, and when.
-hi: आप कौन-से पेज देखते हैं, किस साइट से यहां आए, और कब।
 en: Your browser (like Chrome), system (like Windows), type of device, screen size and language.
 hi: आपका ब्राउज़र (जैसे Chrome), सिस्टम (जैसे Windows), डिवाइस का प्रकार, स्क्रीन का साइज़ और भाषा।
-en: Your rough location (country, region and city), worked out from your IP address.
-hi: आपकी अंदाज़न लोकेशन (देश, इलाका और शहर), जो आपके IP पते से निकाली जाती है।
 en: Where you click and how far you scroll, only shown mixed with everyone else's.
 hi: आप कहां क्लिक करते हैं और कितना स्क्रॉल करते हैं, जो सिर्फ़ बाकी सबके डेटा के साथ मिलाकर दिखाया जाता है।
-en: For about 1 in 5 visits, a replay of your visit: your mouse, scrolling and clicks. Anything you type is hidden.
-hi: लगभग हर 5 में से 1 विज़िट का रीप्ले: आपका माउस, स्क्रॉल और क्लिक। आप जो भी टाइप करते हैं, वह छिपा रहता है।
 en: What isn't recorded
 hi: क्या रिकॉर्ड नहीं होता
-en: Your IP address. It's only used to work out your rough location, to tell which cloud hosting company it belongs to, if any (where most bots run), and to recognise repeat visits for up to a month.
-hi: आपका IP पता। इसका इस्तेमाल सिर्फ़ आपकी अंदाज़न लोकेशन निकालने, यह पता करने कि वह किस क्लाउड होस्टिंग कंपनी का है, अगर किसी का है (जहां ज़्यादातर बॉट चलते हैं), और एक महीने तक दोबारा आने वाली विज़िट पहचानने के लिए होता है।
-en: No cookies.
-hi: कोई कुकी नहीं।
 en: Where it goes
 hi: जानकारी कहां जाती है
-en: To Umami, open source analytics on a private server. No analytics company gets it. Cloudflare, which hosts this site, passes it along.
-hi: Umami को, जो एक प्राइवेट सर्वर पर चलने वाला ओपन सोर्स एनालिटिक्स है। किसी एनालिटिक्स कंपनी को यह जानकारी नहीं मिलती। इस साइट को होस्ट करने वाली Cloudflare इसे आगे भेजती है।
-en: How long it's kept
-hi: कितने समय तक रखी जाती है
-en: Replays and clicks for 30 days. Everything else for 1 year or less.
-hi: रीप्ले और क्लिक 30 दिन तक। बाकी सब कुछ 1 साल या उससे कम।
 
 # /monero/
 en: Donate with Monero – Beeswax
@@ -698,3 +676,55 @@ hi: <svg aria-hidden="true"><use href="#doc"/></svg>वेबसाइट प्
 # /privacy-policy/
 en: Website privacy policy – Beeswax
 hi: वेबसाइट प्राइवेसी पॉलिसी – Beeswax
+
+# /privacy-policy/
+en: Last updated: December 4, 2026
+hi: आख़िरी अपडेट: 4 दिसंबर 2026
+en: This policy is about this website. The Beeswax app does not collect or share any personal data and does not connect to the internet at all. See <a href="/privacy/">Privacy and security</a>.
+hi: यह नीति इस वेबसाइट के बारे में है। Beeswax ऐप कोई भी निजी डेटा न इकट्ठा करता है, न शेयर करता है, और इंटरनेट से बिल्कुल नहीं जुड़ता। देखें <a href="/privacy/">निजता और सुरक्षा</a>।
+en: The goal of the website's analytics is to see how people use the website so that I can improve it, while visitors stay fairly anonymous, and to protect what's collected by never sharing it and deleting it regularly.
+hi: वेबसाइट के एनालिटिक्स का मकसद यह देखना है कि लोग वेबसाइट को कैसे इस्तेमाल करते हैं, ताकि मैं इसे बेहतर बना सकूँ, जबकि विज़िटर काफ़ी हद तक गुमनाम रहें, और जो इकट्ठा होता है उसे कभी शेयर न करके और नियमित रूप से मिटाकर सुरक्षित रखना है।
+en: Like a restaurant owner watching how the waiters and customers move through the line, without knowing who any of the customers are.
+hi: जैसे कोई रेस्टोरेंट मालिक देखता है कि वेटर और ग्राहक कतार में कैसे आगे बढ़ते हैं, बिना यह जाने कि कोई भी ग्राहक कौन है।
+en: If your browser has Global Privacy Control (GPC) turned on, replays of your visit and your clicks and scrolling are kept for 3 days instead of 7. GPC asks websites not to sell, share your data, or use it for advertising. This website never does those to any user's data. The shorter storage time is an extra protection.
+hi: अगर आपके ब्राउज़र में Global Privacy Control (GPC) चालू है, तो आपकी विज़िट के रीप्ले और आपके क्लिक और स्क्रॉल 7 की जगह 3 दिन रखे जाते हैं। GPC वेबसाइटों से कहता है कि वे आपका डेटा न बेचें, न शेयर करें और विज्ञापन के लिए इस्तेमाल न करें। यह वेबसाइट किसी के भी डेटा के साथ ऐसा कुछ नहीं करती। कम समय तक रखना एक अतिरिक्त सुरक्षा है।
+en: A replay of your visit: your mouse, scrolling and clicks.
+hi: आपकी विज़िट का रीप्ले: आपका माउस, स्क्रॉल और क्लिक।
+en: Which pages you visit, your referrer, and when.
+hi: आप कौन-से पेज देखते हैं, आप कहाँ से आए, और कब।
+en: Whether your browser looks like it's run by a program, such as a scraper, rather than a person. Your browser checks this itself and sends only the answer.
+hi: क्या आपका ब्राउज़र किसी इंसान की जगह किसी प्रोग्राम, जैसे स्क्रेपर, से चलता हुआ लगता है। यह जाँच आपका ब्राउज़र ख़ुद करता है और सिर्फ़ जवाब भेजता है।
+en: Your country, and whether your IP address belongs to a big cloud company such as Google or Amazon, where most bots run. Both are worked out from your IP address.
+hi: आपका देश, और क्या आपका IP पता Google या Amazon जैसी किसी बड़ी क्लाउड कंपनी का है, जहाँ ज़्यादातर बॉट चलते हैं। दोनों आपके IP पते से निकाले जाते हैं।
+en: Your IP address. It's only used to work out your country and whether it belongs to a big cloud company. To recognise repeat visits for up to a month, it's hashed irreversibly.
+hi: आपका IP पता। इसका इस्तेमाल सिर्फ़ आपका देश और यह पता करने के लिए होता है कि यह किसी बड़ी क्लाउड कंपनी का है या नहीं। एक महीने तक दोबारा आने वाली विज़िट पहचानने के लिए इसे ऐसे हैश किया जाता है कि वापस न बदला जा सके।
+en: Anything you type.
+hi: आप जो भी टाइप करते हैं।
+en: Your name, email or any account.
+hi: आपका नाम, ईमेल या कोई अकाउंट।
+en: Your city, region or internet provider.
+hi: आपका शहर, इलाका या इंटरनेट प्रोवाइडर।
+en: What you do on other websites. This website loads nothing from other companies, so nothing follows you.
+hi: आप दूसरी वेबसाइटों पर क्या करते हैं। यह वेबसाइट दूसरी कंपनियों से कुछ भी लोड नहीं करती, इसलिए कुछ भी आपका पीछा नहीं करता।
+en: Cookies or anything else stored in your browser to track you. If you opt out of tracking, a note is saved in your browser to respect that.
+hi: आपको ट्रैक करने के लिए कुकी या ब्राउज़र में रखी कोई और चीज़। अगर आप एनालिटिक्स बंद करते हैं, तो उसका पालन करने के लिए आपके ब्राउज़र में एक नोट सेव होता है।
+en: To Umami, open source analytics on a private server. No analytics company gets it, and it's never sold or shared. Cloudflare, which hosts this site, is an intermediary.
+hi: Umami को, जो एक प्राइवेट सर्वर पर चलने वाला ओपन सोर्स एनालिटिक्स है। किसी एनालिटिक्स कंपनी को यह जानकारी नहीं मिलती, और इसे कभी बेचा या शेयर नहीं किया जाता। इस साइट को होस्ट करने वाली Cloudflare बीच की कड़ी है।
+en: How long it's kept (maximum)
+hi: कितने समय तक रखा जाता है (ज़्यादा से ज़्यादा)
+en: Replays, clicks and scrolling for 7 days, or 3 days with GPC turned on.
+hi: रीप्ले, क्लिक और स्क्रॉल 7 दिन, या GPC चालू होने पर 3 दिन।
+en: The exact link that sent you here and any search terms in page addresses for 30 days.
+hi: जिस सटीक लिंक से आप यहाँ आए और पेज पतों में खोज के शब्द 30 दिन।
+en: Everything else, like which pages were visited, from which country and with which browser, for 1 year or less.
+hi: बाकी सब, जैसे कौन-से पेज देखे गए, किस देश से और किस ब्राउज़र से, 1 साल या उससे कम।
+en: Turn analytics off
+hi: एनालिटिक्स बंद करें
+en: Turn off analytics for this website in this browser. If you have JavaScript turned off, analytics are already turned off.
+hi: इस ब्राउज़र में इस वेबसाइट के लिए एनालिटिक्स बंद करें। अगर आपका JavaScript बंद है, तो एनालिटिक्स पहले से बंद है।
+en: Turn off analytics in this browser
+hi: इस ब्राउज़र में एनालिटिक्स बंद करें
+en: Turn analytics back on
+hi: एनालिटिक्स फिर से चालू करें
+en: Analytics is off in this browser.
+hi: इस ब्राउज़र में एनालिटिक्स बंद है।

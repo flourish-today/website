@@ -522,38 +522,16 @@ ar: كلما فُتحت شاشة Beeswax أو تغيّرت
 # /privacy-policy/
 en: What this website records about visits, where it goes and how long it's kept.
 ar: ما يسجّله هذا الموقع عن الزيارات، وإلى أين تذهب، ومدة الاحتفاظ بها.
-en: Last updated: December 2, 2026
-ar: آخر تحديث: 2 ديسمبر 2026
-en: This is about this website. The Beeswax app collects nothing and shares nothing. See <a href="/privacy/">Privacy and security</a> for the app.
-ar: تخص هذه السياسة هذا الموقع. تطبيق Beeswax لا يجمع شيئًا ولا يشارك شيئًا. بالنسبة للتطبيق، راجع <a href="/privacy/">الخصوصية والأمان</a>.
-en: If your browser has Global Privacy Control (GPC) or Do Not Track (DNT) turned on, your visit is never replayed and your clicks and scrolling aren't recorded.
-ar: إذا كان Global Privacy Control (GPC) أو Do Not Track (DNT) مفعّلًا في متصفحك، فلن يُعاد تشغيل زيارتك أبدًا، ولن تُسجّل نقراتك ولا تمريرك.
 en: What's recorded
 ar: ما يُسجَّل
-en: Which pages you visit, which site sent you here, and when.
-ar: الصفحات التي تزورها، والموقع الذي أحالك إلى هنا، ووقت الزيارة.
 en: Your browser (like Chrome), system (like Windows), type of device, screen size and language.
 ar: متصفحك (مثل Chrome)، ونظامك (مثل Windows)، ونوع جهازك، وحجم شاشتك، ولغتك.
-en: Your rough location (country, region and city), worked out from your IP address.
-ar: موقعك التقريبي (الدولة والمنطقة والمدينة)، المستنتج من عنوان IP الخاص بك.
 en: Where you click and how far you scroll, only shown mixed with everyone else's.
 ar: أين تنقر وإلى أي حد تمرّر، ولا يُعرض ذلك إلا ممزوجًا ببيانات الجميع.
-en: For about 1 in 5 visits, a replay of your visit: your mouse, scrolling and clicks. Anything you type is hidden.
-ar: في نحو زيارة واحدة من كل 5 زيارات، تسجيل لزيارتك يمكن إعادة تشغيله: الفأرة والتمرير والنقرات. كل ما تكتبه يُخفى.
 en: What isn't recorded
 ar: ما لا يُسجَّل
-en: Your IP address. It's only used to work out your rough location, to tell which cloud hosting company it belongs to, if any (where most bots run), and to recognise repeat visits for up to a month.
-ar: عنوان IP الخاص بك. لا يُستخدم إلا لاستنتاج موقعك التقريبي، ولمعرفة شركة الاستضافة السحابية التي ينتمي إليها إن وُجدت (حيث تعمل معظم برامج الروبوت)، وللتعرّف على الزيارات المتكررة لمدة تصل إلى شهر.
-en: No cookies.
-ar: لا ملفات تعريف ارتباط (cookies).
 en: Where it goes
 ar: إلى أين تذهب
-en: To Umami, open source analytics on a private server. No analytics company gets it. Cloudflare, which hosts this site, passes it along.
-ar: إلى Umami، وهي أداة تحليلات مفتوحة المصدر على خادم خاص. لا تحصل عليها أي شركة تحليلات. وتمرّرها Cloudflare، التي تستضيف هذا الموقع.
-en: How long it's kept
-ar: مدة الاحتفاظ بها
-en: Replays and clicks for 30 days. Everything else for 1 year or less.
-ar: تسجيلات الزيارات والنقرات لمدة 30 يومًا. وكل ما عدا ذلك لمدة سنة واحدة أو أقل.
 
 # /monero/
 en: Donate with Monero – Beeswax
@@ -698,3 +676,55 @@ ar: <svg aria-hidden="true"><use href="#doc"/></svg>سياسة خصوصية ال
 # /privacy-policy/
 en: Website privacy policy – Beeswax
 ar: سياسة خصوصية الموقع – Beeswax
+
+# /privacy-policy/
+en: Last updated: December 4, 2026
+ar: آخر تحديث: 4 ديسمبر 2026
+en: This policy is about this website. The Beeswax app does not collect or share any personal data and does not connect to the internet at all. See <a href="/privacy/">Privacy and security</a>.
+ar: تتعلق هذه السياسة بهذا الموقع. تطبيق Beeswax لا يجمع أي بيانات شخصية ولا يشاركها، ولا يتصل بالإنترنت إطلاقًا. انظر <a href="/privacy/">الخصوصية والأمان</a>.
+en: The goal of the website's analytics is to see how people use the website so that I can improve it, while visitors stay fairly anonymous, and to protect what's collected by never sharing it and deleting it regularly.
+ar: الهدف من تحليلات الموقع هو معرفة كيف يستخدم الناس الموقع كي أحسّنه، مع بقاء الزوار مجهولين إلى حد كبير، وحماية ما يُجمع بعدم مشاركته أبدًا وحذفه بانتظام.
+en: Like a restaurant owner watching how the waiters and customers move through the line, without knowing who any of the customers are.
+ar: مثل صاحب مطعم يراقب كيف يتحرك النُدُل والزبائن في الطابور، دون أن يعرف من هو أي من الزبائن.
+en: If your browser has Global Privacy Control (GPC) turned on, replays of your visit and your clicks and scrolling are kept for 3 days instead of 7. GPC asks websites not to sell, share your data, or use it for advertising. This website never does those to any user's data. The shorter storage time is an extra protection.
+ar: إذا كان Global Privacy Control (GPC) مفعّلًا في متصفحك، فتُحفظ تسجيلات زيارتك ونقراتك وتمريرك 3 أيام بدلًا من 7. يطلب GPC من المواقع ألا تبيع بياناتك أو تشاركها أو تستخدمها للإعلانات. هذا الموقع لا يفعل أيًا من ذلك ببيانات أي أحد. مدة الحفظ الأقصر حماية إضافية.
+en: A replay of your visit: your mouse, scrolling and clicks.
+ar: تسجيل لزيارتك يمكن إعادة تشغيله: الفأرة والتمرير والنقرات.
+en: Which pages you visit, your referrer, and when.
+ar: الصفحات التي تزورها، ومن أين أتيت، ومتى.
+en: Whether your browser looks like it's run by a program, such as a scraper, rather than a person. Your browser checks this itself and sends only the answer.
+ar: هل يبدو أن متصفحك يديره برنامج، مثل أداة كشط، لا شخص. يتحقق متصفحك من ذلك بنفسه ويرسل الإجابة فقط.
+en: Your country, and whether your IP address belongs to a big cloud company such as Google or Amazon, where most bots run. Both are worked out from your IP address.
+ar: بلدك، وهل ينتمي عنوان IP الخاص بك إلى شركة سحابية كبيرة مثل Google أو Amazon، حيث تعمل معظم البوتات. يُستنتج كلاهما من عنوان IP الخاص بك.
+en: Your IP address. It's only used to work out your country and whether it belongs to a big cloud company. To recognise repeat visits for up to a month, it's hashed irreversibly.
+ar: عنوان IP الخاص بك. يُستخدم فقط لمعرفة بلدك وهل ينتمي إلى شركة سحابية كبيرة. وللتعرّف على الزيارات المتكررة لمدة شهر كحد أقصى، يُحوَّل إلى بصمة (hash) لا يمكن عكسها.
+en: Anything you type.
+ar: أي شيء تكتبه.
+en: Your name, email or any account.
+ar: اسمك أو بريدك الإلكتروني أو أي حساب.
+en: Your city, region or internet provider.
+ar: مدينتك أو منطقتك أو مزوّد الإنترنت الخاص بك.
+en: What you do on other websites. This website loads nothing from other companies, so nothing follows you.
+ar: ما تفعله على مواقع أخرى. هذا الموقع لا يحمّل أي شيء من شركات أخرى، فلا شيء يتبعك.
+en: Cookies or anything else stored in your browser to track you. If you opt out of tracking, a note is saved in your browser to respect that.
+ar: ملفات تعريف الارتباط أو أي شيء آخر يُحفظ في متصفحك لتتبعك. إذا أوقفت التحليلات، تُحفظ ملاحظة في متصفحك لاحترام ذلك.
+en: To Umami, open source analytics on a private server. No analytics company gets it, and it's never sold or shared. Cloudflare, which hosts this site, is an intermediary.
+ar: إلى Umami، وهي أداة تحليلات مفتوحة المصدر على خادم خاص. لا تحصل عليها أي شركة تحليلات، ولا تُباع أو تُشارك أبدًا. Cloudflare، التي تستضيف هذا الموقع، وسيط.
+en: How long it's kept (maximum)
+ar: مدة الحفظ (بحد أقصى)
+en: Replays, clicks and scrolling for 7 days, or 3 days with GPC turned on.
+ar: التسجيلات والنقرات والتمرير 7 أيام، أو 3 أيام مع تفعيل GPC.
+en: The exact link that sent you here and any search terms in page addresses for 30 days.
+ar: الرابط الدقيق الذي أوصلك إلى هنا وأي كلمات بحث في عناوين الصفحات 30 يومًا.
+en: Everything else, like which pages were visited, from which country and with which browser, for 1 year or less.
+ar: كل ما عدا ذلك، مثل الصفحات التي تمت زيارتها ومن أي بلد وبأي متصفح، سنة واحدة أو أقل.
+en: Turn analytics off
+ar: إيقاف التحليلات
+en: Turn off analytics for this website in this browser. If you have JavaScript turned off, analytics are already turned off.
+ar: أوقف تحليلات هذا الموقع في هذا المتصفح. إذا كان JavaScript متوقفًا لديك، فالتحليلات متوقفة أصلًا.
+en: Turn off analytics in this browser
+ar: إيقاف التحليلات في هذا المتصفح
+en: Turn analytics back on
+ar: إعادة تشغيل التحليلات
+en: Analytics is off in this browser.
+ar: التحليلات متوقفة في هذا المتصفح.

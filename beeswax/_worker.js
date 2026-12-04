@@ -3,7 +3,7 @@
 // pages and /-/ here; everything else is a static file.
 const ANALYTICS = "https://forgejo.sungrazing-parrotfish.ts.net";
 // sec-ch-ua is the brand Chromium browsers send, so Brave, Edge and Opera aren't all counted as Chrome.
-// sec-gpc and dnt (Global Privacy Control, Do Not Track) make Umami keep the visit's replays 14 days, not 30.
+// sec-gpc and dnt (Global Privacy Control, Do Not Track) make Umami keep the visit's replays 3 days, not 7.
 const PASSED_ON = ["content-type", "user-agent", "accept-language", "sec-ch-ua", "sec-gpc", "dnt", "x-umami-cache"];
 // Big cloud providers, where most bots that run a real browser live, by network number. VPN and Nym
 // servers rent from some of them too, so the tag names the company and says nothing about being a bot.

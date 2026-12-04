@@ -522,38 +522,16 @@ ja: Beeswax の画面を開いたり変化したりするたび
 # /privacy-policy/
 en: What this website records about visits, where it goes and how long it's kept.
 ja: このウェブサイトが訪問について記録する内容、その送り先、保存期間。
-en: Last updated: December 2, 2026
-ja: 最終更新：2026 年 12 月 2 日
-en: This is about this website. The Beeswax app collects nothing and shares nothing. See <a href="/privacy/">Privacy and security</a> for the app.
-ja: これはこのウェブサイトについての説明です。Beeswax アプリは何も収集せず、何も共有しません。アプリについては<a href="/privacy/">プライバシーとセキュリティ</a>をご覧ください。
-en: If your browser has Global Privacy Control (GPC) or Do Not Track (DNT) turned on, your visit is never replayed and your clicks and scrolling aren't recorded.
-ja: ブラウザで Global Privacy Control（GPC）または Do Not Track（DNT）がオンになっている場合、訪問のリプレイは行われず、クリックやスクロールも記録されません。
 en: What's recorded
 ja: 記録する内容
-en: Which pages you visit, which site sent you here, and when.
-ja: 訪問したページ、ここへ来る前のサイト、訪問日時。
 en: Your browser (like Chrome), system (like Windows), type of device, screen size and language.
 ja: ブラウザ（Chrome など）、システム（Windows など）、デバイスの種類、画面サイズ、言語。
-en: Your rough location (country, region and city), worked out from your IP address.
-ja: IP アドレスから割り出したおおよその位置（国、地域、都市）。
 en: Where you click and how far you scroll, only shown mixed with everyone else's.
 ja: クリックした場所とスクロールした範囲。他の全員のデータと混ぜた形でのみ表示されます。
-en: For about 1 in 5 visits, a replay of your visit: your mouse, scrolling and clicks. Anything you type is hidden.
-ja: 約 5 回に 1 回の訪問では、訪問のリプレイ：マウス、スクロール、クリック。入力した内容はすべて隠されます。
 en: What isn't recorded
 ja: 記録しない内容
-en: Your IP address. It's only used to work out your rough location, to tell which cloud hosting company it belongs to, if any (where most bots run), and to recognise repeat visits for up to a month.
-ja: IP アドレス。おおよその位置の割り出し、どのクラウド ホスティング会社のものか（該当する場合。ボットの大半はそこで動いています）の判別、1 か月以内の再訪問の識別にだけ使います。
-en: No cookies.
-ja: Cookie は使いません。
 en: Where it goes
 ja: 送り先
-en: To Umami, open source analytics on a private server. No analytics company gets it. Cloudflare, which hosts this site, passes it along.
-ja: プライベート サーバー上のオープンソースの分析ツール Umami に送られます。分析会社がこのデータを受け取ることはありません。このサイトをホストしている Cloudflare が中継します。
-en: How long it's kept
-ja: 保存期間
-en: Replays and clicks for 30 days. Everything else for 1 year or less.
-ja: リプレイとクリックは 30 日間。それ以外は 1 年以内です。
 
 # /monero/
 en: Donate with Monero – Beeswax
@@ -698,3 +676,55 @@ ja: <svg aria-hidden="true"><use href="#doc"/></svg>ウェブサイトのプラ�
 # /privacy-policy/
 en: Website privacy policy – Beeswax
 ja: ウェブサイトのプライバシー ポリシー – Beeswax
+
+# /privacy-policy/
+en: Last updated: December 4, 2026
+ja: 最終更新：2026 年 12 月 4 日
+en: This policy is about this website. The Beeswax app does not collect or share any personal data and does not connect to the internet at all. See <a href="/privacy/">Privacy and security</a>.
+ja: このポリシーはこのウェブサイトについてのものです。Beeswax アプリは個人データを一切収集・共有せず、インターネットにも一切接続しません。<a href="/privacy/">プライバシーとセキュリティ</a>をご覧ください。
+en: The goal of the website's analytics is to see how people use the website so that I can improve it, while visitors stay fairly anonymous, and to protect what's collected by never sharing it and deleting it regularly.
+ja: このサイトのアクセス解析の目的は、訪問者がほぼ匿名のまま、サイトがどう使われているかを見て改善することです。そして集めたデータは決して共有せず、定期的に削除して守ります。
+en: Like a restaurant owner watching how the waiters and customers move through the line, without knowing who any of the customers are.
+ja: レストランのオーナーが、客が誰なのかを知らないまま、店員と客が列をどう動くかを眺めるようなものです。
+en: If your browser has Global Privacy Control (GPC) turned on, replays of your visit and your clicks and scrolling are kept for 3 days instead of 7. GPC asks websites not to sell, share your data, or use it for advertising. This website never does those to any user's data. The shorter storage time is an extra protection.
+ja: ブラウザで Global Privacy Control (GPC) をオンにしている場合、訪問のリプレイとクリックやスクロールは 7 日ではなく 3 日間保存されます。GPC は、データを販売・共有したり広告に使ったりしないようサイトに求めるものです。このサイトは誰のデータに対してもそのようなことはしません。短い保存期間は追加の保護です。
+en: A replay of your visit: your mouse, scrolling and clicks.
+ja: 訪問のリプレイ：マウス、スクロール、クリック。
+en: Which pages you visit, your referrer, and when.
+ja: どのページを訪れたか、どこから来たか、いつか。
+en: Whether your browser looks like it's run by a program, such as a scraper, rather than a person. Your browser checks this itself and sends only the answer.
+ja: ブラウザが人ではなくスクレイパーなどのプログラムに操作されているように見えるかどうか。ブラウザ自身がこれを確認し、結果だけを送ります。
+en: Your country, and whether your IP address belongs to a big cloud company such as Google or Amazon, where most bots run. Both are worked out from your IP address.
+ja: 国と、IP アドレスが Google や Amazon など、ボットの大半が動いている大手クラウド企業のものかどうか。どちらも IP アドレスから割り出します。
+en: Your IP address. It's only used to work out your country and whether it belongs to a big cloud company. To recognise repeat visits for up to a month, it's hashed irreversibly.
+ja: IP アドレス。国と、大手クラウド企業のものかどうかを割り出すためだけに使います。最長 1 か月、再訪問を見分けるために、元に戻せない形でハッシュ化されます。
+en: Anything you type.
+ja: 入力した内容。
+en: Your name, email or any account.
+ja: 名前、メールアドレス、アカウント。
+en: Your city, region or internet provider.
+ja: 市区町村、地域、インターネット プロバイダー。
+en: What you do on other websites. This website loads nothing from other companies, so nothing follows you.
+ja: ほかのサイトでの行動。このサイトはほかの企業から何も読み込まないので、何もあなたを追いかけません。
+en: Cookies or anything else stored in your browser to track you. If you opt out of tracking, a note is saved in your browser to respect that.
+ja: あなたを追跡するための Cookie やブラウザに保存されるその他のもの。アクセス解析をオフにした場合は、それを守るためのメモがブラウザに保存されます。
+en: To Umami, open source analytics on a private server. No analytics company gets it, and it's never sold or shared. Cloudflare, which hosts this site, is an intermediary.
+ja: プライベート サーバー上のオープンソースの分析ツール Umami に送られます。分析会社がこのデータを受け取ることはなく、販売や共有も一切しません。このサイトをホストしている Cloudflare は中継役です。
+en: How long it's kept (maximum)
+ja: 保存期間（最長）
+en: Replays, clicks and scrolling for 7 days, or 3 days with GPC turned on.
+ja: リプレイ、クリック、スクロールは 7 日間、GPC がオンなら 3 日間。
+en: The exact link that sent you here and any search terms in page addresses for 30 days.
+ja: ここに来たときの正確なリンクと、ページのアドレスに含まれる検索語は 30 日間。
+en: Everything else, like which pages were visited, from which country and with which browser, for 1 year or less.
+ja: そのほか、どのページが、どの国から、どのブラウザで訪問されたかなどは 1 年以内。
+en: Turn analytics off
+ja: アクセス解析をオフにする
+en: Turn off analytics for this website in this browser. If you have JavaScript turned off, analytics are already turned off.
+ja: このブラウザで、このサイトのアクセス解析をオフにします。JavaScript をオフにしている場合、アクセス解析はすでにオフです。
+en: Turn off analytics in this browser
+ja: このブラウザでアクセス解析をオフにする
+en: Turn analytics back on
+ja: アクセス解析をオンに戻す
+en: Analytics is off in this browser.
+ja: このブラウザではアクセス解析がオフです。

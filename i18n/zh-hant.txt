@@ -522,38 +522,16 @@ zh-hant: 每次 Beeswax 的畫面開啟或變更時
 # /privacy-policy/
 en: What this website records about visits, where it goes and how long it's kept.
 zh-hant: 本網站會記錄哪些造訪資料、資料送往哪裡，以及保存多久。
-en: Last updated: December 2, 2026
-zh-hant: 最後更新：2026 年 12 月 2 日
-en: This is about this website. The Beeswax app collects nothing and shares nothing. See <a href="/privacy/">Privacy and security</a> for the app.
-zh-hant: 本政策適用於本網站。Beeswax 應用程式不會收集也不會分享任何資料。關於應用程式，請參閱<a href="/privacy/">隱私與安全性</a>。
-en: If your browser has Global Privacy Control (GPC) or Do Not Track (DNT) turned on, your visit is never replayed and your clicks and scrolling aren't recorded.
-zh-hant: 如果你的瀏覽器開啟了全球隱私控制（GPC）或「不要追蹤」（DNT），你的造訪永遠不會被重播，你的點擊和捲動也不會被記錄。
 en: What's recorded
 zh-hant: 會記錄的資料
-en: Which pages you visit, which site sent you here, and when.
-zh-hant: 你造訪了哪些頁面、從哪個網站來到這裡，以及造訪時間。
 en: Your browser (like Chrome), system (like Windows), type of device, screen size and language.
 zh-hant: 你的瀏覽器（例如 Chrome）、系統（例如 Windows）、裝置類型、螢幕大小和語言。
-en: Your rough location (country, region and city), worked out from your IP address.
-zh-hant: 你的大致位置（國家、地區和城市），由你的 IP 位址推算而來。
 en: Where you click and how far you scroll, only shown mixed with everyone else's.
 zh-hant: 你點擊的位置和捲動的距離，只會和其他所有人的資料混在一起顯示。
-en: For about 1 in 5 visits, a replay of your visit: your mouse, scrolling and clicks. Anything you type is hidden.
-zh-hant: 大約每 5 次造訪中有 1 次，會記錄你造訪的重播：你的滑鼠、捲動和點擊。你輸入的任何內容都會被隱藏。
 en: What isn't recorded
 zh-hant: 不會記錄的資料
-en: Your IP address. It's only used to work out your rough location, to tell which cloud hosting company it belongs to, if any (where most bots run), and to recognise repeat visits for up to a month.
-zh-hant: 你的 IP 位址。它只用來推算你的大致位置、判斷它屬於哪家雲端主機公司（如果有的話，大多數機器人都在那裡執行），以及辨識一個月內的重複造訪。
-en: No cookies.
-zh-hant: 不使用 Cookie。
 en: Where it goes
 zh-hant: 資料送往哪裡
-en: To Umami, open source analytics on a private server. No analytics company gets it. Cloudflare, which hosts this site, passes it along.
-zh-hant: 送到 Umami，這是一套在私人伺服器上執行的開放原始碼分析工具。沒有任何分析公司會取得這些資料。代管本網站的 Cloudflare 會負責轉送。
-en: How long it's kept
-zh-hant: 保存多久
-en: Replays and clicks for 30 days. Everything else for 1 year or less.
-zh-hant: 重播和點擊資料保存 30 天。其他資料保存 1 年以內。
 
 # /monero/
 en: Donate with Monero – Beeswax
@@ -698,3 +676,55 @@ zh-hant: <svg aria-hidden="true"><use href="#doc"/></svg>網站隱私權政策
 # /privacy-policy/
 en: Website privacy policy – Beeswax
 zh-hant: 網站隱私權政策 – Beeswax
+
+# /privacy-policy/
+en: Last updated: December 4, 2026
+zh-hant: 最後更新：2026 年 12 月 4 日
+en: This policy is about this website. The Beeswax app does not collect or share any personal data and does not connect to the internet at all. See <a href="/privacy/">Privacy and security</a>.
+zh-hant: 本政策是關於這個網站。Beeswax 應用程式不會收集或分享任何個人資料，也完全不會連上網路。請參閱<a href="/privacy/">隱私與安全性</a>。
+en: The goal of the website's analytics is to see how people use the website so that I can improve it, while visitors stay fairly anonymous, and to protect what's collected by never sharing it and deleting it regularly.
+zh-hant: 網站分析的目的是了解大家如何使用網站，好讓我改進它，同時讓訪客保持相當程度的匿名，並且保護收集到的資料：絕不分享，並定期刪除。
+en: Like a restaurant owner watching how the waiters and customers move through the line, without knowing who any of the customers are.
+zh-hant: 就像餐廳老闆看著服務生和客人在隊伍中如何移動，卻不知道任何一位客人是誰。
+en: If your browser has Global Privacy Control (GPC) turned on, replays of your visit and your clicks and scrolling are kept for 3 days instead of 7. GPC asks websites not to sell, share your data, or use it for advertising. This website never does those to any user's data. The shorter storage time is an extra protection.
+zh-hant: 如果你的瀏覽器開啟了 Global Privacy Control (GPC)，你造訪的重播以及你的點擊和捲動只會保存 3 天，而不是 7 天。GPC 要求網站不要出售或分享你的資料，也不要拿來投放廣告。本網站對任何人的資料都不會這樣做。較短的保存時間是額外的保護。
+en: A replay of your visit: your mouse, scrolling and clicks.
+zh-hant: 你造訪的重播：你的滑鼠、捲動和點擊。
+en: Which pages you visit, your referrer, and when.
+zh-hant: 你造訪了哪些頁面、從哪裡來，以及何時。
+en: Whether your browser looks like it's run by a program, such as a scraper, rather than a person. Your browser checks this itself and sends only the answer.
+zh-hant: 你的瀏覽器看起來是否由程式（例如爬蟲）而非真人操作。這由你的瀏覽器自行檢查，只送出結果。
+en: Your country, and whether your IP address belongs to a big cloud company such as Google or Amazon, where most bots run. Both are worked out from your IP address.
+zh-hant: 你的國家，以及你的 IP 位址是否屬於 Google 或 Amazon 等大型雲端公司（大多數機器人在那裡執行）。兩者都由你的 IP 位址推算而來。
+en: Your IP address. It's only used to work out your country and whether it belongs to a big cloud company. To recognise repeat visits for up to a month, it's hashed irreversibly.
+zh-hant: 你的 IP 位址。它只用來推算你的國家，以及它是否屬於大型雲端公司。為了在最多一個月內辨認重複造訪，它會被不可逆地雜湊。
+en: Anything you type.
+zh-hant: 你輸入的任何內容。
+en: Your name, email or any account.
+zh-hant: 你的姓名、電子郵件或任何帳號。
+en: Your city, region or internet provider.
+zh-hant: 你的城市、地區或網路服務供應商。
+en: What you do on other websites. This website loads nothing from other companies, so nothing follows you.
+zh-hant: 你在其他網站上做的事。本網站不會從其他公司載入任何東西，所以沒有東西會跟著你。
+en: Cookies or anything else stored in your browser to track you. If you opt out of tracking, a note is saved in your browser to respect that.
+zh-hant: 用來追蹤你的 Cookie 或其他存在瀏覽器裡的東西。如果你關閉分析，瀏覽器裡會存一則備註，以遵守你的選擇。
+en: To Umami, open source analytics on a private server. No analytics company gets it, and it's never sold or shared. Cloudflare, which hosts this site, is an intermediary.
+zh-hant: 送到 Umami，這是一套在私人伺服器上執行的開放原始碼分析工具。沒有任何分析公司會取得這些資料，也絕不會出售或分享。代管本網站的 Cloudflare 是中間轉送者。
+en: How long it's kept (maximum)
+zh-hant: 保存多久（最長）
+en: Replays, clicks and scrolling for 7 days, or 3 days with GPC turned on.
+zh-hant: 重播、點擊和捲動保存 7 天，開啟 GPC 則為 3 天。
+en: The exact link that sent you here and any search terms in page addresses for 30 days.
+zh-hant: 帶你來到這裡的確切連結，以及頁面網址中的搜尋字詞，保存 30 天。
+en: Everything else, like which pages were visited, from which country and with which browser, for 1 year or less.
+zh-hant: 其他一切，例如造訪了哪些頁面、來自哪個國家、使用哪種瀏覽器，保存 1 年以內。
+en: Turn analytics off
+zh-hant: 關閉分析
+en: Turn off analytics for this website in this browser. If you have JavaScript turned off, analytics are already turned off.
+zh-hant: 在這個瀏覽器中關閉本網站的分析。如果你關閉了 JavaScript，分析本來就不會執行。
+en: Turn off analytics in this browser
+zh-hant: 在這個瀏覽器中關閉分析
+en: Turn analytics back on
+zh-hant: 重新開啟分析
+en: Analytics is off in this browser.
+zh-hant: 這個瀏覽器已關閉分析。
