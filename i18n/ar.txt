@@ -728,3 +728,7 @@ en: Turn analytics back on
 ar: إعادة تشغيل التحليلات
 en: Analytics is off in this browser.
 ar: التحليلات متوقفة في هذا المتصفح.
+
+# /
+en: 1
+ar: =

@@ -81,8 +81,9 @@ def norm(s):
     return re.sub(r"\s+", " ", s).strip()
 
 
-def has_letters(s):
-    return any(unicodedata.category(c).startswith("L") for c in html.unescape(re.sub(r"<[^>]*>", "", s)))
+def has_words(s):
+    """Letters or a number: a number alone can need words in some languages (German "Eine", not "1")."""
+    return any(unicodedata.category(c)[0] in "LN" for c in html.unescape(re.sub(r"<[^>]*>", "", s)))
 
 
 class Node:
@@ -196,7 +197,7 @@ def units(source):
             if not m:
                 raise SystemExit(f"can't find {name}= in {tag_src}")
             out.append((node.start + m.start(1), node.start + m.end(1), norm(html.unescape(raw)), "attr"))
-    return [u for u in out if has_letters(u[2])]
+    return [u for u in out if has_words(u[2])]
 
 
 def load(code):

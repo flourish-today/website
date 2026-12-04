@@ -728,3 +728,7 @@ en: Turn analytics back on
 fr: Réactiver les statistiques
 en: Analytics is off in this browser.
 fr: Les statistiques sont désactivées dans ce navigateur.
+
+# /
+en: 1
+fr: =

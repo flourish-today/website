@@ -728,3 +728,7 @@ en: Turn analytics back on
 pl: Włącz analitykę z powrotem
 en: Analytics is off in this browser.
 pl: Analityka jest wyłączona w tej przeglądarce.
+
+# /
+en: 1
+pl: =

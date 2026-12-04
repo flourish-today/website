@@ -728,3 +728,7 @@ en: Turn analytics back on
 zh-hant: 重新開啟分析
 en: Analytics is off in this browser.
 zh-hant: 這個瀏覽器已關閉分析。
+
+# /
+en: 1
+zh-hant: =

@@ -728,3 +728,7 @@ en: Turn analytics back on
 hi: एनालिटिक्स फिर से चालू करें
 en: Analytics is off in this browser.
 hi: इस ब्राउज़र में एनालिटिक्स बंद है।
+
+# /
+en: 1
+hi: =

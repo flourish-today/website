@@ -728,3 +728,7 @@ en: Turn analytics back on
 ja: アクセス解析をオンに戻す
 en: Analytics is off in this browser.
 ja: このブラウザではアクセス解析がオフです。
+
+# /
+en: 1
+ja: =

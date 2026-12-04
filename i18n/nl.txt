@@ -728,3 +728,7 @@ en: Turn analytics back on
 nl: Analytics weer aanzetten
 en: Analytics is off in this browser.
 nl: Analytics staat uit in deze browser.
+
+# /
+en: 1
+nl: =
