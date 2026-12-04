@@ -92,7 +92,7 @@ section { padding: 84px 0; scroll-margin-top: 76px; }
 .top .btn-sky { min-height: 48px; } /* as tall as Source, whose icon makes it 48px */
 .btn-sky:hover { background: #BDD6EC; }
 .btn-sky:active { background: #8FB8DA; }
-@media (max-width: 440px) { .top .nav .wide-only { display: none; } }
+@media (max-width: 599px) { .top .nav .wide-only { display: none; } }
 /* Small phones: a little less room around the top bar's buttons so both fit */
 @media (max-width: 389px) {
   .top .wrap, .top .acts { gap: 8px; }
@@ -113,8 +113,13 @@ section { padding: 84px 0; scroll-margin-top: 76px; }
 .hero-pair figcaption { font: 600 1.1rem/1.25 var(--display); color: var(--ink); }
 .hero-to { width: 32px; height: 32px; flex: none; color: var(--ink); margin-bottom: 36px; }
 .hero h1 { font-weight: 700; font-size: clamp(3rem, 8.8vw, 6.6rem); line-height: 0.98; letter-spacing: -0.025em; }
+/* The outline is a ring of shadows, not a text stroke: browsers paint a stroke over the letters when they're selected,
+   which turned the words black on Android; shadows stay behind the fill. */
+.hero h1 .stick, .hero h1 .stick::selection { text-shadow: 0.0375em 0em 0 var(--ink), 0.0346em 0.0144em 0 var(--ink), 0.0265em 0.0265em 0 var(--ink), 0.0144em 0.0346em 0 var(--ink), 0em 0.0375em 0 var(--ink), -0.0144em 0.0346em 0 var(--ink), -0.0265em 0.0265em 0 var(--ink), -0.0346em 0.0144em 0 var(--ink), -0.0375em 0em 0 var(--ink), -0.0346em -0.0144em 0 var(--ink), -0.0265em -0.0265em 0 var(--ink), -0.0144em -0.0346em 0 var(--ink), 0em -0.0375em 0 var(--ink), 0.0144em -0.0346em 0 var(--ink), 0.0265em -0.0265em 0 var(--ink), 0.0346em -0.0144em 0 var(--ink); }
+.hero h1 .stick { color: var(--honey); }
+.hero h1 .stick::selection { color: var(--honey); background-color: Highlight; }
 .hero h1 .stick.green { color: #8FCB6E; }
-.hero h1 .stick { color: var(--honey); -webkit-text-stroke: 0.075em var(--ink); paint-order: stroke fill; -webkit-user-select: none; user-select: none; }
+.hero h1 .stick.green::selection { color: #8FCB6E; }
 .hero .lede { font-size: clamp(1.12rem, 2.2vw, 1.32rem); line-height: 1.55; max-width: 27em; margin: 28px 0 36px; }
 .deco { position: absolute; pointer-events: none; overflow: visible; }
 .hero .wrap { position: relative; z-index: 1; }
@@ -453,7 +458,7 @@ footer a.xmr-label:hover { color: var(--ink); text-decoration: underline; text-d
 .lang-menu a:hover { background: var(--sky-pale); }
 .lang-menu a[aria-current] { font-weight: 700; background: var(--honey-pale); }
 /* Phones: the Source button keeps only its GitHub icon (the text stays for screen readers), so the globe fits */
-@media (max-width: 480px) { .top .btn-light { font-size: 0; gap: 0; padding-left: 12px; padding-right: 12px; } }
+@media (max-width: 599px) { .top .btn-light { font-size: 0; gap: 0; padding-left: 12px; padding-right: 12px; } }
 /* Phones: the menu hangs from the top bar's edge, so it never runs off the screen */
 @media (max-width: 600px) {
   .langs { position: static; }
@@ -476,9 +481,16 @@ footer a.xmr-label:hover { color: var(--ink); text-decoration: underline; text-d
 /* Chinese and Japanese break between any two characters: keep each highlighted phrase in the headline whole */
 :lang(zh) .hero h1 .stick, :lang(ja) .hero h1 .stick { white-space: nowrap; }
 
-/* Translated pages: a slim line under the top bar saying so */
-.mt-note { display: flex; align-items: center; justify-content: center; gap: 8px; padding: 9px 16px; background: var(--white); border-bottom: 2px solid var(--ink); font-size: 0.95rem; line-height: 1.4; text-align: center; }
-.mt-note svg { width: 20px; height: 20px; flex: none; color: var(--ink); }
+/* Translated pages: a quiet robot and "Translated" beside the globe; where the top bar is full, a robot badge on the globe */
+.mt-note { display: inline-flex; align-items: center; gap: 6px; color: var(--text); font-size: 0.95rem; white-space: nowrap; }
+.mt-note svg { width: 20px; height: 20px; flex: none; }
+.langs summary { position: relative; }
+.mt-badge { display: none; }
+@media (max-width: 760px) {
+  .mt-note { display: none; }
+  .mt-badge { display: grid; place-items: center; position: absolute; right: 0; top: 0; width: 20px; height: 20px; border-radius: 50%; background: var(--white); color: var(--ink); }
+  .mt-badge svg { width: 14px; height: 14px; }
+}
 
 /* Right-to-left languages: the text and its lists mirror, the drawings stay where they are */
 .acts:dir(rtl) { margin-left: 0; margin-right: auto; }

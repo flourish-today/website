@@ -291,7 +291,8 @@ def menu(path, current, t):
         return f'<li><a href="{href}" hreflang="{tag}" lang="{tag}"{here}>{name}</a></li>'
 
     others = "".join(link(c, tag, name, f"/{c}{path}") for c, tag, name, _, _ in LANGUAGES)
-    return (f'<details class="langs"><summary aria-label="{t("Language")}" title="{t("Language")}">{GLOBE}</summary>'
+    badge = f'<span class="mt-badge">{ROBOT}</span>' if current != "en" else ""
+    return (f'<details class="langs"><summary aria-label="{t("Language")}" title="{t("Language")}">{GLOBE}{badge}</summary>'
             f'<div class="lang-menu card"><p>{HUMAN}{t("Human-written")}</p><ul>{link("en", "en", "English", path)}</ul>'
             f'<p>{ROBOT}{t("Translated")}</p><ul translate="no">{others}</ul></div></details>')
 
@@ -357,8 +358,8 @@ def translate(page, path, code, tag, direction, pairs, missing, bad):
     t = lambda s: html.escape(pairs.get(s) or s)
     page = with_blocks(page, path, code, t)
     if path:
-        note = f'<div class="mt-note">{ROBOT}<p>{t("Translated")}</p></div>\n'
-        page = re.sub(r'(<header class="top">.*?</header>\n)', lambda m: m.group(1) + note, page, count=1, flags=re.S)
+        note = f'<span class="mt-note">{ROBOT}<span>{t("Translated")}</span></span>'
+        page = page.replace('<details class="langs">', note + '<details class="langs">', 1)
     return page
 
 
