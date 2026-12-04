@@ -460,8 +460,18 @@ footer a.xmr-label:hover { color: var(--ink); text-decoration: underline; text-d
   .lang-menu { right: 16px; top: calc(100% + 8px); }
 }
 
-/* Fredoka has no Polish letters with marks (ą, ę, ś…): Polish headings use the system's font, so no word mixes two */
-:root:lang(pl) { --display: ui-rounded, system-ui, sans-serif; }
+/* Rounded heading fonts for the scripts Fredoka lacks, trimmed by tools/i18n.py to the characters each language uses.
+   Each loads only on its own language's pages. Polish replaces Fredoka entirely (it lacks ą, ę, ś…), so no word mixes two. */
+@font-face { font-family: "Display pl"; font-weight: 600 700; font-display: swap; src: url(/fonts/display-pl.woff2) format("woff2"); }
+@font-face { font-family: "Display hi"; font-weight: 600 700; font-display: swap; src: url(/fonts/display-hi.woff2) format("woff2"); }
+@font-face { font-family: "Display ar"; font-weight: 600 700; font-display: swap; src: url(/fonts/display-ar.woff2) format("woff2"); }
+@font-face { font-family: "Display ja"; font-weight: 600 700; font-display: swap; src: url(/fonts/display-ja.woff2) format("woff2"); }
+@font-face { font-family: "Display zh-hant"; font-weight: 400; font-display: swap; src: url(/fonts/display-zh-hant.woff2) format("woff2"); }
+:root:lang(pl) { --display: "Display pl", ui-rounded, system-ui, sans-serif; }
+:root:lang(hi) { --display: "Fredoka", "Display hi", ui-rounded, system-ui, sans-serif; }
+:root:lang(ar) { --display: "Fredoka", "Display ar", ui-rounded, system-ui, sans-serif; }
+:root:lang(ja) { --display: "Fredoka", "Display ja", ui-rounded, system-ui, sans-serif; }
+:root:lang(zh-Hant) { --display: "Fredoka", "Display zh-hant", ui-rounded, system-ui, sans-serif; }
 
 /* Chinese and Japanese break between any two characters: keep each highlighted phrase in the headline whole */
 :lang(zh) .hero h1 .stick, :lang(ja) .hero h1 .stick { white-space: nowrap; }

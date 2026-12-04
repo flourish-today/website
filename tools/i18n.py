@@ -11,9 +11,12 @@ replaces one block of text (a heading, a paragraph, a list item, a link) with it
 """
 import hashlib
 import html
+import json
 import re
 import sys
 import unicodedata
+import urllib.parse
+import urllib.request
 from collections import Counter
 from html.parser import HTMLParser
 from pathlib import Path
@@ -52,6 +55,20 @@ PAGES = [
 PAGE_PATHS = {path for _, path in PAGES if path}
 # Text that only appears on translated pages, so it's never found in the English ones.
 UI = ["Language", "Human-written", "Translated"]
+
+# Rounded heading fonts in Fredoka's style for the scripts it lacks, trimmed to the characters each language's
+# pages use. Fetched from Google Fonts when the text needs a character the kept file lacks; visitors never contact Google.
+# (family, weight of the file, replaces Fredoka entirely): Polish does, so a word never mixes two fonts.
+DISPLAY_FONTS = {
+    "pl": ("Baloo 2", 700, True),
+    "hi": ("Baloo 2", 700, False),
+    "ar": ("Baloo Bhaijaan 2", 700, False),
+    "ja": ("M PLUS Rounded 1c", 800, False),
+    "zh-hant": ("Huninn", 400, False),
+}
+FONTS_RECORD = ROOT / "i18n" / "fonts.json"
+# Google Fonts sends woff2 only to browsers it recognises
+BROWSER = "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0 Safari/537.36"
 
 VOID = {"area", "base", "br", "col", "embed", "hr", "img", "input", "link", "meta", "source", "track", "wbr"}
 SKIP = {"script", "style", "svg", "pre", "code", "template", "head"}
@@ -349,6 +366,43 @@ def worker_block():
             "// End of generated part.\n")
 
 
+def display_chars(code, whole):
+    """The characters a language's pages use that its heading font must draw."""
+    text = "".join(html.unescape(re.sub(r"<[^>]*>", "", t)) for t in load(code).values() if t)
+    return "".join(sorted({c for c in text if not c.isspace() and (whole or ord(c) > 0xFF)}))
+
+
+def fetch_font(family, weight, chars):
+    url = "https://fonts.googleapis.com/css2?" + urllib.parse.urlencode({"family": f"{family}:wght@{weight}", "text": chars})
+    get = lambda u: urllib.request.urlopen(urllib.request.Request(u, headers={"User-Agent": BROWSER}), timeout=30).read()
+    sources = re.findall(r"url\((https://fonts\.gstatic\.com/[^)]+)\)", get(url).decode())
+    if len(sources) != 1:
+        raise SystemExit(f"{family}: expected one font file from Google Fonts, got {len(sources)}")
+    data = get(sources[0])
+    if not data.startswith(b"wOF2"):
+        raise SystemExit(f"{family}: not a woff2 file")
+    return data
+
+
+def fonts(fetch):
+    """Keeps each heading font covering its language's text; returns what's out of date when not fetching."""
+    record = json.loads(FONTS_RECORD.read_text()) if FONTS_RECORD.exists() else {}
+    stale = []
+    for code, (family, weight, whole) in DISPLAY_FONTS.items():
+        need, path, kept = display_chars(code, whole), SITE / "fonts" / f"display-{code}.woff2", record.get(code, {})
+        if path.exists() and kept.get("family") == family and set(need) <= set(kept.get("chars", "")):
+            continue
+        if not fetch:
+            stale.append(f"{code}: heading font lacks characters the text uses (run build)")
+            continue
+        path.write_bytes(fetch_font(family, weight, need))
+        record[code] = {"family": family, "weight": weight, "chars": need}
+        print(f"fetched {family} for {code}: {path.stat().st_size} bytes")
+    if fetch:
+        FONTS_RECORD.write_text(json.dumps(record, ensure_ascii=False, indent=1, sort_keys=True) + "\n")
+    return stale
+
+
 def outputs():
     """Every file a build writes, with its content; and the problems found."""
     files, missing, bad = {}, {}, []
@@ -407,6 +461,7 @@ def main():
     problems = bad + [f"{code}: no translation for {en!r} ({path})" for code, need in missing.items() for en, path in need.items()]
     changed = [p for p, content in files.items() if not p.exists() or p.read_text() != content]
     if cmd == "check":
+        problems += fonts(fetch=False)
         if problems or changed:
             print("\n".join(problems + [f"out of date: {p.relative_to(ROOT)}" for p in changed]))
             raise SystemExit(1)
@@ -416,6 +471,7 @@ def main():
     for p in changed:
         p.parent.mkdir(parents=True, exist_ok=True)
         p.write_text(files[p])
+    fonts(fetch=True)
     print(f"{len(changed)} files written")
 
 
