@@ -40,8 +40,8 @@ strong { color: var(--ink); }
 code { font-family: var(--mono); font-size: 0.86em; background: var(--honey-pale); color: var(--ink); padding: 0.12em 0.4em; border-radius: 6px; overflow-wrap: anywhere; }
 .wrap { max-width: 1120px; margin: 0 auto; padding: 0 22px; }
 .narrow { max-width: 900px; }
-.skip { position: absolute; left: -999px; top: 8px; z-index: 20; background: var(--ink); color: #fff; padding: 12px 14px; border-radius: 10px; }
-.skip:focus { left: 12px; }
+.skip { position: absolute; inset-inline-start: -999px; top: 8px; z-index: 20; background: var(--ink); color: #fff; padding: 12px 14px; border-radius: 10px; }
+.skip:focus { inset-inline-start: 12px; }
 @media (prefers-reduced-motion: no-preference) { html { scroll-behavior: smooth; } }
 section { padding: 84px 0; scroll-margin-top: 76px; }
 #download { scroll-margin-top: 82px; }
@@ -494,9 +494,6 @@ footer a.xmr-label:hover { color: var(--ink); text-decoration: underline; text-d
   .mt-pill { display: flex; align-items: center; gap: 5px; font: 600 0.95rem/1 var(--display); }
   .mt-pill svg { width: 18px; height: 18px; }
   .top:has(.mt-pill) .nav .wide-only { display: none; }
-}
-/* The narrowest phones have room for the language code only */
-@media (max-width: 399px) { .mt-pill svg { display: none; } }
 }
 
 /* Right-to-left languages: the text and its lists mirror, the drawings stay where they are */
