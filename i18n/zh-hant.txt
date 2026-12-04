@@ -378,8 +378,6 @@ en: Tweet 2 (February 2026)
 zh-hant: 推文二（2026 年 2 月）
 en: MDM apps are still sandboxed and can only do what's allowed by specific device management apps. ADB shell gives far more access than the device policy owner privileges. Just don't install and activate an app using APIs which mainly exist to disallow a bunch of functionality.
 zh-hant: MDM 應用程式仍在沙箱中執行，只能做特定裝置管理應用程式允許的事。ADB shell 的存取權限遠大於裝置政策擁有者的權限。只是不要安裝並啟用一個使用主要用來停用大量功能的 API 的應用程式。
-en: <svg aria-hidden="true"><use href="#doc"/></svg>Privacy policy
-zh-hant: <svg aria-hidden="true"><use href="#doc"/></svg>隱私權政策
 en: Device management APIs used
 zh-hant: 使用的裝置管理 API
 en: Beeswax uses its Device Owner capability responsibly by only using these Device Management APIs it needs to function:
@@ -522,12 +520,8 @@ en: Whenever Beeswax's screen opens or changes
 zh-hant: 每次 Beeswax 的畫面開啟或變更時
 
 # /privacy-policy/
-en: Privacy policy – Beeswax
-zh-hant: 隱私權政策 – Beeswax
 en: What this website records about visits, where it goes and how long it's kept.
 zh-hant: 本網站會記錄哪些造訪資料、資料送往哪裡，以及保存多久。
-en: Privacy policy
-zh-hant: 隱私權政策
 en: Last updated: December 2, 2026
 zh-hant: 最後更新：2026 年 12 月 2 日
 en: This is about this website. The Beeswax app collects nothing and shares nothing. See <a href="/privacy/">Privacy and security</a> for the app.
@@ -692,3 +686,15 @@ en: Human-written
 zh-hant: 真人撰寫
 en: Translated
 zh-hant: 翻譯
+
+# /
+en: Website privacy policy
+zh-hant: 網站隱私權政策
+
+# /privacy/
+en: <svg aria-hidden="true"><use href="#doc"/></svg>Website privacy policy
+zh-hant: <svg aria-hidden="true"><use href="#doc"/></svg>網站隱私權政策
+
+# /privacy-policy/
+en: Website privacy policy – Beeswax
+zh-hant: 網站隱私權政策 – Beeswax

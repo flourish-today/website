@@ -378,8 +378,6 @@ en: Tweet 2 (February 2026)
 nl: Tweet 2 (februari 2026)
 en: MDM apps are still sandboxed and can only do what's allowed by specific device management apps. ADB shell gives far more access than the device policy owner privileges. Just don't install and activate an app using APIs which mainly exist to disallow a bunch of functionality.
 nl: MDM-apps zijn nog steeds gesandboxt en kunnen alleen doen wat specifieke apparaatbeheer-apps toestaan. Een ADB-shell geeft veel meer toegang dan de rechten van een apparaatbeleidseigenaar. Installeer en activeer gewoon geen app die API's gebruikt die vooral bestaan om een hoop functionaliteit uit te schakelen.
-en: <svg aria-hidden="true"><use href="#doc"/></svg>Privacy policy
-nl: <svg aria-hidden="true"><use href="#doc"/></svg>Privacybeleid
 en: Device management APIs used
 nl: Gebruikte apparaatbeheer-API's
 en: Beeswax uses its Device Owner capability responsibly by only using these Device Management APIs it needs to function:
@@ -522,12 +520,8 @@ en: Whenever Beeswax's screen opens or changes
 nl: Telkens als het scherm van Beeswax opent of verandert
 
 # /privacy-policy/
-en: Privacy policy – Beeswax
-nl: Privacybeleid – Beeswax
 en: What this website records about visits, where it goes and how long it's kept.
 nl: Wat deze website over bezoeken vastlegt, waar dat naartoe gaat en hoe lang het wordt bewaard.
-en: Privacy policy
-nl: Privacybeleid
 en: Last updated: December 2, 2026
 nl: Laatst bijgewerkt: 2 december 2026
 en: This is about this website. The Beeswax app collects nothing and shares nothing. See <a href="/privacy/">Privacy and security</a> for the app.
@@ -692,3 +686,15 @@ en: Human-written
 nl: Door een mens geschreven
 en: Translated
 nl: Vertaald
+
+# /
+en: Website privacy policy
+nl: Privacybeleid van de website
+
+# /privacy/
+en: <svg aria-hidden="true"><use href="#doc"/></svg>Website privacy policy
+nl: <svg aria-hidden="true"><use href="#doc"/></svg>Privacybeleid van de website
+
+# /privacy-policy/
+en: Website privacy policy – Beeswax
+nl: Privacybeleid van de website – Beeswax

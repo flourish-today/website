@@ -378,8 +378,6 @@ en: Tweet 2 (February 2026)
 pt-br: Tweet 2 (fevereiro de 2026)
 en: MDM apps are still sandboxed and can only do what's allowed by specific device management apps. ADB shell gives far more access than the device policy owner privileges. Just don't install and activate an app using APIs which mainly exist to disallow a bunch of functionality.
 pt-br: Apps de MDM continuam isolados em sandbox e só podem fazer o que é permitido por apps específicos de gerenciamento de dispositivos. O shell do ADB dá muito mais acesso do que os privilégios de proprietário de políticas do dispositivo. Só não instale e ative um app que usa APIs que existem principalmente para desativar um monte de funções.
-en: <svg aria-hidden="true"><use href="#doc"/></svg>Privacy policy
-pt-br: <svg aria-hidden="true"><use href="#doc"/></svg>Política de privacidade
 en: Device management APIs used
 pt-br: APIs de gerenciamento de dispositivos usadas
 en: Beeswax uses its Device Owner capability responsibly by only using these Device Management APIs it needs to function:
@@ -522,12 +520,8 @@ en: Whenever Beeswax's screen opens or changes
 pt-br: Sempre que a tela do Beeswax abre ou muda
 
 # /privacy-policy/
-en: Privacy policy – Beeswax
-pt-br: Política de privacidade – Beeswax
 en: What this website records about visits, where it goes and how long it's kept.
 pt-br: O que este site registra sobre as visitas, para onde isso vai e por quanto tempo fica guardado.
-en: Privacy policy
-pt-br: Política de privacidade
 en: Last updated: December 2, 2026
 pt-br: Última atualização: 2 de dezembro de 2026
 en: This is about this website. The Beeswax app collects nothing and shares nothing. See <a href="/privacy/">Privacy and security</a> for the app.
@@ -692,3 +686,15 @@ en: Human-written
 pt-br: Escrito por uma pessoa
 en: Translated
 pt-br: Traduzido
+
+# /
+en: Website privacy policy
+pt-br: Política de privacidade do site
+
+# /privacy/
+en: <svg aria-hidden="true"><use href="#doc"/></svg>Website privacy policy
+pt-br: <svg aria-hidden="true"><use href="#doc"/></svg>Política de privacidade do site
+
+# /privacy-policy/
+en: Website privacy policy – Beeswax
+pt-br: Política de privacidade do site – Beeswax

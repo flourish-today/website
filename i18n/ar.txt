@@ -378,8 +378,6 @@ en: Tweet 2 (February 2026)
 ar: التغريدة 2 (فبراير 2026)
 en: MDM apps are still sandboxed and can only do what's allowed by specific device management apps. ADB shell gives far more access than the device policy owner privileges. Just don't install and activate an app using APIs which mainly exist to disallow a bunch of functionality.
 ar: تطبيقات إدارة الأجهزة المحمولة (MDM) تظل معزولة، ولا تستطيع أن تفعل إلا ما تسمح به تطبيقات إدارة الأجهزة المحددة. سطر أوامر ADB ‏(ADB shell) تمنح وصولًا أوسع بكثير من صلاحيات مالك سياسات الجهاز. فقط لا تثبّت ولا تفعّل تطبيقًا يستخدم واجهات موجودة أساسًا لتعطيل مجموعة من الوظائف.
-en: <svg aria-hidden="true"><use href="#doc"/></svg>Privacy policy
-ar: <svg aria-hidden="true"><use href="#doc"/></svg>سياسة الخصوصية
 en: Device management APIs used
 ar: واجهات إدارة الأجهزة المستخدمة
 en: Beeswax uses its Device Owner capability responsibly by only using these Device Management APIs it needs to function:
@@ -522,12 +520,8 @@ en: Whenever Beeswax's screen opens or changes
 ar: كلما فُتحت شاشة Beeswax أو تغيّرت
 
 # /privacy-policy/
-en: Privacy policy – Beeswax
-ar: سياسة الخصوصية – Beeswax
 en: What this website records about visits, where it goes and how long it's kept.
 ar: ما يسجّله هذا الموقع عن الزيارات، وإلى أين تذهب، ومدة الاحتفاظ بها.
-en: Privacy policy
-ar: سياسة الخصوصية
 en: Last updated: December 2, 2026
 ar: آخر تحديث: 2 ديسمبر 2026
 en: This is about this website. The Beeswax app collects nothing and shares nothing. See <a href="/privacy/">Privacy and security</a> for the app.
@@ -692,3 +686,15 @@ en: Human-written
 ar: كتبه إنسان
 en: Translated
 ar: مترجم
+
+# /
+en: Website privacy policy
+ar: سياسة خصوصية الموقع
+
+# /privacy/
+en: <svg aria-hidden="true"><use href="#doc"/></svg>Website privacy policy
+ar: <svg aria-hidden="true"><use href="#doc"/></svg>سياسة خصوصية الموقع
+
+# /privacy-policy/
+en: Website privacy policy – Beeswax
+ar: سياسة خصوصية الموقع – Beeswax

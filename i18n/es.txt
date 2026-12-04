@@ -378,8 +378,6 @@ en: Tweet 2 (February 2026)
 es: Tuit 2 (febrero de 2026)
 en: MDM apps are still sandboxed and can only do what's allowed by specific device management apps. ADB shell gives far more access than the device policy owner privileges. Just don't install and activate an app using APIs which mainly exist to disallow a bunch of functionality.
 es: Las apps de MDM siguen aisladas y solo pueden hacer lo que permiten las apps concretas de gestión de dispositivos. El shell de ADB da mucho más acceso que los privilegios de propietario del dispositivo. Simplemente no instales ni actives una app que use API que existen sobre todo para desactivar un montón de funciones.
-en: <svg aria-hidden="true"><use href="#doc"/></svg>Privacy policy
-es: <svg aria-hidden="true"><use href="#doc"/></svg>Política de privacidad
 en: Device management APIs used
 es: API de gestión de dispositivos que usa
 en: Beeswax uses its Device Owner capability responsibly by only using these Device Management APIs it needs to function:
@@ -522,12 +520,8 @@ en: Whenever Beeswax's screen opens or changes
 es: Cada vez que la pantalla de Beeswax se abre o cambia
 
 # /privacy-policy/
-en: Privacy policy – Beeswax
-es: Política de privacidad – Beeswax
 en: What this website records about visits, where it goes and how long it's kept.
 es: Qué registra este sitio web sobre las visitas, adónde va y cuánto tiempo se guarda.
-en: Privacy policy
-es: Política de privacidad
 en: Last updated: December 2, 2026
 es: Última actualización: 2 de diciembre de 2026
 en: This is about this website. The Beeswax app collects nothing and shares nothing. See <a href="/privacy/">Privacy and security</a> for the app.
@@ -692,3 +686,15 @@ en: Human-written
 es: Escrito por una persona
 en: Translated
 es: Traducido
+
+# /
+en: Website privacy policy
+es: Política de privacidad del sitio web
+
+# /privacy/
+en: <svg aria-hidden="true"><use href="#doc"/></svg>Website privacy policy
+es: <svg aria-hidden="true"><use href="#doc"/></svg>Política de privacidad del sitio web
+
+# /privacy-policy/
+en: Website privacy policy – Beeswax
+es: Política de privacidad del sitio web – Beeswax

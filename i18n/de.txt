@@ -378,8 +378,6 @@ en: Tweet 2 (February 2026)
 de: Tweet 2 (Februar 2026)
 en: MDM apps are still sandboxed and can only do what's allowed by specific device management apps. ADB shell gives far more access than the device policy owner privileges. Just don't install and activate an app using APIs which mainly exist to disallow a bunch of functionality.
 de: MDM-Apps laufen trotzdem in einer Sandbox und können nur tun, was bestimmte Apps zur Geräteverwaltung erlauben. Die ADB-Shell bietet weit mehr Zugriff als die Privilegien eines Geräteinhabers. Installiere und aktiviere einfach keine App, die APIs nutzt, die hauptsächlich dazu da sind, eine Menge Funktionen zu unterbinden.
-en: <svg aria-hidden="true"><use href="#doc"/></svg>Privacy policy
-de: <svg aria-hidden="true"><use href="#doc"/></svg>Datenschutzerklärung
 en: Device management APIs used
 de: Genutzte APIs zur Geräteverwaltung
 en: Beeswax uses its Device Owner capability responsibly by only using these Device Management APIs it needs to function:
@@ -522,12 +520,8 @@ en: Whenever Beeswax's screen opens or changes
 de: Immer wenn sich der Bildschirm von Beeswax öffnet oder ändert
 
 # /privacy-policy/
-en: Privacy policy – Beeswax
-de: Datenschutzerklärung – Beeswax
 en: What this website records about visits, where it goes and how long it's kept.
 de: Was diese Website über Besuche aufzeichnet, wohin es geht und wie lange es aufbewahrt wird.
-en: Privacy policy
-de: Datenschutzerklärung
 en: Last updated: December 2, 2026
 de: Zuletzt aktualisiert: 2. Dezember 2026
 en: This is about this website. The Beeswax app collects nothing and shares nothing. See <a href="/privacy/">Privacy and security</a> for the app.
@@ -692,3 +686,15 @@ en: Human-written
 de: Von einem Menschen geschrieben
 en: Translated
 de: Übersetzt
+
+# /
+en: Website privacy policy
+de: Datenschutzerklärung der Website
+
+# /privacy/
+en: <svg aria-hidden="true"><use href="#doc"/></svg>Website privacy policy
+de: <svg aria-hidden="true"><use href="#doc"/></svg>Datenschutzerklärung der Website
+
+# /privacy-policy/
+en: Website privacy policy – Beeswax
+de: Datenschutzerklärung der Website – Beeswax

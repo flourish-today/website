@@ -378,8 +378,6 @@ en: Tweet 2 (February 2026)
 hi: ट्वीट 2 (फ़रवरी 2026)
 en: MDM apps are still sandboxed and can only do what's allowed by specific device management apps. ADB shell gives far more access than the device policy owner privileges. Just don't install and activate an app using APIs which mainly exist to disallow a bunch of functionality.
 hi: MDM ऐप अब भी सैंडबॉक्स में चलते हैं और सिर्फ़ वही कर सकते हैं जिसकी ख़ास डिवाइस मैनेजमेंट ऐप अनुमति देते हैं। ADB shell, डिवाइस पॉलिसी ओनर के अधिकारों से कहीं ज़्यादा एक्सेस देता है। बस ऐसा कोई ऐप इंस्टॉल और चालू न करें जो ऐसे API इस्तेमाल करता हो जो मुख्य रूप से ढेर सारी सुविधाएं बंद करने के लिए होते हैं।
-en: <svg aria-hidden="true"><use href="#doc"/></svg>Privacy policy
-hi: <svg aria-hidden="true"><use href="#doc"/></svg>प्राइवेसी पॉलिसी
 en: Device management APIs used
 hi: इस्तेमाल किए गए डिवाइस मैनेजमेंट API
 en: Beeswax uses its Device Owner capability responsibly by only using these Device Management APIs it needs to function:
@@ -522,12 +520,8 @@ en: Whenever Beeswax's screen opens or changes
 hi: जब भी Beeswax की स्क्रीन खुलती या बदलती है
 
 # /privacy-policy/
-en: Privacy policy – Beeswax
-hi: प्राइवेसी पॉलिसी – Beeswax
 en: What this website records about visits, where it goes and how long it's kept.
 hi: यह वेबसाइट विज़िट के बारे में क्या रिकॉर्ड करती है, वह जानकारी कहां जाती है और कितने समय तक रखी जाती है।
-en: Privacy policy
-hi: प्राइवेसी पॉलिसी
 en: Last updated: December 2, 2026
 hi: आख़िरी अपडेट: 2 दिसंबर 2026
 en: This is about this website. The Beeswax app collects nothing and shares nothing. See <a href="/privacy/">Privacy and security</a> for the app.
@@ -692,3 +686,15 @@ en: Human-written
 hi: इंसान का लिखा
 en: Translated
 hi: अनुवादित
+
+# /
+en: Website privacy policy
+hi: वेबसाइट प्राइवेसी पॉलिसी
+
+# /privacy/
+en: <svg aria-hidden="true"><use href="#doc"/></svg>Website privacy policy
+hi: <svg aria-hidden="true"><use href="#doc"/></svg>वेबसाइट प्राइवेसी पॉलिसी
+
+# /privacy-policy/
+en: Website privacy policy – Beeswax
+hi: वेबसाइट प्राइवेसी पॉलिसी – Beeswax

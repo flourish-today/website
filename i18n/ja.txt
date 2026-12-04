@@ -378,8 +378,6 @@ en: Tweet 2 (February 2026)
 ja: ツイート 2（2026 年 2 月）
 en: MDM apps are still sandboxed and can only do what's allowed by specific device management apps. ADB shell gives far more access than the device policy owner privileges. Just don't install and activate an app using APIs which mainly exist to disallow a bunch of functionality.
 ja: MDM アプリは引き続きサンドボックス化されており、特定のデバイス管理アプリで許可されたことしかできません。ADB シェルは、デバイス ポリシー オーナーの権限よりはるかに大きなアクセスを与えます。多くの機能を禁止するためにある API を使うアプリを、インストールして有効にしなければよいだけです。
-en: <svg aria-hidden="true"><use href="#doc"/></svg>Privacy policy
-ja: <svg aria-hidden="true"><use href="#doc"/></svg>プライバシー ポリシー
 en: Device management APIs used
 ja: 使用しているデバイス管理 API
 en: Beeswax uses its Device Owner capability responsibly by only using these Device Management APIs it needs to function:
@@ -522,12 +520,8 @@ en: Whenever Beeswax's screen opens or changes
 ja: Beeswax の画面を開いたり変化したりするたび
 
 # /privacy-policy/
-en: Privacy policy – Beeswax
-ja: プライバシー ポリシー – Beeswax
 en: What this website records about visits, where it goes and how long it's kept.
 ja: このウェブサイトが訪問について記録する内容、その送り先、保存期間。
-en: Privacy policy
-ja: プライバシー ポリシー
 en: Last updated: December 2, 2026
 ja: 最終更新：2026 年 12 月 2 日
 en: This is about this website. The Beeswax app collects nothing and shares nothing. See <a href="/privacy/">Privacy and security</a> for the app.
@@ -692,3 +686,15 @@ en: Human-written
 ja: 人間が執筆
 en: Translated
 ja: 翻訳
+
+# /
+en: Website privacy policy
+ja: ウェブサイトのプライバシー ポリシー
+
+# /privacy/
+en: <svg aria-hidden="true"><use href="#doc"/></svg>Website privacy policy
+ja: <svg aria-hidden="true"><use href="#doc"/></svg>ウェブサイトのプライバシー ポリシー
+
+# /privacy-policy/
+en: Website privacy policy – Beeswax
+ja: ウェブサイトのプライバシー ポリシー – Beeswax
