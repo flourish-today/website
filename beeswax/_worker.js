@@ -2,7 +2,8 @@
 // _routes.json sends only /-/ here; everything else is a static file.
 const ANALYTICS = "https://forgejo.sungrazing-parrotfish.ts.net";
 // sec-ch-ua is the brand Chromium browsers send, so Brave, Edge and Opera aren't all counted as Chrome.
-const PASSED_ON = ["content-type", "user-agent", "accept-language", "sec-ch-ua", "x-umami-cache"];
+// sec-gpc and dnt (Global Privacy Control, Do Not Track) make Umami keep the visit's replays 14 days, not 30.
+const PASSED_ON = ["content-type", "user-agent", "accept-language", "sec-ch-ua", "sec-gpc", "dnt", "x-umami-cache"];
 // Big cloud providers, where most bots that run a real browser live, by network number. VPN and Nym
 // servers rent from some of them too, so the tag names the company and says nothing about being a bot.
 const CLOUD_NETWORKS = new Map([
@@ -18,13 +19,6 @@ export default {
     if (!url.pathname.startsWith("/-/")) return env.ASSETS.fetch(request);
     if (request.method !== "GET" && request.method !== "POST") return new Response(null, { status: 405 });
 
-    // The privacy policy promises no replays or heatmaps for browsers that send Global Privacy Control or
-    // Do Not Track: the recorder (uxr.js, its settings under uxc/ and its uploads to uxr) gets nothing.
-    const optedOut = request.headers.get("sec-gpc") === "1" || request.headers.get("dnt") === "1";
-    if (optedOut && /^\/-\/ux[rc]/.test(url.pathname)) {
-      return new Response(null, { status: 204, headers: { "cache-control": "no-store" } });
-    }
-
     const headers = new Headers();
     for (const name of PASSED_ON) {
       const value = request.headers.get(name);
@@ -35,14 +29,11 @@ export default {
     headers.set("x-visitor-ip", request.headers.get("cf-connecting-ip") ?? "");
     if (env.VISITOR_KEY) headers.set("x-visitor-key", env.VISITOR_KEY);
 
-    // Tags show in Umami's filters; "contains" finds a tag even when a visit has both.
-    const tags = [];
-    if (optedOut) tags.push("Opted out");
+    // The tag shows in Umami's filters.
     const cloud = CLOUD_NETWORKS.get(request.cf?.asn);
-    if (cloud) tags.push(`Cloud server: ${cloud}`);
 
     let body = request.method === "POST" ? request.body : null;
-    if (tags.length && url.pathname === "/-/ux" && request.method === "POST") body = await tagged(request, tags.join(", "));
+    if (cloud && url.pathname === "/-/ux" && request.method === "POST") body = await tagged(request, `Cloud server: ${cloud}`);
 
     const upstream = await fetch(ANALYTICS + url.pathname + url.search, { method: request.method, headers, body });
     const response = new Headers();
