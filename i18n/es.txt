@@ -25,11 +25,11 @@ es: <svg aria-hidden="true"><use href="#dl"/></svg>Descargar
 en: <svg aria-hidden="true"><use href="#list"/></svg>Setup guide
 es: <svg aria-hidden="true"><use href="#list"/></svg>Guía de configuración
 en: App drawer before locking, with Brave, Instagram, Vanadium and YouTube
-es: Cajón de apps antes de bloquear, con Brave, Instagram, Vanadium y YouTube
+es: Cajón de apps antes de activar el bloqueo, con Brave, Instagram, Vanadium y YouTube
 en: Before
 es: Antes
 en: App drawer after locking, without Brave, Instagram, Vanadium and YouTube
-es: Cajón de apps después de bloquear, sin Brave, Instagram, Vanadium ni YouTube
+es: Cajón de apps después de activar el bloqueo, sin Brave, Instagram, Vanadium ni YouTube
 en: After
 es: Después
 en: Screenshots
@@ -37,7 +37,7 @@ es: Capturas de pantalla
 en: Steps
 es: Pasos
 en: Beeswax before locking: Brave, Instagram, Vanadium and YouTube under Blocked; Aurora Store, Bitwarden, Obtainium, Organic Maps and Signal under Allowed
-es: Beeswax antes de bloquear: Brave, Instagram, Vanadium y YouTube en «Blocked»; Aurora Store, Bitwarden, Obtainium, Organic Maps y Signal en «Allowed»
+es: Beeswax antes de activar el bloqueo: Brave, Instagram, Vanadium y YouTube en «Blocked»; Aurora Store, Bitwarden, Obtainium, Organic Maps y Signal en «Allowed»
 en: Pick what to block
 es: Elige qué bloquear
 en: The new lock code, shown once to save
@@ -45,9 +45,9 @@ es: El nuevo código de bloqueo, que se muestra una sola vez para que lo guardes
 en: Save your lock code
 es: Guarda tu código de bloqueo
 en: Beeswax locked, asking for the lock code
-es: Beeswax bloqueado, pidiendo el código de bloqueo
+es: Beeswax con el bloqueo activado, pidiendo el código de bloqueo
 en: Lock it
-es: Bloquéalo
+es: Activa el bloqueo
 en: Aurora Store downloading Subway Surfers
 es: Aurora Store descargando Subway Surfers
 en: Later, you install a game
@@ -69,7 +69,7 @@ es: Bloquea cualquier navegador, incluso el que viene integrado y no se puede de
 en: Block new apps
 es: Bloquea apps nuevas
 en: Every app you install after locking is blocked to prevent bypassing.
-es: Toda app que instales después de bloquear queda bloqueada, para que no puedas saltarte el bloqueo.
+es: Toda app que instales después de activar el bloqueo queda bloqueada, para que no haya forma de saltárselo.
 en: No easy bypass
 es: Sin forma fácil de saltárselo
 en: Access requires the lock code, a factory reset, or a recovery wait you enabled beforehand.
@@ -97,7 +97,7 @@ es: Necesitarás ADB en un ordenador o en el propio teléfono, y que el teléfon
 en: Install Beeswax and make it device owner with one ADB command.
 es: Instala Beeswax y conviértelo en propietario del dispositivo con un solo comando de ADB.
 en: Lock Beeswax and keep the lock code somewhere you can't easily reach.
-es: Bloquea Beeswax y guarda el código de bloqueo en algún sitio al que no llegues con facilidad.
+es: Activa el bloqueo de Beeswax y guarda el código de bloqueo en algún sitio al que no llegues con facilidad.
 en: Use the code whenever you want to change which apps are blocked.
 es: Usa el código cuando quieras cambiar qué apps están bloqueadas.
 en: <svg aria-hidden="true"><use href="#list"></use></svg>Full Setup guide
@@ -123,7 +123,7 @@ es: ¿Qué no funciona con Beeswax?<span class="plus" aria-hidden="true"></span>
 en: You can't use Private Spaces.
 es: No puedes usar Espacio privado.
 en: Links that would open in a browser don't open while Beeswax is locked, unless you've allowed a browser.
-es: Los enlaces que se abrirían en un navegador no se abren mientras Beeswax está bloqueado, salvo que hayas permitido algún navegador.
+es: Los enlaces que se abrirían en un navegador no se abren mientras el bloqueo de Beeswax está activado, salvo que hayas permitido algún navegador.
 en: Apps with a built-in browser, like a help link or an in-app browser, may still open websites. Choose the apps you keep with that in mind.
 es: Las apps con un navegador integrado, como un enlace de ayuda o un navegador dentro de la app, pueden seguir abriendo webs. Tenlo en cuenta al elegir qué apps conservas.
 en: How do I remove Beeswax?<span class="plus" aria-hidden="true"></span>
@@ -335,7 +335,7 @@ es: Riesgos de usar Beeswax
 en: Beeswax is a device-owner app, which gives it powers far beyond a normal app. Beeswax uses only those listed below, but a future update could, for example, make Beeswax wipe your device. This is a risk with all device owner apps. Beeswax supports reproducible builds and has all device management APIs that are used documented below.
 es: Beeswax es una app propietaria del dispositivo, lo que le da poderes que van mucho más allá de los de una app normal. Beeswax solo usa los que se enumeran abajo, pero una actualización futura podría, por ejemplo, hacer que Beeswax borrara tu dispositivo. Este riesgo existe con todas las apps propietarias del dispositivo. Beeswax admite compilaciones reproducibles y documenta abajo todas las API de gestión de dispositivos que usa.
 en: If the lock code is lost while Beeswax is locked, unblocking apps or allowing new apps requires a factory reset, unless Lost code recovery was turned on beforehand.
-es: Si se pierde el código de bloqueo mientras Beeswax está bloqueado, desbloquear apps o permitir apps nuevas requiere un restablecimiento de fábrica, salvo que se hubiera activado antes la recuperación de código perdido.
+es: Si se pierde el código de bloqueo mientras el bloqueo de Beeswax está activado, desbloquear apps o permitir apps nuevas requiere un restablecimiento de fábrica, salvo que se hubiera activado antes la recuperación de código perdido.
 en: By using Beeswax, you're using Android in a non-standard way. Beeswax blocks browsers by default, including the built-in browser. GrapheneOS recognizes device owners as the standard way to manage devices, and ADB is currently the only way to set one up. [1]
 es: Al usar Beeswax, estás usando Android de una forma no estándar. Beeswax bloquea los navegadores por defecto, incluido el que viene integrado. GrapheneOS reconoce a los propietarios del dispositivo como la forma estándar de gestionar dispositivos, y ADB es por ahora la única forma de configurar uno. [1]
 en: Verifying a release
@@ -397,13 +397,13 @@ es: Impide añadir usuarios no gestionados desde Ajustes
 en: <code>DevicePolicyManager.<wbr>addUserRestriction</code> with <code>DISALLOW_ADD_USER</code>
 es: <code>DevicePolicyManager.<wbr>addUserRestriction</code> con <code>DISALLOW_ADD_USER</code>
 en: When you lock
-es: Al bloquear
+es: Al activar el bloqueo
 en: Blocks debugging features, so ADB can't be used to get around the lock
 es: Bloquea las funciones de depuración, para que no se pueda usar ADB para saltarse el bloqueo
 en: <code>DevicePolicyManager.<wbr>addUserRestriction</code> and <code>clearUserRestriction</code> with <code>DISALLOW_DEBUGGING_FEATURES</code>
 es: <code>DevicePolicyManager.<wbr>addUserRestriction</code> y <code>clearUserRestriction</code> con <code>DISALLOW_DEBUGGING_FEATURES</code>
 en: When Beeswax is activated, when you lock, and when you turn Allow developer options off or on
-es: Al activar Beeswax, al bloquear y al desactivar o activar «Allow developer options»
+es: Al activar Beeswax, al activar el bloqueo y al desactivar o activar «Allow developer options»
 en: Blocks factory reset from Settings
 es: Bloquea el restablecimiento de fábrica desde Ajustes
 en: <code>DevicePolicyManager.<wbr>addUserRestriction</code> and <code>clearUserRestriction</code> with <code>DISALLOW_FACTORY_RESET</code>
@@ -435,7 +435,7 @@ es: Cuando el usuario se inicia por primera vez
 en: Blocks and allows apps
 es: Bloquea y permite apps
 en: Blocks when you lock, switch an app off, or install an app while locked, and again when Guard starts. Allows when you switch an app on, and every app when you deactivate
-es: Bloquea al bloquear, al desactivar una app o al instalar una app estando bloqueado, y de nuevo cuando se inicia Guard. Permite al activar una app, y todas las apps al desactivar Beeswax
+es: Bloquea al activar el bloqueo, al desactivar una app o al instalar una app con el bloqueo activado, y de nuevo cuando se inicia Guard. Permite al activar una app, y todas las apps al desactivar Beeswax
 en: Pauses scheduled apps, which stay on the home screen greyed out and can't be opened
 es: Pausa las apps programadas, que se quedan en la pantalla de inicio en gris y no se pueden abrir
 en: During the schedule's window, while Use scheduled blocks is on
@@ -449,7 +449,7 @@ es: Activa y desactiva Guard, el servicio en segundo plano de Beeswax que vigila
 en: <code>PackageManager.<wbr>setComponentEnabledSetting</code> (Guard only)
 es: <code>PackageManager.<wbr>setComponentEnabledSetting</code> (solo Guard)
 en: On when you lock, off when you deactivate
-es: Se activa al bloquear y se desactiva al desactivar Beeswax
+es: Se enciende al activar el bloqueo y se apaga al desactivar Beeswax
 en: Turns the backup service on, which Android turns off when a device owner is set
 es: Activa el servicio de copia de seguridad, que Android desactiva al configurar un propietario del dispositivo
 en: When Beeswax is activated, and whenever its screen opens or changes
@@ -477,7 +477,7 @@ es: Cada vez que Beeswax muestra su lista o bloquea o permite apps
 en: Finds browsers (apps that call themselves a browser, and apps that can open any web link) and apps with a home screen icon, so built-in ones are listed too
 es: Encuentra los navegadores (las apps que se declaran navegador y las que pueden abrir cualquier enlace web) y las apps con icono en la pantalla de inicio, para que también aparezcan las integradas
 en: When Beeswax shows its list, and when you lock
-es: Cuando Beeswax muestra su lista, y al bloquear
+es: Cuando Beeswax muestra su lista, y al activar el bloqueo
 en: Shows each app's name and icon
 es: Muestra el nombre y el icono de cada app
 en: <code>ApplicationInfo.<wbr>loadLabel</code>, <code>ApplicationInfo.<wbr>loadIcon</code>
@@ -495,7 +495,7 @@ es: <code>TelecomManager.<wbr>getDefaultDialerPackage</code>, <code>Telephony.<w
 en: Shows which apps are blocked, and finds every blocked app to allow it again
 es: Muestra qué apps están bloqueadas y encuentra todas las bloqueadas para volver a permitirlas
 en: When Beeswax shows its list while locked, and when you deactivate
-es: Cuando Beeswax muestra su lista estando bloqueado, y al desactivar Beeswax
+es: Cuando Beeswax muestra su lista con el bloqueo activado, y al desactivar Beeswax
 en: Shows More settings' switches as Android has them
 es: Muestra los interruptores de «More settings» tal como los tiene Android
 en: When More settings opens
@@ -507,11 +507,11 @@ es: <code>DevicePolicyManager.<wbr>getGlobalPrivateDnsMode</code>, <code>DeviceP
 en: Finds which scheduled apps are paused, and every paused app to lift it
 es: Encuentra qué apps programadas están en pausa, y todas las que estén en pausa para quitarles la pausa
 en: Every minute while the screen is on and Beeswax is locked, and when you deactivate
-es: Cada minuto mientras la pantalla está encendida y Beeswax está bloqueado, y al desactivar Beeswax
+es: Cada minuto mientras la pantalla está encendida y el bloqueo de Beeswax está activado, y al desactivar Beeswax
 en: Finds every app whose uninstall Beeswax blocked, to lift it
 es: Encuentra todas las apps cuya desinstalación bloqueó Beeswax, para quitar ese bloqueo
 en: Checks for other users before the first Lock
-es: Comprueba si hay otros usuarios antes del primer bloqueo
+es: Comprueba si hay otros usuarios antes de activar el bloqueo por primera vez
 en: When you tap Lock, and again when you confirm the code
 es: Al tocar «Lock», y de nuevo al confirmar el código
 en: Checks that Beeswax is the device owner, or manages this user
