@@ -291,7 +291,8 @@ def menu(path, current, t):
         return f'<li><a href="{href}" hreflang="{tag}" lang="{tag}"{here}>{name}</a></li>'
 
     others = "".join(link(c, tag, name, f"/{c}{path}") for c, tag, name, _, _ in LANGUAGES)
-    badge = f'<span class="mt-badge">{ROBOT}</span>' if current != "en" else ""
+    # On translated pages, narrow screens show a robot and the language code in place of the globe
+    badge = f'<span class="mt-pill">{ROBOT}<b>{current.split("-")[0].upper()}</b></span>' if current != "en" else ""
     return (f'<details class="langs"><summary aria-label="{t("Language")}" title="{t("Language")}">{GLOBE}{badge}</summary>'
             f'<div class="lang-menu card"><p>{HUMAN}{t("Human-written")}</p><ul>{link("en", "en", "English", path)}</ul>'
             f'<p>{ROBOT}{t("Translated")}</p><ul translate="no">{others}</ul></div></details>')

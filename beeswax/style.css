@@ -481,16 +481,20 @@ footer a.xmr-label:hover { color: var(--ink); text-decoration: underline; text-d
 /* Chinese and Japanese break between any two characters: keep each highlighted phrase in the headline whole */
 :lang(zh) .hero h1 .stick, :lang(ja) .hero h1 .stick { white-space: nowrap; }
 
-/* Translated pages: a quiet robot and "Translated" beside the globe; where the top bar is full, a robot badge on the globe */
+/* Translated pages: a quiet robot and "Translated" beside the globe; where the top bar is full, the globe becomes a pill
+   with the robot and the language code */
 .mt-note { display: inline-flex; align-items: center; gap: 6px; color: var(--text); font-size: 0.95rem; white-space: nowrap; }
 .mt-note svg { width: 20px; height: 20px; flex: none; }
-.langs summary { position: relative; }
-.mt-badge { display: none; }
+.mt-pill { display: none; }
 @media (max-width: 760px) {
-  .mt-note { display: none; }
-  .mt-badge { display: grid; place-items: center; position: absolute; right: 6px; bottom: 6px; width: 15px; height: 15px; border-radius: 50%; background: var(--white); }
-  .mt-badge svg { width: 11px; height: 11px; }
-  .langs summary:hover .mt-badge, .langs[open] .mt-badge { background: var(--sky-pale); }
+  .mt-note, .langs summary:has(.mt-pill) > svg { display: none; }
+  .langs summary:has(.mt-pill) { width: auto; height: 40px; padding: 0 12px; border: 1.5px solid #C9D1DA; border-radius: 24px; }
+  .mt-pill { display: flex; align-items: center; gap: 5px; font: 600 0.95rem/1 var(--display); }
+  .mt-pill svg { width: 18px; height: 18px; }
+  .top:has(.mt-pill) .nav .wide-only { display: none; }
+}
+/* The narrowest phones have room for the language code only */
+@media (max-width: 399px) { .mt-pill svg { display: none; } }
 }
 
 /* Right-to-left languages: the text and its lists mirror, the drawings stay where they are */
