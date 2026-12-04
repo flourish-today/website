@@ -434,3 +434,51 @@ footer a.xmr-label:hover { color: var(--ink); text-decoration: underline; text-d
   .page .flight.b-r { left: auto; right: 3%; top: var(--ym, 0px); }
   .page .cloud.nm { display: none; }
 }
+
+/* Language menu: a round globe in the top bar that opens a list of the site's languages */
+.langs { position: relative; }
+.langs summary { list-style: none; display: grid; place-items: center; width: 48px; height: 48px; border: 2px solid var(--ink); border-radius: 50%; background: var(--white); color: var(--ink); cursor: pointer; }
+.langs summary::-webkit-details-marker { display: none; }
+.langs summary:hover, .langs[open] summary { background: var(--sky-pale); }
+.langs summary:focus-visible { border-radius: 50%; }
+.langs summary svg { width: 24px; height: 24px; }
+.lang-menu { position: absolute; right: 0; top: calc(100% + 10px); z-index: 11; width: max-content; min-width: 200px; padding: 10px; border-radius: 16px; }
+.lang-menu p { display: flex; align-items: center; gap: 8px; padding: 6px 10px 4px; font: 600 0.88rem/1.3 var(--display); color: var(--text); }
+.lang-menu p + ul + p { margin-top: 6px; border-top: 1px solid #E3E7EC; padding-top: 12px; }
+.lang-menu p svg { width: 18px; height: 18px; flex: none; }
+.lang-menu ul { list-style: none; margin: 0; padding: 0; }
+.lang-menu a { display: flex; align-items: center; min-height: 44px; padding: 0 10px 0 36px; border-radius: 10px; font-weight: 400; text-decoration: none; }
+.lang-menu a:hover { background: var(--sky-pale); }
+.lang-menu a[aria-current] { font-weight: 700; background: var(--honey-pale); }
+/* Phones: the Source button keeps only its GitHub icon (the text stays for screen readers), so the globe fits */
+@media (max-width: 480px) { .top .btn-light { font-size: 0; gap: 0; padding-left: 12px; padding-right: 12px; } }
+/* Phones: the menu hangs from the top bar's edge, so it never runs off the screen */
+@media (max-width: 600px) {
+  .langs { position: static; }
+  .lang-menu { right: 16px; top: calc(100% + 8px); }
+}
+
+/* Translated pages: a slim line under the top bar saying so, with the way back to English */
+.mt-note { display: flex; align-items: center; justify-content: center; gap: 8px; padding: 9px 16px; background: var(--white); border-bottom: 2px solid var(--ink); font-size: 0.95rem; line-height: 1.4; text-align: center; }
+.mt-note svg { width: 20px; height: 20px; flex: none; color: var(--ink); }
+.mt-note a { white-space: nowrap; }
+
+/* Chinese and Japanese break between any two characters: keep each highlighted phrase in the headline whole */
+:lang(zh) .hero h1 .stick, :lang(ja) .hero h1 .stick { white-space: nowrap; }
+
+/* Right-to-left languages: the text and its lists mirror, the drawings stay where they are */
+.acts:dir(rtl) { margin-left: 0; margin-right: auto; }
+.lang-menu:dir(rtl) { right: auto; left: 0; }
+.lang-menu:dir(rtl) a { padding: 0 36px 0 10px; }
+svg:has(use[href="#arrow"]):dir(rtl), .hero-to:dir(rtl) { transform: scaleX(-1); }
+.faq:dir(rtl) .ans ul, .sheet:dir(rtl) ul { padding-left: 0; padding-right: 1.25em; }
+.sheet:dir(rtl) ol > li { padding-left: 0; padding-right: 44px; }
+.sheet:dir(rtl) ol > li::before { left: auto; right: 0; text-align: left; }
+.sheet:dir(rtl) th, .sheet:dir(rtl) td { text-align: right; padding-right: 0; padding-left: 18px; }
+.sheet:dir(rtl) th:last-child, .sheet:dir(rtl) td:last-child { padding-left: 0; }
+.sheet:dir(rtl) blockquote { padding: 2px 20px 2px 0; border-left: 0; border-right: 4px solid #D3DAE2; }
+.sheet:dir(rtl) .inline-icon { margin-right: 0; margin-left: 0.35em; }
+pre:dir(rtl), code:dir(rtl) { direction: ltr; unicode-bidi: isolate; }
+.verify:dir(rtl) pre { text-align: left; }
+@media (max-width: 720px) { .stats:dir(rtl) span { text-align: right; } }
+@media (max-width: 600px) { .lang-menu:dir(rtl) { left: 16px; } .sheet:dir(rtl) ol > li { padding-right: 36px; } }

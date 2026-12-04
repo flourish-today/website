@@ -1,0 +1,271 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; connect-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<meta name="color-scheme" content="light">
+<title>الخصوصية والأمان – Beeswax</title>
+<meta name="description" content="لا يجمع Beeswax أي بيانات شخصية ولا يشاركها. واجهات Android البرمجية التي يستخدمها، ومخاطره، وكيفية التحقق من إصدار.">
+<link rel="canonical" href="https://beeswax.getflourish.org/ar/privacy/">
+<link rel="alternate" hreflang="en" href="https://beeswax.getflourish.org/privacy/">
+<link rel="alternate" hreflang="es" href="https://beeswax.getflourish.org/es/privacy/">
+<link rel="alternate" hreflang="zh-Hant" href="https://beeswax.getflourish.org/zh-hant/privacy/">
+<link rel="alternate" hreflang="ar" href="https://beeswax.getflourish.org/ar/privacy/">
+<link rel="alternate" hreflang="x-default" href="https://beeswax.getflourish.org/privacy/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Beeswax">
+<meta property="og:title" content="الخصوصية والأمان – Beeswax">
+<meta property="og:description" content="لا يجمع Beeswax أي بيانات شخصية ولا يشاركها. واجهات Android البرمجية التي يستخدمها، ومخاطره، وكيفية التحقق من إصدار.">
+<meta property="og:url" content="https://beeswax.getflourish.org/ar/privacy/">
+<meta property="og:image" content="https://beeswax.getflourish.org/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Beeswax: حوّل أندرويد إلى هاتف بسيط">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="preload" href="/fonts/fredoka-600.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/fredoka-700.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/nunito-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/nunito-700.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/style.css?v=292c2f9b">
+<script src="/site.js?v=d85698ed" defer></script>
+<script src="/-/ux.js" data-website-id="3a959d0f-0abb-4981-85f1-0064a8232124" defer></script>
+<script src="/-/uxr.js" data-website-id="3a959d0f-0abb-4981-85f1-0064a8232124" defer></script>
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <defs>
+    <g id="bee-parts">
+      <path fill="#F7CB46" d="M43,60.5A11,13.5 0 1,1 65,60.5A11,13.5 0 1,1 43,60.5Z"/>
+      <path fill="#1A1A1A" d="M43.03,59.5H64.97A11,13.5 0 0,1 64.93,62H43.07A11,13.5 0 0,1 43.03,59.5Z M43.78,65.5H64.22A11,13.5 0 0,1 63.15,68H44.85A11,13.5 0 0,1 43.78,65.5Z"/>
+      <path stroke="#1A1A1A" stroke-width="2.2" stroke-linejoin="round" fill="none" d="M43,60.5A11,13.5 0 1,1 65,60.5A11,13.5 0 1,1 43,60.5Z"/>
+      <path stroke="#1A1A1A" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" fill="none" d="M51.2,28.2Q49.8,24.8 46.6,23.6 M56.8,28.2Q58.2,24.8 61.4,23.6"/>
+      <path fill="#1A1A1A" d="M43,37.5A11,10 0 1,1 65,37.5A11,10 0 1,1 43,37.5Z"/>
+      <path fill="#7A7A7A" d="M46.95,40.07A7.5,7.5 0 0,1 52.7,30.11A10,10 0 0,0 46.95,40.07Z"/>
+      <path fill="#C8CDD2" stroke="#1A1A1A" stroke-width="2.2" stroke-linejoin="round" d="M38.56,49.02A12,6 -24 0,0 43.44,59.98C48.92,57.54 51,51 54,45.5C51,47 44.04,46.58 38.56,49.02Z"/>
+      <path fill="#C8CDD2" stroke="#1A1A1A" stroke-width="2.2" stroke-linejoin="round" d="M69.44,49.02A12,6 24 0,1 64.56,59.98C59.08,57.54 57,51 54,45.5C57,47 63.96,46.58 69.44,49.02Z"/>
+      <path fill="#FFFFFF" stroke="#1A1A1A" stroke-width="2.2" stroke-linejoin="round" d="M37.19,41.72A13.5,7.5 -14 0,0 40.81,56.28C48.09,54.47 50.5,48.5 54,45.5C50.5,44 44.47,39.91 37.19,41.72Z"/>
+      <path fill="#FFFFFF" stroke="#1A1A1A" stroke-width="2.2" stroke-linejoin="round" d="M70.81,41.72A13.5,7.5 14 0,1 67.19,56.28C59.91,54.47 57.5,48.5 54,45.5C57.5,44 63.53,39.91 70.81,41.72Z"/>
+    </g>
+  </defs>
+  <symbol id="icon" viewBox="18 18 72 72">
+    <circle cx="54" cy="54" r="36" fill="#A6C8E4"/>
+    <g transform="translate(0 5.2)"><use href="#bee-parts"/></g>
+  </symbol>
+  <symbol id="bee" viewBox="22 24 64 59">
+    <g transform="translate(0 5.2)"><use href="#bee-parts"/></g>
+  </symbol>
+  <symbol id="skep" viewBox="0 0 150 136">
+    <ellipse cx="75" cy="126" rx="70" ry="5" fill="#1A1A1A" opacity=".15"/>
+    <g stroke="#1A1A1A" stroke-width="3" stroke-linejoin="round">
+      <rect x="57" y="10" width="36" height="22" rx="11" fill="#E9B230"/>
+      <rect x="43" y="26" width="64" height="24" rx="12" fill="#F7CB46"/>
+      <rect x="31" y="45" width="88" height="25" rx="12.5" fill="#E9B230"/>
+      <rect x="21" y="65" width="108" height="26" rx="13" fill="#F7CB46"/>
+      <rect x="13" y="86" width="124" height="28" rx="14" fill="#E9B230"/>
+      <path d="M61 114v-9a14 14 0 0 1 28 0v9Z" fill="#1A1A1A"/>
+    </g>
+    <rect x="6" y="113" width="138" height="11" rx="4" fill="#C98B4B" stroke="#1A1A1A" stroke-width="3"/>
+    <path d="M40 33h10M36 74h14M28 95h16M98 54h10" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round" opacity=".7"/>
+  </symbol>
+  <symbol id="flower" viewBox="0 0 44 70">
+    <path d="M22 30v40" stroke="#1A1A1A" stroke-width="2.6" stroke-linecap="round"/>
+    <path d="M22 52c-8-1-12-6-12-11 7 0 11 4 12 11Z" fill="#7DB46A" stroke="#1A1A1A" stroke-width="2.4" stroke-linejoin="round"/>
+    <g fill="#FFFFFF" stroke="#1A1A1A" stroke-width="2.4"><circle cx="22" cy="12" r="7"/><circle cx="31" cy="19" r="7"/><circle cx="28" cy="30" r="7"/><circle cx="16" cy="30" r="7"/><circle cx="13" cy="19" r="7"/></g>
+    <circle cx="22" cy="22" r="6.5" fill="#F7CB46" stroke="#1A1A1A" stroke-width="2.4"/>
+  </symbol>
+  <symbol id="flowers" viewBox="0 0 92 100">
+    <use href="#flower" x="0" y="30" width="44" height="70"/>
+    <use href="#flower" x="40" y="0" width="52" height="100"/>
+  </symbol>
+  <symbol id="cloud" viewBox="0 0 240 92">
+    <g fill="#D3E2F3" transform="translate(0 7)"><rect x="8" y="54" width="224" height="28" rx="14"/><circle cx="62" cy="54" r="28"/><circle cx="114" cy="42" r="36"/><circle cx="166" cy="52" r="28"/><circle cx="202" cy="62" r="20"/></g>
+    <g fill="#F0F7FE"><rect x="8" y="54" width="224" height="28" rx="14"/><circle cx="62" cy="54" r="28"/><circle cx="114" cy="42" r="36"/><circle cx="166" cy="52" r="28"/><circle cx="202" cy="62" r="20"/></g>
+  </symbol>
+  <symbol id="cloud-b" viewBox="0 0 200 80">
+    <g fill="#D3E2F3" transform="translate(0 7)"><rect x="6" y="46" width="188" height="26" rx="13"/><circle cx="48" cy="48" r="22"/><circle cx="88" cy="34" r="28"/><circle cx="134" cy="40" r="24"/><circle cx="166" cy="52" r="16"/></g>
+    <g fill="#F0F7FE"><rect x="6" y="46" width="188" height="26" rx="13"/><circle cx="48" cy="48" r="22"/><circle cx="88" cy="34" r="28"/><circle cx="134" cy="40" r="24"/><circle cx="166" cy="52" r="16"/></g>
+  </symbol>
+  <!-- Monero symbol, from the Monero Project's logo (orange, white M, band in pure black) -->
+  <symbol id="xmr-logo" viewBox="0 0 1430 1430">
+    <circle cx="715" cy="715" r="615" fill="#FFFFFF"/>
+    <path fill="#FFFFFF" d="M33 931H1397A715 715 0 0 1 1319 1097H111A715 715 0 0 1 33 931Z"/>
+    <path fill="#F16822" d="M715 0C320 0 0 320 0 715C0 794 13 870 36 941L250 941L250 339L715 804L1180 339L1180 941L1394 941C1418 870 1430 794 1430 715C1431 320 1110 0 715 0Z"/>
+    <path fill="#000000" d="M608 911L406 708L406 1087L250 1087L104 1087C230 1292 456 1430 715 1430C974 1430 1201 1292 1326 1087L1180 1087L1025 1087L1025 708L822 911L715 1018L608 911Z"/>
+  </symbol>
+  <symbol id="gh" viewBox="0 0 24 24"><path fill="currentColor" d="M12 .5a11.5 11.5 0 0 0-3.64 22.41c.58.1.79-.25.79-.56v-2c-3.2.7-3.870-1.370-3.87-1.37-.53-1.330-1.280-1.690-1.280-1.690-1.050-.71.080-.7.080-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.550-2.550-.290-5.240-1.280-5.240-5.680 0-1.26.45-2.28 1.190-3.090-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.83 1.19 3.09 0 4.41-2.69 5.38-5.25 5.67.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 12 .5Z"/></symbol>
+  <symbol id="dl" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" d="M12 3v12m0 0-5-5m5 5 5-5M4 20h16"/></symbol>
+  <symbol id="copy" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2.4" stroke-linejoin="round"><rect x="8.5" y="8.5" width="12" height="12" rx="2.5"/><path d="M15.5 8.5V6a2.5 2.5 0 0 0-2.5-2.5H6A2.5 2.5 0 0 0 3.5 6v7A2.5 2.5 0 0 0 6 15.5h2.5"/></g></symbol>
+  <symbol id="tick" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" d="m5 12.5 4.5 4.5L19 7.5"/></symbol>
+  <symbol id="arrow" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" d="M5 12h14m-6-6 6 6-6 6"/></symbol>
+  <!-- Small pages: round icons for the ways to connect ADB, and for notes -->
+  <symbol id="i-usb" viewBox="0 0 48 48"><circle cx="24" cy="24" r="21" fill="#F7CB46" stroke="#1A1A1A" stroke-width="2.5"/><g fill="none" stroke="#1A1A1A" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M24 14v20.5M24 31 17.5 25.2V20.6M24 27.2l6.5-5V19"/></g><g fill="#1A1A1A"><path d="M24 9.2 27.3 14.6H20.7Z"/><circle cx="24" cy="35.6" r="2.7"/><circle cx="17.5" cy="18.6" r="2.4"/><rect x="28.3" y="14.6" width="4.4" height="4.4" rx=".6"/></g></symbol>
+  <symbol id="i-wifi" viewBox="0 0 48 48"><circle cx="24" cy="24" r="21" fill="#F7CB46" stroke="#1A1A1A" stroke-width="2.5"/><g fill="none" stroke="#1A1A1A" stroke-width="2.6" stroke-linecap="round"><path d="M11.98 18.98A17 17 0 0 1 36.02 18.98"/><path d="M15.87 22.87A11.5 11.5 0 0 1 32.13 22.87"/><path d="M19.76 26.76A6 6 0 0 1 28.24 26.76"/></g><circle cx="24" cy="31" r="2.4" fill="#1A1A1A"/></symbol>
+  <symbol id="i-phone" viewBox="0 0 48 48"><circle cx="24" cy="24" r="21" fill="#F7CB46" stroke="#1A1A1A" stroke-width="2.5"/><g stroke="#1A1A1A" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><rect x="16.5" y="11" width="15" height="26" rx="3.5" fill="#FFFFFF"/><path d="M21.5 32.5h5" fill="none"/></g></symbol>
+  <symbol id="i-ok" viewBox="0 0 48 48"><circle cx="24" cy="24" r="21" fill="#99D27F" stroke="#1A1A1A" stroke-width="3"/><path d="m15.5 24.5 6 6 11-12" fill="none" stroke="#1A1A1A" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-warn" viewBox="0 0 48 48"><circle cx="24" cy="24" r="21" fill="#F7CB46" stroke="#1A1A1A" stroke-width="3"/><path d="M24 13.5v13" stroke="#1A1A1A" stroke-width="4" stroke-linecap="round"/><circle cx="24" cy="33.5" r="2.6" fill="#1A1A1A"/></symbol>
+</svg>
+
+<a class="skip" href="#main">انتقل إلى المحتوى</a>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="/ar/" aria-label="الصفحة الرئيسية لـ Beeswax"><svg aria-hidden="true"><use href="#icon"/></svg>Beeswax</a>
+    <div class="acts">
+      <details class="langs"><summary aria-label="اللغة" title="اللغة"><svg viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><ellipse cx="12" cy="12" rx="3.8" ry="9"/><path d="M3 12h18"/></g></svg></summary><div class="lang-menu card"><p><svg viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="8" r="4"/><path d="M4.5 20.5a7.5 7.5 0 0 1 15 0"/></g></svg>كتبه إنسان</p><ul><li><a href="/privacy/" hreflang="en" lang="en">English</a></li></ul><p><svg viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="8" width="16" height="12" rx="3"/><path d="M12 8V4.5M1.5 13v3M22.5 13v3"/></g><circle cx="12" cy="3.6" r="1.6" fill="currentColor"/><circle cx="9" cy="13.5" r="1.6" fill="currentColor"/><circle cx="15" cy="13.5" r="1.6" fill="currentColor"/></svg>ترجمة بالذكاء الاصطناعي</p><ul translate="no"><li><a href="/es/privacy/" hreflang="es" lang="es">Español</a></li><li><a href="/zh-hant/privacy/" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a></li><li><a href="/ar/privacy/" hreflang="ar" lang="ar" aria-current="page">العربية</a></li></ul></div></details>
+      <a class="btn btn-sm btn-sky nav" href="/blog/"><span>مدونة<span class="wide-only"> بشرية</span></span></a>
+      <a class="btn btn-sm btn-light" href="https://github.com/flourish-today/beeswax"><svg aria-hidden="true"><use href="#gh"/></svg>المصدر</a>
+    </div>
+  </div>
+</header>
+<div class="mt-note"><svg viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="8" width="16" height="12" rx="3"/><path d="M12 8V4.5M1.5 13v3M22.5 13v3"/></g><circle cx="12" cy="3.6" r="1.6" fill="currentColor"/><circle cx="9" cy="13.5" r="1.6" fill="currentColor"/><circle cx="15" cy="13.5" r="1.6" fill="currentColor"/></svg><p>تُرجمت هذه الصفحة من الإنجليزية بالذكاء الاصطناعي. <a href="/privacy/" hreflang="en" lang="en">اقرأ النص الأصلي بالإنجليزية</a></p></div>
+
+<main id="main" class="page">
+  <header class="page-head">
+    <div class="flight b-l flip wide" style="--dx:380px;--y:-6px;--w:150px;--tilt:4deg;--ym:-44px" aria-hidden="true"><svg class="path" viewBox="0 0 200 90"><path d="M196 38C160 38 140 50 100 60C60 70 40 0 4 20" fill="none" stroke="#5E8FBA" stroke-width="2.5" stroke-linecap="round" stroke-dasharray="2 9" stroke-dashoffset="-4" opacity=".7" vector-effect="non-scaling-stroke"/></svg><span class="buzz"><svg><use href="#bee"/></svg><span class="bzz">bz</span></span></div>
+    <svg class="cloud nm" aria-hidden="true" style="top:-40px;right:-40px;width:180px;height:72px;opacity:0.55"><use href="#cloud-b"/></svg>
+    <svg class="cloud nm" aria-hidden="true" style="top:300px;left:-60px;width:220px;height:84px;opacity:0.6"><use href="#cloud"/></svg>
+    <div class="wrap">
+      <h1>الخصوصية والأمان</h1>
+      <p class="lead">لا يجمع Beeswax أي بيانات شخصية ولا يشاركها. لا يحتوي على أي قياس عن بُعد، وله إذن واحد، ولا يصل إلى الشبكة. إصداراته قابلة لإعادة الإنتاج، فيمكنك التحقق من أن الشيفرة المصدرية هي ما يعمل على جهازك.</p>
+      <ul class="contents" aria-label="في هذه الصفحة"><li><a href="#risks-to-using-beeswax"><svg aria-hidden="true"><use href="#arrow"></use></svg>مخاطر استخدام Beeswax</a></li><li><a href="#verifying-a-release"><svg aria-hidden="true"><use href="#arrow"></use></svg>التحقق من إصدار</a></li><li><a href="#reproducible-builds"><svg aria-hidden="true"><use href="#arrow"></use></svg>الإصدارات القابلة لإعادة الإنتاج</a></li><li><a href="#notes"><svg aria-hidden="true"><use href="#arrow"></use></svg>ملاحظات GrapheneOS</a></li><li><a href="#device-management-apis-used"><svg aria-hidden="true"><use href="#arrow"></use></svg>واجهات إدارة الأجهزة المستخدمة</a></li><li><a href="#apis-used-to-read-the-phone"><svg aria-hidden="true"><use href="#arrow"></use></svg>الواجهات المستخدمة لقراءة بيانات الهاتف</a></li></ul>
+    </div>
+  </header>
+  <section class="part" aria-labelledby="risks-to-using-beeswax">
+    <svg class="cloud" aria-hidden="true" style="top:250px;right:-24px;width:180px;height:69px;opacity:0.5"><use href="#cloud"/></svg>
+    <div class="wrap">
+      <h2 id="risks-to-using-beeswax">مخاطر استخدام Beeswax</h2>
+      <div class="card sheet">
+<ul><li>Beeswax تطبيق مالك للجهاز، وهذا يمنحه صلاحيات تتجاوز بكثير صلاحيات التطبيق العادي. لا يستخدم Beeswax إلا الصلاحيات المذكورة أدناه، لكن تحديثًا مستقبليًا قد يجعل Beeswax، على سبيل المثال، يمسح جهازك. هذا خطر قائم في كل تطبيقات مالك الجهاز. يدعم Beeswax الإصدارات القابلة لإعادة الإنتاج، ويوثّق أدناه كل واجهات إدارة الأجهزة التي يستخدمها.</li><li>إذا ضاع رمز القفل وBeeswax مقفل، فإن إلغاء حظر التطبيقات أو السماح بتطبيقات جديدة يتطلب إعادة ضبط المصنع، إلا إذا كانت ميزة استرداد الرمز المفقود مفعّلة مسبقًا.</li><li>باستخدامك Beeswax، فأنت تستخدم Android بطريقة غير قياسية. يحظر Beeswax المتصفحات افتراضيًا، بما فيها المتصفح المدمج. يعدّ GrapheneOS مالكي الأجهزة الطريقة القياسية لإدارة الأجهزة، وADB هو حاليًا الطريقة الوحيدة لتعيين مالك للجهاز. [1]</li></ul>
+      </div>
+    </div>
+  <section class="part" aria-labelledby="verifying-a-release">
+    <svg class="cloud nm" aria-hidden="true" style="top:70px;left:-40px;width:220px;height:88px;opacity:0.55"><use href="#cloud-b"></use></svg>
+    <div class="wrap">
+      <h2 id="verifying-a-release">التحقق من إصدار</h2>
+      <div class="card sheet">
+<p>استخدم تطبيقًا للتحقق مع اسم الحزمة والبصمة (hash) أدناه. تم <a href="https://github.com/privacyguides/verified-apps/issues/7308">التحقق من نطاق</a> Beeswax و<a href="https://github.com/privacyguides/verified-apps/issues/7307">إرساله</a> إلى قاعدة بيانات <a href="https://github.com/privacyguides/verified-apps">verified-apps</a> التابعة لـ Privacy Guides.</p>
+<div class="copyable"><button class="copy" type="button" data-copy="code1" aria-label="نسخ" hidden=""><svg class="idle" aria-hidden="true"><use href="#copy"></use></svg><svg class="done" aria-hidden="true"><use href="#tick"></use></svg></button><pre id="code1">org.getflourish.beeswax
+F5:37:A3:91:23:40:95:AC:42:53:85:D4:9E:B0:AA:43:C8:ED:84:4D:FC:84:15:F2:1C:C4:BF:63:52:86:34:54</pre></div>
+      </div>
+    </div>
+  </section>
+  <section class="part" aria-labelledby="reproducible-builds">
+    <div class="flight b-r to-left flip" style="--dx:260px;--y:30px;--w:190px;--tilt:6deg" aria-hidden="true"><svg class="path" viewBox="0 0 200 90"><path d="M4 60C30 70 50 30 80 40s10 34-12 26S90 10 130 18s46 30 66 22" fill="none" stroke="#5E8FBA" stroke-width="2.5" stroke-linecap="round" stroke-dasharray="2 9" stroke-dashoffset="-4" opacity=".7" vector-effect="non-scaling-stroke"/></svg><span class="buzz"><svg><use href="#bee"/></svg><span class="bzz">bz</span></span></div>
+    <svg class="cloud" aria-hidden="true" style="top:560px;right:-30px;width:200px;height:77px;opacity:0.5"><use href="#cloud"/></svg>
+    <svg class="cloud" aria-hidden="true" style="top:980px;left:4%;width:150px;height:57px;opacity:0.45"><use href="#cloud"/></svg>
+    <div class="wrap">
+      <h2 id="reproducible-builds">الإصدارات القابلة لإعادة الإنتاج</h2>
+      <div class="card sheet">
+<p>بإعادة إنتاج Beeswax يمكنك التأكد من أن ملف APK المنشور قد بُني من الشيفرة المصدرية العامة. سيطابق ما تبنيه الإصدار المنشور في كل ملف؛ والتوقيع وحده هو المختلف.</p><p>كون المشروع مفتوح المصدر وإصداراته قابلة لإعادة الإنتاج لا يعني أن طرفًا ثالثًا قد تحقق من أن الشيفرة آمنة أو أن الإصدارات متطابقة.</p>
+<p>تحتاج إلى:</p>
+<ul><li>JDK 21، مثل <a href="https://adoptium.net/temurin/releases/?version=21">Temurin 21</a>. إذا كان لديك أكثر من إصدار Java مثبّت، فاضبط <code>JAVA_HOME</code> على مجلد Java 21. تأكد من أن <code>java -version</code> يعرض 21.</li><li><a href="https://services.gradle.org/distributions/gradle-9.5.1-bin.zip">Gradle 9.5.1</a>، بعد فك ضغطه، مع إضافة مجلد <code>bin</code> الخاص به إلى <code>PATH</code> كي يعمل الأمر <code>gradle</code>. عادةً ما تثبّت مديرات الحزم إصدارًا أحدث، وهو لن يتطابق.</li><li>حزمة Android SDK مع المنصة 37.0 وbuild-tools 37.0.0، من Android Studio أو من <a href="https://developer.android.com/studio#command-line-tools-only">أدوات سطر الأوامر</a> من Google. اضبط <code>ANDROID_HOME</code> على مجلد SDK. مع أدوات سطر الأوامر، ثبّت المكونات بالأمر <code>sdkmanager --sdk_root=&quot;$ANDROID_HOME&quot; &quot;platforms;android-37.0&quot; &quot;build-tools;37.0.0&quot;</code>.</li></ul>
+<ol><li><p>احصل على الشيفرة المصدرية للإصدار وابنِها:</p>
+<div class="copyable"><button class="copy" type="button" data-copy="code2" aria-label="نسخ" hidden><svg class="idle" aria-hidden="true"><use href="#copy"/></svg><svg class="done" aria-hidden="true"><use href="#tick"/></svg></button><pre id="code2">git clone https://github.com/flourish-today/beeswax.git
+cd beeswax
+git checkout v1.04
+gradle --no-daemon :app:assembleRelease -Pandroid.aapt2FromMavenOverride="$ANDROID_HOME/build-tools/37.0.0/aapt2"</pre></div></li><li><p>نزّل <code>Beeswax-1.04.apk</code> من <a href="https://github.com/flourish-today/beeswax/releases/tag/v1.04">إصدار v1.04</a> إلى مجلد <code>beeswax</code>.</p></li><li><p>فك ضغط ملفَّي APK وقارن بينهما:</p>
+<div class="copyable"><button class="copy" type="button" data-copy="code3" aria-label="نسخ" hidden=""><svg class="idle" aria-hidden="true"><use href="#copy"></use></svg><svg class="done" aria-hidden="true"><use href="#tick"></use></svg></button><pre id="code3">mkdir rel mine
+unzip -q Beeswax-1.04.apk -d rel
+unzip -q app/build/outputs/apk/release/app-release-unsigned.apk -d mine
+diff -rq rel mine &amp;&amp; echo MATCH</pre></div></li></ol>
+<p>إذا ظهرت كلمة <code>MATCH</code>، فالإصدار المنشور يحتوي بالضبط على ما بنيته.</p>
+<div class="copyable"><button class="copy" type="button" data-copy="code4" aria-label="نسخ" hidden=""><svg class="idle" aria-hidden="true"><use href="#copy"></use></svg><svg class="done" aria-hidden="true"><use href="#tick"></use></svg></button><pre id="code4">sha256sum app/build/outputs/apk/release/app-release-unsigned.apk</pre></div>
+<p>نرجو أن تشارك النتيجة في <a href="https://github.com/flourish-today/beeswax/issues">بلاغ</a>.</p>
+      </div>
+    </div>
+  </section>
+  <section class="part" aria-labelledby="notes">
+    <div class="flight b-l flip" style="--dx:120px;--y:-4px;--w:160px;--tilt:-14deg" aria-hidden="true"><svg class="path" viewBox="0 0 200 90"><path d="M196 38C160 38 126 66 88 68C50 70 32 38 48 30C64 22 76 38 64 56C52 74 26 84 4 70" fill="none" stroke="#5E8FBA" stroke-width="2.5" stroke-linecap="round" stroke-dasharray="2 9" stroke-dashoffset="-4" opacity=".7" vector-effect="non-scaling-stroke"/></svg><span class="buzz"><svg><use href="#bee"/></svg><span class="bzz">bzzz</span></span></div>
+    <svg class="cloud nm" aria-hidden="true" style="top:40px;right:6%;width:170px;height:68px;opacity:0.5"><use href="#cloud-b"/></svg>
+    <svg class="cloud" aria-hidden="true" style="top:520px;left:-50px;width:230px;height:88px;opacity:0.55"><use href="#cloud"/></svg>
+    <div class="wrap">
+      <h2 id="notes">GrapheneOS عن إدارة الأجهزة</h2>
+      <div class="card sheet">
+<p>[1] منشورات من GrapheneOS ذات صلة بتطبيقات مثل Beeswax. وهي لا تخص Beeswax تحديدًا، بل تطبيقات إدارة الأجهزة عمومًا.</p>
+<p><a href="https://xxcancel.com/GrapheneOS/status/1422158415728627715">التغريدة 1 (أغسطس 2021)</a></p>
+<blockquote><p>واجهات إدارة الأجهزة تعمل جيدًا بالفعل. كل ما عليك هو منح تلك الصلاحيات لتطبيق إدارة أجهزة. ومن الممكن أن يدعم Play ذلك. ليس لدينا تكامل في معالج الإعداد لتعيين مدير سياسات الجهاز مالكًا للجهاز، لكن هذا لا يمثل مشكلة لملفات العمل.</p></blockquote>
+<p><a href="https://xxcancel.com/GrapheneOS/status/2023608038637146442">التغريدة 2 (فبراير 2026)</a></p>
+<blockquote><p>تطبيقات إدارة الأجهزة المحمولة (MDM) تظل معزولة، ولا تستطيع أن تفعل إلا ما تسمح به تطبيقات إدارة الأجهزة المحددة. سطر أوامر ADB ‏(ADB shell) تمنح وصولًا أوسع بكثير من صلاحيات مالك سياسات الجهاز. فقط لا تثبّت ولا تفعّل تطبيقًا يستخدم واجهات موجودة أساسًا لتعطيل مجموعة من الوظائف.</p></blockquote>
+      </div>
+      <p class="more"><a href="/ar/privacy-policy/"><svg aria-hidden="true"><use href="#doc"/></svg>سياسة الخصوصية</a></p>
+    </div>
+  </section>
+  <section class="part" aria-labelledby="device-management-apis-used">
+    <svg class="cloud" aria-hidden="true" style="top:560px;left:3%;width:150px;height:57px;opacity:0.45"><use href="#cloud"/></svg>
+    <svg class="cloud" aria-hidden="true" style="top:1060px;right:-40px;width:230px;height:92px;opacity:0.6"><use href="#cloud-b"/></svg>
+    <svg class="cloud" aria-hidden="true" style="top:1640px;right:4%;width:200px;height:77px;opacity:0.55"><use href="#cloud"/></svg>
+    <div class="wrap">
+      <h2 id="device-management-apis-used">واجهات إدارة الأجهزة المستخدمة</h2>
+      <div class="card sheet">
+<p>يستخدم Beeswax قدرته بصفته مالك الجهاز بمسؤولية، إذ لا يستخدم إلا واجهات إدارة الأجهزة هذه التي يحتاجها ليعمل:</p>
+<details><summary>كل الواجهات الـ 14<span class="plus" aria-hidden="true"></span></summary><div class="table"><table><thead><tr><th>ما الذي تفعله</th><th>واجهة Android البرمجية</th><th>متى</th></tr></thead><tbody><tr><td>يمنع إضافة مستخدمين غير مُدارين من الإعدادات</td><td><code>DevicePolicyManager.<wbr>addUserRestriction</code> مع <code>DISALLOW_ADD_USER</code></td><td>عند القفل</td></tr><tr><td>يحظر ميزات تصحيح الأخطاء، كي لا يمكن استخدام ADB للالتفاف على القفل</td><td><code>DevicePolicyManager.<wbr>addUserRestriction</code> و<code>clearUserRestriction</code> مع <code>DISALLOW_DEBUGGING_FEATURES</code></td><td>عند تفعيل Beeswax، وعند القفل، وعند إيقاف «Allow developer options» أو تشغيله</td></tr><tr><td>يحظر إعادة ضبط المصنع من الإعدادات</td><td><code>DevicePolicyManager.<wbr>addUserRestriction</code> و<code>clearUserRestriction</code> مع <code>DISALLOW_FACTORY_RESET</code></td><td>عند تشغيل «Block factory reset» أو إيقافه</td></tr><tr><td>يقفل DNS الخاص</td><td><code>DevicePolicyManager.<wbr>addUserRestriction</code> و<code>clearUserRestriction</code> مع <code>DISALLOW_CONFIG_PRIVATE_DNS</code></td><td>عند تشغيل «Lock private DNS» أو إيقافه</td></tr><tr><td>يشغّل الضبط التلقائي للوقت والمنطقة الزمنية، ويمنع تغيير الساعة</td><td><code>DevicePolicyManager.<wbr>setAutoTimeEnabled</code> و<code>setAutoTimeZoneEnabled</code> و<code>addUserRestriction</code> و<code>clearUserRestriction</code> مع <code>DISALLOW_CONFIG_DATE_TIME</code></td><td>عند تشغيل «Lock date and time» أو إيقافه</td></tr><tr><td>ينشئ مستخدمًا يديره Beeswax، فيه كل التطبيقات المدمجة ونسخة من رمز القفل لملف المالك (الملح والبصمة الخاصة به)، واختيارات التطبيقات، والجدول الزمني، واسترداد الرمز المفقود</td><td><code>DevicePolicyManager.<wbr>createAndManageUser</code></td><td>عند إنشاء مستخدم من «More settings»</td></tr><tr><td>يحظر المساحة الخاصة لدى المستخدم المُدار في Android 15 والإصدارات الأحدث</td><td><code>DevicePolicyManager.<wbr>addUserRestriction</code> مع <code>DISALLOW_ADD_PRIVATE_PROFILE</code></td><td>عند تشغيل المستخدم لأول مرة</td></tr><tr><td>يحظر التطبيقات ويسمح بها</td><td><code>DevicePolicyManager.<wbr>setApplicationHidden</code></td><td>يحظر عند القفل، أو عند إيقاف تطبيق، أو عند تثبيت تطبيق أثناء القفل، ومرة أخرى عند بدء Guard. يسمح عند تشغيل تطبيق، ويسمح بكل التطبيقات عند إلغاء التفعيل</td></tr><tr><td>يوقف التطبيقات المجدولة مؤقتًا، فتبقى على الشاشة الرئيسية باللون الرمادي ولا يمكن فتحها</td><td><code>DevicePolicyManager.<wbr>setPackagesSuspended</code></td><td>خلال الفترة المجدولة، ما دام «Use scheduled blocks» مفعّلًا</td></tr><tr><td>يمنع إلغاء تثبيت تطبيق مدمج محظور أو موقوف مؤقتًا، كي لا يُرجع «إلغاء تثبيت التحديثات» نسخة غير محظورة</td><td><code>DevicePolicyManager.<wbr>setUninstallBlocked</code></td><td>ما دام التطبيق محظورًا أو موقوفًا مؤقتًا</td></tr><tr><td>يشغّل Guard ويوقفه، وهي خدمة Beeswax التي تعمل في الخلفية وتراقب التطبيقات الجديدة</td><td><code>PackageManager.<wbr>setComponentEnabledSetting</code> (لـ Guard فقط)</td><td>تشغيل عند القفل، وإيقاف عند إلغاء التفعيل</td></tr><tr><td>يشغّل خدمة النسخ الاحتياطي، التي يوقفها Android عند تعيين مالك للجهاز</td><td><code>DevicePolicyManager.<wbr>setBackupServiceEnabled</code></td><td>عند تفعيل Beeswax، وكلما فُتحت شاشته أو تغيّرت</td></tr><tr><td>يرفع كل القيود المذكورة أعلاه التي وضعها</td><td><code>DevicePolicyManager.<wbr>clearUserRestriction</code></td><td>عند إلغاء التفعيل</td></tr><tr><td>يزيل نفسه بصفته مالك الجهاز، أو من المستخدم المُدار</td><td><code>DevicePolicyManager.<wbr>clearDeviceOwnerApp</code>، <code>clearProfileOwner</code></td><td>عند إلغاء التفعيل</td></tr></tbody></table></div></details>
+      </div>
+    </div>
+  </section>
+  <section class="part" aria-labelledby="apis-used-to-read-the-phone">
+    <div class="flight b-r to-left" style="--dx:290px;--y:-4px;--w:176px;--tilt:-8deg" aria-hidden="true"><svg class="path" viewBox="0 0 200 90"><path d="M196 38C160 38 126 66 88 68C50 70 32 38 48 30C64 22 76 38 64 56C52 74 26 84 4 70" fill="none" stroke="#5E8FBA" stroke-width="2.5" stroke-linecap="round" stroke-dasharray="2 9" stroke-dashoffset="-4" opacity=".7" vector-effect="non-scaling-stroke"/></svg><span class="buzz"><svg><use href="#bee"/></svg><span class="bzz">bzzz</span></span></div>
+    <svg class="cloud nm" aria-hidden="true" style="top:30px;left:5%;width:170px;height:68px;opacity:0.5"><use href="#cloud-b"/></svg>
+    <svg class="cloud" aria-hidden="true" style="top:820px;right:3%;width:150px;height:57px;opacity:0.45"><use href="#cloud"/></svg>
+    <svg class="cloud" aria-hidden="true" style="top:1320px;left:-60px;width:260px;height:104px;opacity:0.6"><use href="#cloud-b"/></svg>
+    <div class="wrap">
+      <h2 id="apis-used-to-read-the-phone">الواجهات المستخدمة لقراءة بيانات الهاتف</h2>
+      <div class="card sheet">
+<p>هذه تقرأ فقط، ولا تغيّر شيئًا.</p>
+<details><summary>كل الواجهات الـ 12<span class="plus" aria-hidden="true"></span></summary><div class="table"><table><thead><tr><th>ما الذي تفعله</th><th>واجهة Android البرمجية</th><th>متى</th></tr></thead><tbody><tr><td>يعرض التطبيقات الموجودة على هاتفك</td><td><code>PackageManager.<wbr>getInstalledPackages</code>، <code>PackageManager.<wbr>getPackageInfo</code></td><td>كلما عرض Beeswax قائمته، أو حظر تطبيقات أو سمح بها</td></tr><tr><td>يعثر على المتصفحات (التطبيقات التي تصف نفسها بأنها متصفح، والتطبيقات التي تستطيع فتح أي رابط ويب) والتطبيقات التي لها أيقونة على الشاشة الرئيسية، كي تظهر التطبيقات المدمجة أيضًا</td><td><code>PackageManager.<wbr>queryIntentActivities</code></td><td>عندما يعرض Beeswax قائمته، وعند القفل</td></tr><tr><td>يعرض اسم كل تطبيق وأيقونته</td><td><code>ApplicationInfo.<wbr>loadLabel</code>، <code>ApplicationInfo.<wbr>loadIcon</code></td><td>عندما يعرض Beeswax قائمته</td></tr><tr><td>يعثر على لوحات المفاتيح التي فعّلتها، كي لا تُدرج في القائمة ولا تُحظر أبدًا</td><td><code>InputMethodManager.<wbr>getEnabledInputMethodList</code></td><td>كلما عرض Beeswax قائمته أو حظر تطبيقات</td></tr><tr><td>يعثر على الإعدادات وتطبيقات الهاتف والرسائل والشاشة الرئيسية المدمجة المستخدمة، كي لا تُدرج في القائمة ولا تُحظر أبدًا</td><td><code>TelecomManager.<wbr>getDefaultDialerPackage</code>، <code>Telephony.<wbr>Sms.getDefaultSmsPackage</code>، <code>PackageManager.<wbr>resolveActivity</code>، <code>PackageManager.<wbr>queryIntentActivities</code></td><td>كلما عرض Beeswax قائمته أو حظر تطبيقات</td></tr><tr><td>يعرض التطبيقات المحظورة، ويعثر على كل تطبيق محظور للسماح به مجددًا</td><td><code>DevicePolicyManager.<wbr>isApplicationHidden</code></td><td>عندما يعرض Beeswax قائمته وهو مقفل، وعند إلغاء التفعيل</td></tr><tr><td>يعرض مفاتيح «More settings» كما هي في Android</td><td><code>DevicePolicyManager.<wbr>getUserRestrictions</code></td><td>عند فتح «More settings»</td></tr><tr><td>يقرأ DNS الخاص المعيّن في الإعدادات، كي يتمكن «Lock private DNS» من عرضه ورفض التفعيل إذا لم يكن معيّنًا</td><td><code>DevicePolicyManager.<wbr>getGlobalPrivateDnsMode</code>، <code>DevicePolicyManager.<wbr>getGlobalPrivateDnsHost</code></td><td>عند فتح «More settings»</td></tr><tr><td>يعثر على التطبيقات المجدولة الموقوفة مؤقتًا، وعلى كل تطبيق موقوف لرفع الإيقاف عنه</td><td><code>DevicePolicyManager.<wbr>isPackageSuspended</code></td><td>كل دقيقة ما دامت الشاشة مضاءة وBeeswax مقفلًا، وعند إلغاء التفعيل</td></tr><tr><td>يعثر على كل تطبيق منع Beeswax إلغاء تثبيته، لرفع هذا المنع</td><td><code>DevicePolicyManager.<wbr>isUninstallBlocked</code></td><td>عند إلغاء التفعيل</td></tr><tr><td>يتحقق من وجود مستخدمين آخرين قبل أول قفل</td><td><code>DevicePolicyManager.<wbr>getSecondaryUsers</code></td><td>عند الضغط على «Lock»، ومرة أخرى عند تأكيد الرمز</td></tr><tr><td>يتحقق من أن Beeswax هو مالك الجهاز، أو أنه يدير هذا المستخدم</td><td><code>DevicePolicyManager.<wbr>isDeviceOwnerApp</code>، <code>isProfileOwnerApp</code></td><td>كلما فُتحت شاشة Beeswax أو تغيّرت</td></tr></tbody></table></div></details>
+      </div>
+    </div>
+  </section>
+</main>
+
+<div class="ground" aria-hidden="true">
+  <svg class="skep"><use href="#skep"/></svg>
+  <svg class="flowers-b"><use href="#flower"/></svg>
+  <svg class="flowers-a"><use href="#flowers"/></svg>
+  <span class="buzz bee-door"><svg><use href="#bee"/></svg><span class="bzz">bzz bzz</span></span>
+  <span class="buzz bee-flower"><svg><use href="#bee"/></svg><span class="bzz">bz</span></span>
+  <svg class="trail-low" viewBox="0 0 220 90"><path d="M216 42C200 50 204 28 150 20C96 12 62 68 86 78C110 88 130 64 100 52C70 40 40 80 4 70" fill="none" stroke="#5E8FBA" stroke-width="2.5" stroke-linecap="round" stroke-dasharray="2 9" stroke-dashoffset="-4" opacity=".7"/></svg>
+  <span class="buzz bee-low"><svg><use href="#bee"/></svg><span class="bzz">bzzzz</span></span>
+  <div class="grass"></div>
+</div>
+
+<footer>
+  <div class="wrap foot">
+    <div>
+      <a class="brand" href="/ar/"><svg aria-hidden="true"><use href="#icon"/></svg>Beeswax</a>
+      <p>Beeswax مُهدى إلى الملك العام بموجب <a href="/ar/license/">CC0 1.0</a>.</p>
+    </div>
+    <div>
+      <h3>اعرف المزيد</h3>
+      <ul>
+        <li><a href="/ar/setup/">دليل الإعداد</a></li>
+        <li><a href="/ar/faq/">الأسئلة الشائعة</a></li>
+        <li><a href="/ar/privacy/">الخصوصية والأمان</a></li>
+        <li><a href="/blog/">مدونة بشرية</a></li>
+      </ul>
+    </div>
+    <div>
+      <h3>تواصل</h3>
+      <ul>
+        <li><a href="mailto:flourish.today@protonmail.com">flourish.today@protonmail.com</a></li>
+        <li><a href="https://smp17.simplex.im/a#OYNzLgLMY-vsrI69LroxLrhc4xkyLGpT2Q5ygNvoaAc">SimpleX</a></li>
+        <li><a href="https://github.com/flourish-today">GitHub</a></li>
+      </ul>
+    </div>
+    <div>
+      <h3>ادعمنا</h3>
+      <ul>
+        <li><a class="xmr-label" href="/ar/monero/"><svg aria-hidden="true"><use href="#xmr-logo"/></svg>تبرّع بعملة Monero</a></li>
+        <li class="xmr-box"><button class="copy" type="button" data-copy="xmr" aria-label="نسخ" hidden><svg class="idle" aria-hidden="true"><use href="#copy"/></svg><svg class="done" aria-hidden="true"><use href="#tick"/></svg></button><span class="xmr" id="xmr">82omZG3aUU7gqJhR6dZGSReYvKD7kHFuxj5MGKMAGiJdcSYLnMb9Nky9UBxeuadSSzCNYpwfUueQBdQPEaTXmLH4Tkmbv39</span></li>
+      </ul>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>

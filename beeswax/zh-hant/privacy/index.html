@@ -1,0 +1,271 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; connect-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<meta name="color-scheme" content="light">
+<title>隱私與安全性 – Beeswax</title>
+<meta name="description" content="Beeswax 不會收集或分享任何個人資料。它使用的 Android API、它的風險，以及如何驗證版本。">
+<link rel="canonical" href="https://beeswax.getflourish.org/zh-hant/privacy/">
+<link rel="alternate" hreflang="en" href="https://beeswax.getflourish.org/privacy/">
+<link rel="alternate" hreflang="es" href="https://beeswax.getflourish.org/es/privacy/">
+<link rel="alternate" hreflang="zh-Hant" href="https://beeswax.getflourish.org/zh-hant/privacy/">
+<link rel="alternate" hreflang="ar" href="https://beeswax.getflourish.org/ar/privacy/">
+<link rel="alternate" hreflang="x-default" href="https://beeswax.getflourish.org/privacy/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Beeswax">
+<meta property="og:title" content="隱私與安全性 – Beeswax">
+<meta property="og:description" content="Beeswax 不會收集或分享任何個人資料。它使用的 Android API、它的風險，以及如何驗證版本。">
+<meta property="og:url" content="https://beeswax.getflourish.org/zh-hant/privacy/">
+<meta property="og:image" content="https://beeswax.getflourish.org/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Beeswax：把 Android 變成極簡手機">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="preload" href="/fonts/fredoka-600.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/fredoka-700.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/nunito-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/nunito-700.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/style.css?v=292c2f9b">
+<script src="/site.js?v=d85698ed" defer></script>
+<script src="/-/ux.js" data-website-id="3a959d0f-0abb-4981-85f1-0064a8232124" defer></script>
+<script src="/-/uxr.js" data-website-id="3a959d0f-0abb-4981-85f1-0064a8232124" defer></script>
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <defs>
+    <g id="bee-parts">
+      <path fill="#F7CB46" d="M43,60.5A11,13.5 0 1,1 65,60.5A11,13.5 0 1,1 43,60.5Z"/>
+      <path fill="#1A1A1A" d="M43.03,59.5H64.97A11,13.5 0 0,1 64.93,62H43.07A11,13.5 0 0,1 43.03,59.5Z M43.78,65.5H64.22A11,13.5 0 0,1 63.15,68H44.85A11,13.5 0 0,1 43.78,65.5Z"/>
+      <path stroke="#1A1A1A" stroke-width="2.2" stroke-linejoin="round" fill="none" d="M43,60.5A11,13.5 0 1,1 65,60.5A11,13.5 0 1,1 43,60.5Z"/>
+      <path stroke="#1A1A1A" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" fill="none" d="M51.2,28.2Q49.8,24.8 46.6,23.6 M56.8,28.2Q58.2,24.8 61.4,23.6"/>
+      <path fill="#1A1A1A" d="M43,37.5A11,10 0 1,1 65,37.5A11,10 0 1,1 43,37.5Z"/>
+      <path fill="#7A7A7A" d="M46.95,40.07A7.5,7.5 0 0,1 52.7,30.11A10,10 0 0,0 46.95,40.07Z"/>
+      <path fill="#C8CDD2" stroke="#1A1A1A" stroke-width="2.2" stroke-linejoin="round" d="M38.56,49.02A12,6 -24 0,0 43.44,59.98C48.92,57.54 51,51 54,45.5C51,47 44.04,46.58 38.56,49.02Z"/>
+      <path fill="#C8CDD2" stroke="#1A1A1A" stroke-width="2.2" stroke-linejoin="round" d="M69.44,49.02A12,6 24 0,1 64.56,59.98C59.08,57.54 57,51 54,45.5C57,47 63.96,46.58 69.44,49.02Z"/>
+      <path fill="#FFFFFF" stroke="#1A1A1A" stroke-width="2.2" stroke-linejoin="round" d="M37.19,41.72A13.5,7.5 -14 0,0 40.81,56.28C48.09,54.47 50.5,48.5 54,45.5C50.5,44 44.47,39.91 37.19,41.72Z"/>
+      <path fill="#FFFFFF" stroke="#1A1A1A" stroke-width="2.2" stroke-linejoin="round" d="M70.81,41.72A13.5,7.5 14 0,1 67.19,56.28C59.91,54.47 57.5,48.5 54,45.5C57.5,44 63.53,39.91 70.81,41.72Z"/>
+    </g>
+  </defs>
+  <symbol id="icon" viewBox="18 18 72 72">
+    <circle cx="54" cy="54" r="36" fill="#A6C8E4"/>
+    <g transform="translate(0 5.2)"><use href="#bee-parts"/></g>
+  </symbol>
+  <symbol id="bee" viewBox="22 24 64 59">
+    <g transform="translate(0 5.2)"><use href="#bee-parts"/></g>
+  </symbol>
+  <symbol id="skep" viewBox="0 0 150 136">
+    <ellipse cx="75" cy="126" rx="70" ry="5" fill="#1A1A1A" opacity=".15"/>
+    <g stroke="#1A1A1A" stroke-width="3" stroke-linejoin="round">
+      <rect x="57" y="10" width="36" height="22" rx="11" fill="#E9B230"/>
+      <rect x="43" y="26" width="64" height="24" rx="12" fill="#F7CB46"/>
+      <rect x="31" y="45" width="88" height="25" rx="12.5" fill="#E9B230"/>
+      <rect x="21" y="65" width="108" height="26" rx="13" fill="#F7CB46"/>
+      <rect x="13" y="86" width="124" height="28" rx="14" fill="#E9B230"/>
+      <path d="M61 114v-9a14 14 0 0 1 28 0v9Z" fill="#1A1A1A"/>
+    </g>
+    <rect x="6" y="113" width="138" height="11" rx="4" fill="#C98B4B" stroke="#1A1A1A" stroke-width="3"/>
+    <path d="M40 33h10M36 74h14M28 95h16M98 54h10" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round" opacity=".7"/>
+  </symbol>
+  <symbol id="flower" viewBox="0 0 44 70">
+    <path d="M22 30v40" stroke="#1A1A1A" stroke-width="2.6" stroke-linecap="round"/>
+    <path d="M22 52c-8-1-12-6-12-11 7 0 11 4 12 11Z" fill="#7DB46A" stroke="#1A1A1A" stroke-width="2.4" stroke-linejoin="round"/>
+    <g fill="#FFFFFF" stroke="#1A1A1A" stroke-width="2.4"><circle cx="22" cy="12" r="7"/><circle cx="31" cy="19" r="7"/><circle cx="28" cy="30" r="7"/><circle cx="16" cy="30" r="7"/><circle cx="13" cy="19" r="7"/></g>
+    <circle cx="22" cy="22" r="6.5" fill="#F7CB46" stroke="#1A1A1A" stroke-width="2.4"/>
+  </symbol>
+  <symbol id="flowers" viewBox="0 0 92 100">
+    <use href="#flower" x="0" y="30" width="44" height="70"/>
+    <use href="#flower" x="40" y="0" width="52" height="100"/>
+  </symbol>
+  <symbol id="cloud" viewBox="0 0 240 92">
+    <g fill="#D3E2F3" transform="translate(0 7)"><rect x="8" y="54" width="224" height="28" rx="14"/><circle cx="62" cy="54" r="28"/><circle cx="114" cy="42" r="36"/><circle cx="166" cy="52" r="28"/><circle cx="202" cy="62" r="20"/></g>
+    <g fill="#F0F7FE"><rect x="8" y="54" width="224" height="28" rx="14"/><circle cx="62" cy="54" r="28"/><circle cx="114" cy="42" r="36"/><circle cx="166" cy="52" r="28"/><circle cx="202" cy="62" r="20"/></g>
+  </symbol>
+  <symbol id="cloud-b" viewBox="0 0 200 80">
+    <g fill="#D3E2F3" transform="translate(0 7)"><rect x="6" y="46" width="188" height="26" rx="13"/><circle cx="48" cy="48" r="22"/><circle cx="88" cy="34" r="28"/><circle cx="134" cy="40" r="24"/><circle cx="166" cy="52" r="16"/></g>
+    <g fill="#F0F7FE"><rect x="6" y="46" width="188" height="26" rx="13"/><circle cx="48" cy="48" r="22"/><circle cx="88" cy="34" r="28"/><circle cx="134" cy="40" r="24"/><circle cx="166" cy="52" r="16"/></g>
+  </symbol>
+  <!-- Monero symbol, from the Monero Project's logo (orange, white M, band in pure black) -->
+  <symbol id="xmr-logo" viewBox="0 0 1430 1430">
+    <circle cx="715" cy="715" r="615" fill="#FFFFFF"/>
+    <path fill="#FFFFFF" d="M33 931H1397A715 715 0 0 1 1319 1097H111A715 715 0 0 1 33 931Z"/>
+    <path fill="#F16822" d="M715 0C320 0 0 320 0 715C0 794 13 870 36 941L250 941L250 339L715 804L1180 339L1180 941L1394 941C1418 870 1430 794 1430 715C1431 320 1110 0 715 0Z"/>
+    <path fill="#000000" d="M608 911L406 708L406 1087L250 1087L104 1087C230 1292 456 1430 715 1430C974 1430 1201 1292 1326 1087L1180 1087L1025 1087L1025 708L822 911L715 1018L608 911Z"/>
+  </symbol>
+  <symbol id="gh" viewBox="0 0 24 24"><path fill="currentColor" d="M12 .5a11.5 11.5 0 0 0-3.64 22.41c.58.1.79-.25.79-.56v-2c-3.2.7-3.870-1.370-3.87-1.37-.53-1.330-1.280-1.690-1.280-1.690-1.050-.71.080-.7.080-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.550-2.550-.290-5.240-1.280-5.240-5.680 0-1.26.45-2.28 1.190-3.090-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.83 1.19 3.09 0 4.41-2.69 5.38-5.25 5.67.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 12 .5Z"/></symbol>
+  <symbol id="dl" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" d="M12 3v12m0 0-5-5m5 5 5-5M4 20h16"/></symbol>
+  <symbol id="copy" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2.4" stroke-linejoin="round"><rect x="8.5" y="8.5" width="12" height="12" rx="2.5"/><path d="M15.5 8.5V6a2.5 2.5 0 0 0-2.5-2.5H6A2.5 2.5 0 0 0 3.5 6v7A2.5 2.5 0 0 0 6 15.5h2.5"/></g></symbol>
+  <symbol id="tick" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" d="m5 12.5 4.5 4.5L19 7.5"/></symbol>
+  <symbol id="arrow" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" d="M5 12h14m-6-6 6 6-6 6"/></symbol>
+  <!-- Small pages: round icons for the ways to connect ADB, and for notes -->
+  <symbol id="i-usb" viewBox="0 0 48 48"><circle cx="24" cy="24" r="21" fill="#F7CB46" stroke="#1A1A1A" stroke-width="2.5"/><g fill="none" stroke="#1A1A1A" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M24 14v20.5M24 31 17.5 25.2V20.6M24 27.2l6.5-5V19"/></g><g fill="#1A1A1A"><path d="M24 9.2 27.3 14.6H20.7Z"/><circle cx="24" cy="35.6" r="2.7"/><circle cx="17.5" cy="18.6" r="2.4"/><rect x="28.3" y="14.6" width="4.4" height="4.4" rx=".6"/></g></symbol>
+  <symbol id="i-wifi" viewBox="0 0 48 48"><circle cx="24" cy="24" r="21" fill="#F7CB46" stroke="#1A1A1A" stroke-width="2.5"/><g fill="none" stroke="#1A1A1A" stroke-width="2.6" stroke-linecap="round"><path d="M11.98 18.98A17 17 0 0 1 36.02 18.98"/><path d="M15.87 22.87A11.5 11.5 0 0 1 32.13 22.87"/><path d="M19.76 26.76A6 6 0 0 1 28.24 26.76"/></g><circle cx="24" cy="31" r="2.4" fill="#1A1A1A"/></symbol>
+  <symbol id="i-phone" viewBox="0 0 48 48"><circle cx="24" cy="24" r="21" fill="#F7CB46" stroke="#1A1A1A" stroke-width="2.5"/><g stroke="#1A1A1A" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><rect x="16.5" y="11" width="15" height="26" rx="3.5" fill="#FFFFFF"/><path d="M21.5 32.5h5" fill="none"/></g></symbol>
+  <symbol id="i-ok" viewBox="0 0 48 48"><circle cx="24" cy="24" r="21" fill="#99D27F" stroke="#1A1A1A" stroke-width="3"/><path d="m15.5 24.5 6 6 11-12" fill="none" stroke="#1A1A1A" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-warn" viewBox="0 0 48 48"><circle cx="24" cy="24" r="21" fill="#F7CB46" stroke="#1A1A1A" stroke-width="3"/><path d="M24 13.5v13" stroke="#1A1A1A" stroke-width="4" stroke-linecap="round"/><circle cx="24" cy="33.5" r="2.6" fill="#1A1A1A"/></symbol>
+</svg>
+
+<a class="skip" href="#main">跳到主要內容</a>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="/zh-hant/" aria-label="Beeswax 首頁"><svg aria-hidden="true"><use href="#icon"/></svg>Beeswax</a>
+    <div class="acts">
+      <details class="langs"><summary aria-label="語言" title="語言"><svg viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><ellipse cx="12" cy="12" rx="3.8" ry="9"/><path d="M3 12h18"/></g></svg></summary><div class="lang-menu card"><p><svg viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="8" r="4"/><path d="M4.5 20.5a7.5 7.5 0 0 1 15 0"/></g></svg>真人撰寫</p><ul><li><a href="/privacy/" hreflang="en" lang="en">English</a></li></ul><p><svg viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="8" width="16" height="12" rx="3"/><path d="M12 8V4.5M1.5 13v3M22.5 13v3"/></g><circle cx="12" cy="3.6" r="1.6" fill="currentColor"/><circle cx="9" cy="13.5" r="1.6" fill="currentColor"/><circle cx="15" cy="13.5" r="1.6" fill="currentColor"/></svg>AI 翻譯</p><ul translate="no"><li><a href="/es/privacy/" hreflang="es" lang="es">Español</a></li><li><a href="/zh-hant/privacy/" hreflang="zh-Hant" lang="zh-Hant" aria-current="page">繁體中文</a></li><li><a href="/ar/privacy/" hreflang="ar" lang="ar">العربية</a></li></ul></div></details>
+      <a class="btn btn-sm btn-sky nav" href="/blog/"><span><span class="wide-only">真人</span>部落格</span></a>
+      <a class="btn btn-sm btn-light" href="https://github.com/flourish-today/beeswax"><svg aria-hidden="true"><use href="#gh"/></svg>原始碼</a>
+    </div>
+  </div>
+</header>
+<div class="mt-note"><svg viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="8" width="16" height="12" rx="3"/><path d="M12 8V4.5M1.5 13v3M22.5 13v3"/></g><circle cx="12" cy="3.6" r="1.6" fill="currentColor"/><circle cx="9" cy="13.5" r="1.6" fill="currentColor"/><circle cx="15" cy="13.5" r="1.6" fill="currentColor"/></svg><p>本頁由 AI 從英文翻譯。 <a href="/privacy/" hreflang="en" lang="en">閱讀英文原文</a></p></div>
+
+<main id="main" class="page">
+  <header class="page-head">
+    <div class="flight b-l flip wide" style="--dx:380px;--y:-6px;--w:150px;--tilt:4deg;--ym:-44px" aria-hidden="true"><svg class="path" viewBox="0 0 200 90"><path d="M196 38C160 38 140 50 100 60C60 70 40 0 4 20" fill="none" stroke="#5E8FBA" stroke-width="2.5" stroke-linecap="round" stroke-dasharray="2 9" stroke-dashoffset="-4" opacity=".7" vector-effect="non-scaling-stroke"/></svg><span class="buzz"><svg><use href="#bee"/></svg><span class="bzz">bz</span></span></div>
+    <svg class="cloud nm" aria-hidden="true" style="top:-40px;right:-40px;width:180px;height:72px;opacity:0.55"><use href="#cloud-b"/></svg>
+    <svg class="cloud nm" aria-hidden="true" style="top:300px;left:-60px;width:220px;height:84px;opacity:0.6"><use href="#cloud"/></svg>
+    <div class="wrap">
+      <h1>隱私與安全性</h1>
+      <p class="lead">Beeswax 不會收集或分享任何個人資料。它沒有遙測、只有一項權限，也不連網路。它支援可重現建置，讓你可以驗證在裝置上執行的就是公開的原始碼。</p>
+      <ul class="contents" aria-label="本頁內容"><li><a href="#risks-to-using-beeswax"><svg aria-hidden="true"><use href="#arrow"></use></svg>使用 Beeswax 的風險</a></li><li><a href="#verifying-a-release"><svg aria-hidden="true"><use href="#arrow"></use></svg>驗證版本</a></li><li><a href="#reproducible-builds"><svg aria-hidden="true"><use href="#arrow"></use></svg>可重現建置</a></li><li><a href="#notes"><svg aria-hidden="true"><use href="#arrow"></use></svg>GrapheneOS 的說法</a></li><li><a href="#device-management-apis-used"><svg aria-hidden="true"><use href="#arrow"></use></svg>使用的裝置管理 API</a></li><li><a href="#apis-used-to-read-the-phone"><svg aria-hidden="true"><use href="#arrow"></use></svg>用來讀取手機資訊的 API</a></li></ul>
+    </div>
+  </header>
+  <section class="part" aria-labelledby="risks-to-using-beeswax">
+    <svg class="cloud" aria-hidden="true" style="top:250px;right:-24px;width:180px;height:69px;opacity:0.5"><use href="#cloud"/></svg>
+    <div class="wrap">
+      <h2 id="risks-to-using-beeswax">使用 Beeswax 的風險</h2>
+      <div class="card sheet">
+<ul><li>Beeswax 是裝置擁有者應用程式，擁有遠超過一般應用程式的權力。Beeswax 只使用下方列出的權力，但未來的更新有可能，例如，讓 Beeswax 清除你的裝置。所有裝置擁有者應用程式都有這個風險。Beeswax 支援可重現建置，並在下方記錄了它使用的所有裝置管理 API。</li><li>如果在 Beeswax 鎖定時遺失鎖定碼，除非事先開啟了遺失鎖定碼復原，否則要解除封鎖應用程式或允許新的應用程式，就必須恢復原廠設定。</li><li>使用 Beeswax，代表你是以非標準的方式使用 Android。Beeswax 預設會封鎖瀏覽器，包括內建瀏覽器。GrapheneOS 認可裝置擁有者是管理裝置的標準方式，而目前 ADB 是設定裝置擁有者的唯一方法。[1]</li></ul>
+      </div>
+    </div>
+  <section class="part" aria-labelledby="verifying-a-release">
+    <svg class="cloud nm" aria-hidden="true" style="top:70px;left:-40px;width:220px;height:88px;opacity:0.55"><use href="#cloud-b"></use></svg>
+    <div class="wrap">
+      <h2 id="verifying-a-release">驗證版本</h2>
+      <div class="card sheet">
+<p>使用應用程式驗證工具，搭配下方的套件名稱和雜湊值。Beeswax 已通過<a href="https://github.com/privacyguides/verified-apps/issues/7308">網域驗證</a>，並已<a href="https://github.com/privacyguides/verified-apps/issues/7307">提交</a>至 Privacy Guides 的 <a href="https://github.com/privacyguides/verified-apps">verified-apps</a> 資料庫。</p>
+<div class="copyable"><button class="copy" type="button" data-copy="code1" aria-label="複製" hidden=""><svg class="idle" aria-hidden="true"><use href="#copy"></use></svg><svg class="done" aria-hidden="true"><use href="#tick"></use></svg></button><pre id="code1">org.getflourish.beeswax
+F5:37:A3:91:23:40:95:AC:42:53:85:D4:9E:B0:AA:43:C8:ED:84:4D:FC:84:15:F2:1C:C4:BF:63:52:86:34:54</pre></div>
+      </div>
+    </div>
+  </section>
+  <section class="part" aria-labelledby="reproducible-builds">
+    <div class="flight b-r to-left flip" style="--dx:260px;--y:30px;--w:190px;--tilt:6deg" aria-hidden="true"><svg class="path" viewBox="0 0 200 90"><path d="M4 60C30 70 50 30 80 40s10 34-12 26S90 10 130 18s46 30 66 22" fill="none" stroke="#5E8FBA" stroke-width="2.5" stroke-linecap="round" stroke-dasharray="2 9" stroke-dashoffset="-4" opacity=".7" vector-effect="non-scaling-stroke"/></svg><span class="buzz"><svg><use href="#bee"/></svg><span class="bzz">bz</span></span></div>
+    <svg class="cloud" aria-hidden="true" style="top:560px;right:-30px;width:200px;height:77px;opacity:0.5"><use href="#cloud"/></svg>
+    <svg class="cloud" aria-hidden="true" style="top:980px;left:4%;width:150px;height:57px;opacity:0.45"><use href="#cloud"/></svg>
+    <div class="wrap">
+      <h2 id="reproducible-builds">可重現建置</h2>
+      <div class="card sheet">
+<p>重現 Beeswax 的建置，就能確認發布的 APK 是由公開的原始碼建置而成。你的建置結果會和發布版本的每個檔案都相同，只有簽章不同。</p><p>開放原始碼並支援可重現建置，不代表已有第三方確認程式碼安全，或確認建置結果相符。</p>
+<p>你需要：</p>
+<ul><li>JDK 21，例如 <a href="https://adoptium.net/temurin/releases/?version=21">Temurin 21</a>。如果你安裝了不只一個 Java，請將 <code>JAVA_HOME</code> 設為 Java 21 的資料夾。確認 <code>java -version</code> 顯示 21。</li><li><a href="https://services.gradle.org/distributions/gradle-9.5.1-bin.zip">Gradle 9.5.1</a>，解壓縮後將它的 <code>bin</code> 資料夾加入 <code>PATH</code>，讓 <code>gradle</code> 指令可以使用。套件管理工具通常會安裝較新的版本，結果會不相符。</li><li>Android SDK，包含 platform 37.0 和 build-tools 37.0.0，可從 Android Studio 或 Google 的<a href="https://developer.android.com/studio#command-line-tools-only">命令列工具</a>取得。將 <code>ANDROID_HOME</code> 設為 SDK 資料夾。使用命令列工具時，用 <code>sdkmanager --sdk_root=&quot;$ANDROID_HOME&quot; &quot;platforms;android-37.0&quot; &quot;build-tools;37.0.0&quot;</code> 安裝這些元件。</li></ul>
+<ol><li><p>取得該版本的原始碼並建置：</p>
+<div class="copyable"><button class="copy" type="button" data-copy="code2" aria-label="複製" hidden><svg class="idle" aria-hidden="true"><use href="#copy"/></svg><svg class="done" aria-hidden="true"><use href="#tick"/></svg></button><pre id="code2">git clone https://github.com/flourish-today/beeswax.git
+cd beeswax
+git checkout v1.04
+gradle --no-daemon :app:assembleRelease -Pandroid.aapt2FromMavenOverride="$ANDROID_HOME/build-tools/37.0.0/aapt2"</pre></div></li><li><p>從 <a href="https://github.com/flourish-today/beeswax/releases/tag/v1.04">v1.04 版本</a>下載 <code>Beeswax-1.04.apk</code> 到 <code>beeswax</code> 資料夾。</p></li><li><p>解開兩個 APK 並比較：</p>
+<div class="copyable"><button class="copy" type="button" data-copy="code3" aria-label="複製" hidden=""><svg class="idle" aria-hidden="true"><use href="#copy"></use></svg><svg class="done" aria-hidden="true"><use href="#tick"></use></svg></button><pre id="code3">mkdir rel mine
+unzip -q Beeswax-1.04.apk -d rel
+unzip -q app/build/outputs/apk/release/app-release-unsigned.apk -d mine
+diff -rq rel mine &amp;&amp; echo MATCH</pre></div></li></ol>
+<p>如果顯示 <code>MATCH</code>，代表發布版本的內容和你建置的完全相同。</p>
+<div class="copyable"><button class="copy" type="button" data-copy="code4" aria-label="複製" hidden=""><svg class="idle" aria-hidden="true"><use href="#copy"></use></svg><svg class="done" aria-hidden="true"><use href="#tick"></use></svg></button><pre id="code4">sha256sum app/build/outputs/apk/release/app-release-unsigned.apk</pre></div>
+<p>歡迎在 <a href="https://github.com/flourish-today/beeswax/issues">issue</a> 中分享結果。</p>
+      </div>
+    </div>
+  </section>
+  <section class="part" aria-labelledby="notes">
+    <div class="flight b-l flip" style="--dx:120px;--y:-4px;--w:160px;--tilt:-14deg" aria-hidden="true"><svg class="path" viewBox="0 0 200 90"><path d="M196 38C160 38 126 66 88 68C50 70 32 38 48 30C64 22 76 38 64 56C52 74 26 84 4 70" fill="none" stroke="#5E8FBA" stroke-width="2.5" stroke-linecap="round" stroke-dasharray="2 9" stroke-dashoffset="-4" opacity=".7" vector-effect="non-scaling-stroke"/></svg><span class="buzz"><svg><use href="#bee"/></svg><span class="bzz">bzzz</span></span></div>
+    <svg class="cloud nm" aria-hidden="true" style="top:40px;right:6%;width:170px;height:68px;opacity:0.5"><use href="#cloud-b"/></svg>
+    <svg class="cloud" aria-hidden="true" style="top:520px;left:-50px;width:230px;height:88px;opacity:0.55"><use href="#cloud"/></svg>
+    <div class="wrap">
+      <h2 id="notes">GrapheneOS 談裝置管理</h2>
+      <div class="card sheet">
+<p>[1] GrapheneOS 關於 Beeswax 這類應用程式的相關貼文。這些內容並非針對 Beeswax，而是針對一般的裝置管理應用程式。</p>
+<p><a href="https://xxcancel.com/GrapheneOS/status/1422158415728627715">推文一（2021 年 8 月）</a></p>
+<blockquote><p>裝置管理 API 已經運作得很好。你只需要把這些權限授予裝置管理應用程式。Play 可能支援這項功能。我們的設定精靈沒有整合將裝置政策管理員設為裝置擁有者的功能，但這對工作資料夾來說不是問題。</p></blockquote>
+<p><a href="https://xxcancel.com/GrapheneOS/status/2023608038637146442">推文二（2026 年 2 月）</a></p>
+<blockquote><p>MDM 應用程式仍在沙箱中執行，只能做特定裝置管理應用程式允許的事。ADB shell 的存取權限遠大於裝置政策擁有者的權限。只是不要安裝並啟用一個使用主要用來停用大量功能的 API 的應用程式。</p></blockquote>
+      </div>
+      <p class="more"><a href="/zh-hant/privacy-policy/"><svg aria-hidden="true"><use href="#doc"/></svg>隱私權政策</a></p>
+    </div>
+  </section>
+  <section class="part" aria-labelledby="device-management-apis-used">
+    <svg class="cloud" aria-hidden="true" style="top:560px;left:3%;width:150px;height:57px;opacity:0.45"><use href="#cloud"/></svg>
+    <svg class="cloud" aria-hidden="true" style="top:1060px;right:-40px;width:230px;height:92px;opacity:0.6"><use href="#cloud-b"/></svg>
+    <svg class="cloud" aria-hidden="true" style="top:1640px;right:4%;width:200px;height:77px;opacity:0.55"><use href="#cloud"/></svg>
+    <div class="wrap">
+      <h2 id="device-management-apis-used">使用的裝置管理 API</h2>
+      <div class="card sheet">
+<p>Beeswax 負責任地使用裝置擁有者能力，只使用它運作所需的這些裝置管理 API：</p>
+<details><summary>全部 14 個 API<span class="plus" aria-hidden="true"></span></summary><div class="table"><table><thead><tr><th>用途</th><th>Android API</th><th>時機</th></tr></thead><tbody><tr><td>禁止透過「設定」新增不受管理的使用者</td><td><code>DevicePolicyManager.<wbr>addUserRestriction</code>，搭配 <code>DISALLOW_ADD_USER</code></td><td>鎖定時</td></tr><tr><td>封鎖偵錯功能，讓 ADB 無法用來繞過鎖定</td><td><code>DevicePolicyManager.<wbr>addUserRestriction</code> 和 <code>clearUserRestriction</code>，搭配 <code>DISALLOW_DEBUGGING_FEATURES</code></td><td>啟用 Beeswax 時、鎖定時，以及關閉或開啟「Allow developer options」時</td></tr><tr><td>禁止從「設定」恢復原廠設定</td><td><code>DevicePolicyManager.<wbr>addUserRestriction</code> 和 <code>clearUserRestriction</code>，搭配 <code>DISALLOW_FACTORY_RESET</code></td><td>開啟或關閉「Block factory reset」時</td></tr><tr><td>鎖定私人 DNS</td><td><code>DevicePolicyManager.<wbr>addUserRestriction</code> 和 <code>clearUserRestriction</code>，搭配 <code>DISALLOW_CONFIG_PRIVATE_DNS</code></td><td>開啟或關閉「Lock private DNS」時</td></tr><tr><td>開啟自動設定時間和時區，並禁止更改時間</td><td><code>DevicePolicyManager.<wbr>setAutoTimeEnabled</code>、<code>setAutoTimeZoneEnabled</code>、<code>addUserRestriction</code> 和 <code>clearUserRestriction</code>，搭配 <code>DISALLOW_CONFIG_DATE_TIME</code></td><td>開啟或關閉「Lock date and time」時</td></tr><tr><td>建立由 Beeswax 管理的使用者，包含所有內建應用程式，以及擁有者設定檔的鎖定碼（其 salt 和雜湊值）、應用程式選擇、排程和遺失鎖定碼復原的複本</td><td><code>DevicePolicyManager.<wbr>createAndManageUser</code></td><td>在「More settings」中建立使用者時</td></tr><tr><td>在 Android 15 以上版本的受管理使用者中封鎖私人空間</td><td><code>DevicePolicyManager.<wbr>addUserRestriction</code>，搭配 <code>DISALLOW_ADD_PRIVATE_PROFILE</code></td><td>該使用者第一次啟動時</td></tr><tr><td>封鎖和允許應用程式</td><td><code>DevicePolicyManager.<wbr>setApplicationHidden</code></td><td>在你鎖定、關閉某個應用程式，或在鎖定狀態下安裝應用程式時封鎖，Guard 啟動時也會再次封鎖。在你開啟某個應用程式時允許該應用程式，停用時則允許所有應用程式</td></tr><tr><td>暫停排程中的應用程式，它們會以灰色留在主畫面上，無法開啟</td><td><code>DevicePolicyManager.<wbr>setPackagesSuspended</code></td><td>在排程時段內，且「Use scheduled blocks」開啟時</td></tr><tr><td>禁止解除安裝已封鎖或暫停的內建應用程式，讓「解除安裝更新」無法帶回未封鎖的版本</td><td><code>DevicePolicyManager.<wbr>setUninstallBlocked</code></td><td>在該應用程式被封鎖或暫停期間</td></tr><tr><td>開啟和關閉 Guard，也就是 Beeswax 負責偵測新應用程式的背景服務</td><td><code>PackageManager.<wbr>setComponentEnabledSetting</code>（僅用於 Guard）</td><td>鎖定時開啟，停用時關閉</td></tr><tr><td>開啟備份服務，因為設定裝置擁有者時 Android 會將它關閉</td><td><code>DevicePolicyManager.<wbr>setBackupServiceEnabled</code></td><td>啟用 Beeswax 時，以及每次它的畫面開啟或變更時</td></tr><tr><td>解除上述所有由它設定的限制</td><td><code>DevicePolicyManager.<wbr>clearUserRestriction</code></td><td>停用時</td></tr><tr><td>移除自己的裝置擁有者身分，或從受管理使用者中移除</td><td><code>DevicePolicyManager.<wbr>clearDeviceOwnerApp</code>、<code>clearProfileOwner</code></td><td>停用時</td></tr></tbody></table></div></details>
+      </div>
+    </div>
+  </section>
+  <section class="part" aria-labelledby="apis-used-to-read-the-phone">
+    <div class="flight b-r to-left" style="--dx:290px;--y:-4px;--w:176px;--tilt:-8deg" aria-hidden="true"><svg class="path" viewBox="0 0 200 90"><path d="M196 38C160 38 126 66 88 68C50 70 32 38 48 30C64 22 76 38 64 56C52 74 26 84 4 70" fill="none" stroke="#5E8FBA" stroke-width="2.5" stroke-linecap="round" stroke-dasharray="2 9" stroke-dashoffset="-4" opacity=".7" vector-effect="non-scaling-stroke"/></svg><span class="buzz"><svg><use href="#bee"/></svg><span class="bzz">bzzz</span></span></div>
+    <svg class="cloud nm" aria-hidden="true" style="top:30px;left:5%;width:170px;height:68px;opacity:0.5"><use href="#cloud-b"/></svg>
+    <svg class="cloud" aria-hidden="true" style="top:820px;right:3%;width:150px;height:57px;opacity:0.45"><use href="#cloud"/></svg>
+    <svg class="cloud" aria-hidden="true" style="top:1320px;left:-60px;width:260px;height:104px;opacity:0.6"><use href="#cloud-b"/></svg>
+    <div class="wrap">
+      <h2 id="apis-used-to-read-the-phone">用來讀取手機資訊的 API</h2>
+      <div class="card sheet">
+<p>這些 API 只會讀取，不會變更任何東西。</p>
+<details><summary>全部 12 個 API<span class="plus" aria-hidden="true"></span></summary><div class="table"><table><thead><tr><th>用途</th><th>Android API</th><th>時機</th></tr></thead><tbody><tr><td>列出手機上的應用程式</td><td><code>PackageManager.<wbr>getInstalledPackages</code>、<code>PackageManager.<wbr>getPackageInfo</code></td><td>每次 Beeswax 顯示清單，或封鎖、允許應用程式時</td></tr><tr><td>找出瀏覽器（自稱瀏覽器的應用程式，以及能開啟任何網頁連結的應用程式）和有主畫面圖示的應用程式，讓內建應用程式也會列出</td><td><code>PackageManager.<wbr>queryIntentActivities</code></td><td>Beeswax 顯示清單時，以及鎖定時</td></tr><tr><td>顯示每個應用程式的名稱和圖示</td><td><code>ApplicationInfo.<wbr>loadLabel</code>、<code>ApplicationInfo.<wbr>loadIcon</code></td><td>Beeswax 顯示清單時</td></tr><tr><td>找出你已開啟的鍵盤，讓它們永遠不會被列出或封鎖</td><td><code>InputMethodManager.<wbr>getEnabledInputMethodList</code></td><td>每次 Beeswax 顯示清單或封鎖應用程式時</td></tr><tr><td>找出「設定」以及正在使用的內建電話、訊息和主畫面應用程式，讓它們永遠不會被列出或封鎖</td><td><code>TelecomManager.<wbr>getDefaultDialerPackage</code>、<code>Telephony.<wbr>Sms.getDefaultSmsPackage</code>、<code>PackageManager.<wbr>resolveActivity</code>、<code>PackageManager.<wbr>queryIntentActivities</code></td><td>每次 Beeswax 顯示清單或封鎖應用程式時</td></tr><tr><td>顯示哪些應用程式已封鎖，並找出所有已封鎖的應用程式以重新允許</td><td><code>DevicePolicyManager.<wbr>isApplicationHidden</code></td><td>Beeswax 在鎖定狀態下顯示清單時，以及停用時</td></tr><tr><td>依照 Android 中的實際狀態顯示「More settings」的開關</td><td><code>DevicePolicyManager.<wbr>getUserRestrictions</code></td><td>開啟「More settings」時</td></tr><tr><td>讀取「設定」中的私人 DNS，讓「Lock private DNS」可以顯示它，並在沒有設定時拒絕開啟</td><td><code>DevicePolicyManager.<wbr>getGlobalPrivateDnsMode</code>、<code>DevicePolicyManager.<wbr>getGlobalPrivateDnsHost</code></td><td>開啟「More settings」時</td></tr><tr><td>找出哪些排程中的應用程式已暫停，以及所有已暫停的應用程式以解除暫停</td><td><code>DevicePolicyManager.<wbr>isPackageSuspended</code></td><td>螢幕開啟且 Beeswax 鎖定時每分鐘一次，以及停用時</td></tr><tr><td>找出所有被 Beeswax 禁止解除安裝的應用程式，以解除限制</td><td><code>DevicePolicyManager.<wbr>isUninstallBlocked</code></td><td>停用時</td></tr><tr><td>第一次鎖定前檢查是否有其他使用者</td><td><code>DevicePolicyManager.<wbr>getSecondaryUsers</code></td><td>輕觸「Lock」時，以及確認鎖定碼時</td></tr><tr><td>檢查 Beeswax 是否為裝置擁有者，或是否管理這位使用者</td><td><code>DevicePolicyManager.<wbr>isDeviceOwnerApp</code>、<code>isProfileOwnerApp</code></td><td>每次 Beeswax 的畫面開啟或變更時</td></tr></tbody></table></div></details>
+      </div>
+    </div>
+  </section>
+</main>
+
+<div class="ground" aria-hidden="true">
+  <svg class="skep"><use href="#skep"/></svg>
+  <svg class="flowers-b"><use href="#flower"/></svg>
+  <svg class="flowers-a"><use href="#flowers"/></svg>
+  <span class="buzz bee-door"><svg><use href="#bee"/></svg><span class="bzz">bzz bzz</span></span>
+  <span class="buzz bee-flower"><svg><use href="#bee"/></svg><span class="bzz">bz</span></span>
+  <svg class="trail-low" viewBox="0 0 220 90"><path d="M216 42C200 50 204 28 150 20C96 12 62 68 86 78C110 88 130 64 100 52C70 40 40 80 4 70" fill="none" stroke="#5E8FBA" stroke-width="2.5" stroke-linecap="round" stroke-dasharray="2 9" stroke-dashoffset="-4" opacity=".7"/></svg>
+  <span class="buzz bee-low"><svg><use href="#bee"/></svg><span class="bzz">bzzzz</span></span>
+  <div class="grass"></div>
+</div>
+
+<footer>
+  <div class="wrap foot">
+    <div>
+      <a class="brand" href="/zh-hant/"><svg aria-hidden="true"><use href="#icon"/></svg>Beeswax</a>
+      <p>Beeswax 依據 <a href="/zh-hant/license/">CC0 1.0</a> 貢獻至公眾領域。</p>
+    </div>
+    <div>
+      <h3>了解更多</h3>
+      <ul>
+        <li><a href="/zh-hant/setup/">設定指南</a></li>
+        <li><a href="/zh-hant/faq/">常見問題</a></li>
+        <li><a href="/zh-hant/privacy/">隱私與安全性</a></li>
+        <li><a href="/blog/">真人部落格</a></li>
+      </ul>
+    </div>
+    <div>
+      <h3>聯絡</h3>
+      <ul>
+        <li><a href="mailto:flourish.today@protonmail.com">flourish.today@protonmail.com</a></li>
+        <li><a href="https://smp17.simplex.im/a#OYNzLgLMY-vsrI69LroxLrhc4xkyLGpT2Q5ygNvoaAc">SimpleX</a></li>
+        <li><a href="https://github.com/flourish-today">GitHub</a></li>
+      </ul>
+    </div>
+    <div>
+      <h3>支持</h3>
+      <ul>
+        <li><a class="xmr-label" href="/zh-hant/monero/"><svg aria-hidden="true"><use href="#xmr-logo"/></svg>用 Monero 捐款</a></li>
+        <li class="xmr-box"><button class="copy" type="button" data-copy="xmr" aria-label="複製" hidden><svg class="idle" aria-hidden="true"><use href="#copy"/></svg><svg class="done" aria-hidden="true"><use href="#tick"/></svg></button><span class="xmr" id="xmr">82omZG3aUU7gqJhR6dZGSReYvKD7kHFuxj5MGKMAGiJdcSYLnMb9Nky9UBxeuadSSzCNYpwfUueQBdQPEaTXmLH4Tkmbv39</span></li>
+      </ul>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>

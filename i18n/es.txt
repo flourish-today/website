@@ -1,0 +1,698 @@
+
+# /
+en: Beeswax – Create a dumbphone on Android
+es: Beeswax – Convierte tu Android en un teléfono básico
+en: Beeswax blocks web browsers, newly installed apps and any app you pick until you enter your lock code. Open source, no network access, one permission.
+es: Beeswax bloquea los navegadores web, las apps que instales y cualquier app que elijas hasta que introduzcas tu código de bloqueo. Código abierto, sin acceso a la red, un solo permiso.
+en: Beeswax: Create a dumbphone on Android
+es: Beeswax: convierte tu Android en un teléfono básico
+en: Skip to content
+es: Saltar al contenido
+en: Beeswax home
+es: Inicio de Beeswax
+en: <svg aria-hidden="true"><use href="#icon"/></svg>Beeswax
+es: =
+en: <span class="wide-only">Human </span>Blog
+es: Blog<span class="wide-only"> humano</span>
+en: <svg aria-hidden="true"><use href="#gh"/></svg>Source
+es: <svg aria-hidden="true"><use href="#gh"/></svg>Código
+en: Create a <span class="stick">dumbphone</span><br>on <span class="stick green">Android</span>
+es: Convierte tu <span class="stick green">Android</span><br>en un <span class="stick">teléfono básico</span>
+en: Beeswax blocks web browsers, newly installed apps and any app you pick until you enter your lock code. Give the code to someone you trust, or put it somewhere inconvenient.
+es: Beeswax bloquea los navegadores web, las apps que instales y cualquier app que elijas hasta que introduzcas tu código de bloqueo. Dale el código a alguien de confianza o guárdalo en un sitio poco accesible.
+en: <svg aria-hidden="true"><use href="#dl"/></svg>Download
+es: <svg aria-hidden="true"><use href="#dl"/></svg>Descargar
+en: <svg aria-hidden="true"><use href="#list"/></svg>Setup guide
+es: <svg aria-hidden="true"><use href="#list"/></svg>Guía de configuración
+en: App drawer before locking, with Brave, Instagram, Vanadium and YouTube
+es: Cajón de apps antes de bloquear, con Brave, Instagram, Vanadium y YouTube
+en: Before
+es: Antes
+en: App drawer after locking, without Brave, Instagram, Vanadium and YouTube
+es: Cajón de apps después de bloquear, sin Brave, Instagram, Vanadium ni YouTube
+en: After
+es: Después
+en: Screenshots
+es: Capturas de pantalla
+en: Steps
+es: Pasos
+en: Beeswax before locking: Brave, Instagram, Vanadium and YouTube under Blocked; Aurora Store, Bitwarden, Obtainium, Organic Maps and Signal under Allowed
+es: Beeswax antes de bloquear: Brave, Instagram, Vanadium y YouTube en «Blocked»; Aurora Store, Bitwarden, Obtainium, Organic Maps y Signal en «Allowed»
+en: Pick what to block
+es: Elige qué bloquear
+en: The new lock code, shown once to save
+es: El nuevo código de bloqueo, que se muestra una sola vez para que lo guardes
+en: Save your lock code
+es: Guarda tu código de bloqueo
+en: Beeswax locked, asking for the lock code
+es: Beeswax bloqueado, pidiendo el código de bloqueo
+en: Lock it
+es: Bloquéalo
+en: Aurora Store downloading Subway Surfers
+es: Aurora Store descargando Subway Surfers
+en: Later, you install a game
+es: Más tarde, instalas un juego
+en: The apps list: Subway Surfers, outlined, is already under Blocked
+es: La lista de apps: Subway Surfers, resaltado, ya está en «Blocked»
+en: It's blocked until you enter your code
+es: Queda bloqueado hasta que introduzcas tu código
+en: Features
+es: Funciones
+en: Block any app
+es: Bloquea cualquier app
+en: Pick any app, like Instagram or YouTube, and it disappears from your phone.
+es: Elige cualquier app, como Instagram o YouTube, y desaparece de tu teléfono.
+en: Block browsers
+es: Bloquea navegadores
+en: Block any browser, even the built-in one that can't be uninstalled.
+es: Bloquea cualquier navegador, incluso el que viene integrado y no se puede desinstalar.
+en: Block new apps
+es: Bloquea apps nuevas
+en: Every app you install after locking is blocked to prevent bypassing.
+es: Toda app que instales después de bloquear queda bloqueada, para que no puedas saltarte el bloqueo.
+en: No easy bypass
+es: Sin forma fácil de saltárselo
+en: Access requires the lock code, a factory reset, or a recovery wait you enabled beforehand.
+es: Para acceder hace falta el código de bloqueo, un restablecimiento de fábrica o una espera de recuperación que hayas activado antes.
+en: More features<svg aria-hidden="true"><use href="#arrow"/></svg>
+es: Más funciones<svg aria-hidden="true"><use href="#arrow"/></svg>
+en: Privacy and security
+es: Privacidad y seguridad
+en: Beeswax collects and shares no personal data.
+es: Beeswax no recopila ni comparte datos personales.
+en: No
+es: Sin
+en: network access
+es: acceso a la red
+en: permission
+es: permiso
+en: reproducible builds
+es: compilaciones reproducibles
+en: <svg aria-hidden="true"><use href="#doc"/></svg>Privacy and security
+es: <svg aria-hidden="true"><use href="#doc"/></svg>Privacidad y seguridad
+en: Setup
+es: Configuración
+en: You'll need ADB on a computer or on the phone itself, and no accounts or users on the phone while you set the device owner.
+es: Necesitarás ADB en un ordenador o en el propio teléfono, y que el teléfono no tenga cuentas ni otros usuarios mientras configuras el propietario del dispositivo.
+en: Install Beeswax and make it device owner with one ADB command.
+es: Instala Beeswax y conviértelo en propietario del dispositivo con un solo comando de ADB.
+en: Lock Beeswax and keep the lock code somewhere you can't easily reach.
+es: Bloquea Beeswax y guarda el código de bloqueo en algún sitio al que no llegues con facilidad.
+en: Use the code whenever you want to change which apps are blocked.
+es: Usa el código cuando quieras cambiar qué apps están bloqueadas.
+en: <svg aria-hidden="true"><use href="#list"></use></svg>Full Setup guide
+es: <svg aria-hidden="true"><use href="#list"></use></svg>Guía de configuración completa
+en: FAQ
+es: Preguntas frecuentes
+en: Does Beeswax work on my phone?<span class="plus" aria-hidden="true"></span>
+es: ¿Funciona Beeswax en mi teléfono?<span class="plus" aria-hidden="true"></span>
+en: Beeswax supports Android 13 and newer and uses standard Android APIs.
+es: Beeswax es compatible con Android 13 y versiones posteriores, y usa las API estándar de Android.
+en: Do I need a computer or a factory reset?<span class="plus" aria-hidden="true"></span>
+es: ¿Necesito un ordenador o un restablecimiento de fábrica?<span class="plus" aria-hidden="true"></span>
+en: You need ADB during setup. You can use a computer with wireless debugging, USB debugging, or on your phone directly with Termux. Android only lets Beeswax manage a phone with no accounts, no other user profiles and no Private Spaces, so you remove those first.
+es: Necesitas ADB durante la configuración. Puedes usar un ordenador con depuración inalámbrica o depuración por USB, o hacerlo directamente en el teléfono con Termux. Android solo deja que Beeswax gestione un teléfono sin cuentas, sin otros perfiles de usuario y sin Espacio privado, así que primero tienes que quitarlos.
+en: What if I forget my lock code?<span class="plus" aria-hidden="true"></span>
+es: ¿Y si olvido mi código de bloqueo?<span class="plus" aria-hidden="true"></span>
+en: To prevent losing access while preserving a strong lock, Beeswax offers a Lost code recovery feature that you can configure to reset your lock code after requesting to reset and waiting the configured amount of time.
+es: Para que no pierdas el acceso y el bloqueo siga siendo firme, Beeswax ofrece la recuperación de código perdido («Lost code recovery»): si la activas, puedes pedir que se restablezca tu código de bloqueo y, tras esperar el tiempo que hayas configurado, poner uno nuevo.
+en: Without your lock code, you can't access new apps you install and can't access apps you've blocked. You can still export all your data and access the apps you already have.
+es: Sin tu código de bloqueo, no puedes abrir las apps nuevas que instales ni las que hayas bloqueado. Aun así, puedes exportar todos tus datos y usar las apps que ya tienes.
+en: What doesn't work with Beeswax?<span class="plus" aria-hidden="true"></span>
+es: ¿Qué no funciona con Beeswax?<span class="plus" aria-hidden="true"></span>
+en: You can't use Private Spaces.
+es: No puedes usar Espacio privado.
+en: Links that would open in a browser don't open while Beeswax is locked, unless you've allowed a browser.
+es: Los enlaces que se abrirían en un navegador no se abren mientras Beeswax está bloqueado, salvo que hayas permitido algún navegador.
+en: Apps with a built-in browser, like a help link or an in-app browser, may still open websites. Choose the apps you keep with that in mind.
+es: Las apps con un navegador integrado, como un enlace de ayuda o un navegador dentro de la app, pueden seguir abriendo webs. Tenlo en cuenta al elegir qué apps conservas.
+en: How do I remove Beeswax?<span class="plus" aria-hidden="true"></span>
+es: ¿Cómo quito Beeswax?<span class="plus" aria-hidden="true"></span>
+en: Enter your lock code, tap Unlock, then tap Deactivate and confirm.
+es: Introduce tu código de bloqueo, toca «Unlock», luego «Deactivate» y confirma.
+en: What if I have an iPhone or iPad?<span class="plus" aria-hidden="true"></span>
+es: ¿Y si tengo un iPhone o un iPad?<span class="plus" aria-hidden="true"></span>
+en: You should use Apple Configurator (<a href="https://reddit.com/r/nosurf/comments/1731ozp/how_to_turn_your_your_iphone_into_dumb_phone/">guide1</a> / <a href="https://stopa.io/post/297">guide2</a>) to manage your devices, remove the browser and prevent new app installs. A macOS device and a factory reset of your iPhone/iPad are required for the initial setup.
+es: Te conviene usar Apple Configurator (<a href="https://reddit.com/r/nosurf/comments/1731ozp/how_to_turn_your_your_iphone_into_dumb_phone/">guía 1</a> / <a href="https://stopa.io/post/297">guía 2</a>) para gestionar tus dispositivos, quitar el navegador e impedir que se instalen apps nuevas. Para la configuración inicial necesitas un Mac y restablecer de fábrica tu iPhone o iPad.
+en: <svg aria-hidden="true"><use href="#doc"/></svg>Full FAQ
+es: <svg aria-hidden="true"><use href="#doc"/></svg>Todas las preguntas frecuentes
+en: Download
+es: Descargar
+en: <svg aria-hidden="true"><use href="#gh"/></svg>Get it on GitHub<svg aria-hidden="true"><use href="#arrow"/></svg>
+es: <svg aria-hidden="true"><use href="#gh"/></svg>Descárgalo en GitHub<svg aria-hidden="true"><use href="#arrow"/></svg>
+en: <svg aria-hidden="true"><use href="#obtainium"/></svg>Add to Obtainium
+es: <svg aria-hidden="true"><use href="#obtainium"/></svg>Añadir a Obtainium
+en: Verify your download with an app verifier:
+es: Verifica tu descarga con una app verificadora:
+en: Copy
+es: Copiar
+en: Beeswax is dedicated to the public domain under the <a href="/license/">CC0 1.0</a>.
+es: Beeswax está dedicado al dominio público bajo la <a href="/license/">CC0 1.0</a>.
+en: Learn more
+es: Más información
+en: Setup guide
+es: Guía de configuración
+en: Human Blog
+es: Blog humano
+en: Contact
+es: Contacto
+en: flourish.today@protonmail.com
+es: =
+en: SimpleX
+es: =
+en: GitHub
+es: =
+en: Support
+es: Apoya el proyecto
+en: <svg aria-hidden="true"><use href="#xmr-logo"/></svg>Donate with Monero
+es: <svg aria-hidden="true"><use href="#xmr-logo"/></svg>Dona con Monero
+en: 82omZG3aUU7gqJhR6dZGSReYvKD7kHFuxj5MGKMAGiJdcSYLnMb9Nky9UBxeuadSSzCNYpwfUueQBdQPEaTXmLH4Tkmbv39
+es: =
+
+# /features/
+en: More features – Beeswax
+es: Más funciones – Beeswax
+en: Schedules, user profiles, recovery and extra settings in Beeswax.
+es: Horarios, perfiles de usuario, recuperación y ajustes adicionales de Beeswax.
+en: More features
+es: Más funciones
+en: Scheduled blocks, recovery, and more restrictions.
+es: Bloqueos programados, recuperación y más restricciones.
+en: Scheduled blocks
+es: Bloqueos programados
+en: Block chosen apps during a time window. While blocked, they are greyed out and can't be opened. Turn on Lock date and time so changing the clock can't get around a scheduled block.
+es: Bloquea las apps que elijas durante una franja horaria. Mientras están bloqueadas, aparecen en gris y no se pueden abrir. Activa «Lock date and time» para que cambiar la hora no sirva para saltarse un bloqueo programado.
+en: Lost code recovery
+es: Recuperación de código perdido
+en: Turn it on in More settings and choose a wait. If you lose your lock code, tap Lost code to start the wait, and when it ends, set a new code. Without it, a factory reset is the way back in.
+es: Actívala en «More settings» y elige un tiempo de espera. Si pierdes tu código de bloqueo, toca «Lost code» para empezar la espera y, cuando termine, pon un código nuevo. Sin ella, la única forma de volver a entrar es un restablecimiento de fábrica.
+en: Block factory reset
+es: Bloquear el restablecimiento de fábrica
+en: Prevent a factory reset from Android Settings. A factory reset from the phone's recovery screen remains possible as this is impossible for any device owner app to block. The only way to block a factory reset through recovery mode would be a custom operating system.
+es: Impide restablecer de fábrica desde los Ajustes de Android. Restablecer desde la pantalla de recuperación del teléfono sigue siendo posible, porque ninguna app propietaria del dispositivo puede bloquearlo. La única forma de bloquear un restablecimiento desde el modo de recuperación sería un sistema operativo personalizado.
+en: Lock private DNS
+es: Fijar el DNS privado
+en: Keep the private DNS host you chose in Android Settings, such as a filtering service. Set a host before turning this on. An allowed VPN app may replace it.
+es: Mantiene el servidor de DNS privado que elegiste en los Ajustes de Android, como un servicio de filtrado. Configura un servidor antes de activarlo. Una app de VPN permitida puede sustituirlo.
+en: User profiles
+es: Perfiles de usuario
+en: Create another user from More settings in the Owner profile. It starts as a copy of the Owner profile, with the same lock code, blocked apps, scheduled blocks and Lost code recovery.
+es: Crea otro usuario desde «More settings» en el perfil del propietario. Empieza como una copia del perfil del propietario, con el mismo código de bloqueo, las mismas apps bloqueadas, los bloqueos programados y la recuperación de código perdido.
+en: Allow developer options
+es: Permitir las opciones para desarrolladores
+en: Developer options are blocked by default when you activate Beeswax to prevent added attack surface and users forgetting to turn them off. You may allow them if you want through this switch in More settings.
+es: Las opciones para desarrolladores se bloquean por defecto al activar Beeswax, para no abrir vías de ataque y para que nadie se olvide de desactivarlas. Si quieres, puedes permitirlas con este interruptor en «More settings».
+
+# /setup/
+en: Setup – Beeswax
+es: Configuración – Beeswax
+en: How to set up Beeswax.
+es: Cómo configurar Beeswax.
+en: You need a phone with Android 13 or newer, and ADB on a computer or on the phone itself.
+es: Necesitas un teléfono con Android 13 o posterior, y ADB en un ordenador o en el propio teléfono.
+en: Remove every account, other user profile and Private Space from your phone, or factory reset it.
+es: Quita todas las cuentas, los demás perfiles de usuario y el Espacio privado de tu teléfono, o restablécelo de fábrica.
+en: Install Beeswax.
+es: Instala Beeswax.
+en: Turn on Developer options: in Settings → About phone, tap Build number seven times.
+es: Activa las Opciones para desarrolladores: en Ajustes → Información del teléfono, toca siete veces Número de compilación.
+en: Connect ADB, from a computer or from the phone itself. See <a href="#connecting-adb">Connecting ADB</a> below.
+es: Conecta ADB, desde un ordenador o desde el propio teléfono. Consulta <a href="#connecting-adb">Conectar ADB</a> más abajo.
+en: Run this command to activate Beeswax as the device owner:<div class="copyable"><button class="copy" type="button" data-copy="cmd" aria-label="Copy" hidden=""><svg class="idle" aria-hidden="true"><use href="#copy"></use></svg><svg class="done" aria-hidden="true"><use href="#tick"></use></svg></button><pre id="cmd">adb shell dpm set-device-owner org.getflourish.beeswax/.Receiver</pre></div>Beeswax now lists your apps.
+es: Ejecuta este comando para activar Beeswax como propietario del dispositivo:<div class="copyable"><button class="copy" type="button" data-copy="cmd" aria-label="Copiar" hidden=""><svg class="idle" aria-hidden="true"><use href="#copy"></use></svg><svg class="done" aria-hidden="true"><use href="#tick"></use></svg></button><pre id="cmd">adb shell dpm set-device-owner org.getflourish.beeswax/.Receiver</pre></div>Beeswax ya muestra tus apps.
+en: Beeswax turns off ADB and blocks Developer options as soon as you activate it, so you don't need to turn them off yourself.
+es: Beeswax desactiva ADB y bloquea las Opciones para desarrolladores en cuanto lo activas, así que no tienes que desactivarlas tú.
+en: In Beeswax, switch off every app you want blocked and configure the additional settings you want.
+es: En Beeswax, desactiva el interruptor de cada app que quieras bloquear y configura los ajustes adicionales que quieras.
+en: Tap Lock, save the lock code, type it back and tap Lock again. Save it somewhere you can't easily get to, or give it to someone you trust.
+es: Toca «Lock», guarda el código de bloqueo, vuelve a escribirlo y toca «Lock» otra vez. Guárdalo en un sitio al que no llegues con facilidad o dáselo a alguien de confianza.
+en: Congrats, you're done! The apps you switched off can no longer be opened without your lock code. See the <a href="/faq/">FAQ</a>&nbsp;if you have any questions and don't hesitate to open an issue or contact me if you're having trouble.
+es: ¡Enhorabuena, ya está! Las apps que desactivaste ya no se pueden abrir sin tu código de bloqueo. Consulta las <a href="/faq/">preguntas frecuentes</a>&nbsp;si tienes dudas, y no dudes en abrir una incidencia o escribirme si tienes problemas.
+en: Connecting ADB
+es: Conectar ADB
+en: USB Debugging
+es: Depuración por USB
+en: Install <a href="https://developer.android.com/tools/releases/platform-tools">ADB</a> on your computer.
+es: Instala <a href="https://developer.android.com/tools/releases/platform-tools">ADB</a> en tu ordenador.
+en: On the phone, turn on Settings → System → Developer options → USB debugging.
+es: En el teléfono, activa Ajustes → Sistema → Opciones para desarrolladores → Depuración por USB.
+en: Connect the phone with a USB cable, and tap Allow on the phone.
+es: Conecta el teléfono con un cable USB y toca Permitir en el teléfono.
+en: Open a terminal on the computer (Command Prompt on Windows) and run step 5's command there.
+es: Abre un terminal en el ordenador (el Símbolo del sistema en Windows) y ejecuta ahí el comando del paso 5.
+en: Wireless Debugging
+es: Depuración inalámbrica
+en: No cable. The phone and computer need to be on the same Wi-Fi.&nbsp;
+es: Sin cable. El teléfono y el ordenador tienen que estar en la misma wifi.&nbsp;
+en: If you use a VPN on your Android, turn off Block Connections without VPN in VPN settings and enable local network access in your VPN app. Alternatively turn it off temporarily.
+es: Si usas una VPN en tu Android, desactiva Bloquear conexiones sin VPN en los ajustes de VPN y permite el acceso a la red local en tu app de VPN. También puedes desactivarla temporalmente.
+en: Install <a href="https://developer.android.com/tools/releases/platform-tools">ADB</a> on your computer, and open a terminal (Command Prompt on Windows).
+es: Instala <a href="https://developer.android.com/tools/releases/platform-tools">ADB</a> en tu ordenador y abre un terminal (el Símbolo del sistema en Windows).
+en: On the phone, turn on Settings → System → Developer options → Wireless debugging, then tap Pair device with pairing code.
+es: En el teléfono, activa Ajustes → Sistema → Opciones para desarrolladores → Depuración inalámbrica y toca Vincular dispositivo con código de vinculación.
+en: On the computer, run <code>adb pair</code> followed by the IP address and port shown under the code, then type the code.
+es: En el ordenador, ejecuta <code>adb pair</code> seguido de la dirección IP y el puerto que aparecen bajo el código, y escribe el código.
+en: Run <code>adb connect</code> followed by the IP address and port under "IP address &amp; Port" on the Wireless debugging screen.
+es: Ejecuta <code>adb connect</code> seguido de la dirección IP y el puerto que aparecen en "Dirección IP y puerto" en la pantalla de Depuración inalámbrica.
+en: Run step 5's command.
+es: Ejecuta el comando del paso 5.
+en: Without a computer
+es: Sin ordenador
+en: You can use <a href="https://f-droid.org/packages/com.termux/">Termux</a>, a terminal app, and wireless debugging to activate Beeswax without a second device.
+es: Puedes usar <a href="https://f-droid.org/packages/com.termux/">Termux</a>, una app de terminal, y la depuración inalámbrica para activar Beeswax sin un segundo dispositivo.
+en: Install Termux, open it and run <code>pkg install android-tools</code>.
+es: Instala Termux, ábrelo y ejecuta <code>pkg install android-tools</code>.
+en: Turn on Settings → System → Developer options → Wireless debugging.
+es: Activa Ajustes → Sistema → Opciones para desarrolladores → Depuración inalámbrica.
+en: Put Settings and Termux side by side in split screen. In Wireless debugging, tap Pair device with pairing code. In Termux, run <code>adb pair localhost:</code> followed by the port shown under the code, then type the code.
+es: Pon Ajustes y Termux uno al lado del otro en pantalla dividida. En Depuración inalámbrica, toca Vincular dispositivo con código de vinculación. En Termux, ejecuta <code>adb pair localhost:</code> seguido del puerto que aparece bajo el código, y escribe el código.
+en: Run <code>adb connect localhost:</code> followed by the port under "IP address &amp; Port" on the Wireless debugging screen.
+es: Ejecuta <code>adb connect localhost:</code> seguido del puerto que aparece en "Dirección IP y puerto" en la pantalla de Depuración inalámbrica.
+en: Run step 5's command in Termux.
+es: Ejecuta el comando del paso 5 en Termux.
+
+# /faq/
+en: FAQ – Beeswax
+es: Preguntas frecuentes – Beeswax
+en: Answers to common questions about Beeswax.
+es: Respuestas a las preguntas más comunes sobre Beeswax.
+en: You need ADB during setup. You can use a computer with wireless debugging, USB debugging, or on your phone directly with Termux.
+es: Necesitas ADB durante la configuración. Puedes usar un ordenador con depuración inalámbrica o depuración por USB, o hacerlo directamente en el teléfono con Termux.
+en: How do I allow or block an app later?<span class="plus" aria-hidden="true"></span>
+es: ¿Cómo permito o bloqueo una app más adelante?<span class="plus" aria-hidden="true"></span>
+en: Open Beeswax, enter your lock code, tap Unlock and flip the app's switch. New apps are blocked when you install them, and you allow them the same way.
+es: Abre Beeswax, introduce tu código de bloqueo, toca «Unlock» y cambia el interruptor de la app. Las apps nuevas se bloquean al instalarlas, y se permiten de la misma forma.
+en: Links that would open in a browser don't open if you've blocked all browsers.
+es: Los enlaces que se abrirían en un navegador no se abren si has bloqueado todos los navegadores.
+en: Apps with a built-in browser, like a help link or an in-app browser, may still open websites. The vast majority of websites do not allow this bypass and this practice is recommended against by Android's security guidelines.
+es: Las apps con un navegador integrado, como un enlace de ayuda o un navegador dentro de la app, pueden seguir abriendo webs. La gran mayoría de las webs no permiten este atajo, y las pautas de seguridad de Android desaconsejan esta práctica.
+en: Was Beeswax built with AI?<span class="plus" aria-hidden="true"></span>
+es: ¿Se ha hecho Beeswax con IA?<span class="plus" aria-hidden="true"></span>
+en: Yes. Beeswax was developed with frontier AI like Claude Opus 5.5 and GPT 6.2 Sol. It has been reviewed multiple times and all issues have been fixed or found inconsequential. Every release has its full functionality tested on real phones.
+es: Sí. Beeswax se ha desarrollado con IA puntera como Claude Opus 5.5 y GPT 6.2 Sol. Se ha revisado varias veces y todos los problemas se han corregido o se han considerado sin importancia. Cada versión se prueba a fondo en teléfonos reales.
+en: Is Beeswax secure?<span class="plus" aria-hidden="true"></span>
+es: ¿Es seguro Beeswax?<span class="plus" aria-hidden="true"></span>
+en: Yes. Beeswax uses the intended way to restrict devices on Android. It's tiny and only does what it says. See more info in <a href="/privacy/">Privacy and security</a>.
+es: Sí. Beeswax usa la forma prevista por Android para restringir dispositivos. Es muy pequeño y solo hace lo que dice. Más información en <a href="/privacy/">Privacidad y seguridad</a>.
+en: Is Beeswax privacy respecting?<span class="plus" aria-hidden="true"></span>
+es: ¿Respeta Beeswax la privacidad?<span class="plus" aria-hidden="true"></span>
+en: Yes. There's absolutely no telemetry and no network access.
+es: Sí. No hay absolutamente ninguna telemetría ni acceso a la red.
+en: What are the risks?<span class="plus" aria-hidden="true"></span>
+es: ¿Qué riesgos tiene?<span class="plus" aria-hidden="true"></span>
+en: One risk with Beeswax, and device-owner apps in general, is the amount of trust you have to put in them. Device-owner apps are given a huge number of abilities by Android. Beeswax uses only the few listed in <a href="/privacy/#device-management-apis-used">Privacy and security</a>, and they are undone cleanly if you deactivate it. There's no prompt for them, unlike certain permissions in regular apps.
+es: Un riesgo de Beeswax, y de las apps propietarias del dispositivo en general, es cuánta confianza hay que depositar en ellas. Android da a estas apps una enorme cantidad de capacidades. Beeswax solo usa las pocas que se enumeran en <a href="/privacy/#device-management-apis-used">Privacidad y seguridad</a>, y se deshacen por completo si lo desactivas. No se piden permisos para ellas, a diferencia de ciertos permisos de las apps normales.
+en: Will I always need ADB to activate Beeswax?<span class="plus" aria-hidden="true"></span>
+es: ¿Siempre necesitaré ADB para activar Beeswax?<span class="plus" aria-hidden="true"></span>
+en: In the future, depending on GrapheneOS, Beeswax will be updated so you can install it and make it the device owner without ADB, through QR code provisioning during initial device setup (<a href="https://github.com/GrapheneOS/platform_packages_apps_SetupWizard2/issues/35">issue</a> / <a href="https://github.com/GrapheneOS/platform_packages_apps_SetupWizard2/pull/51">pull request</a>). You can add reactions to the issue to show support, but please only comment if you have something meaningful to add.
+es: En el futuro, según lo que haga GrapheneOS, Beeswax se actualizará para que puedas instalarlo y convertirlo en propietario del dispositivo sin ADB, mediante un código QR durante la configuración inicial del dispositivo (<a href="https://github.com/GrapheneOS/platform_packages_apps_SetupWizard2/issues/35">incidencia</a> / <a href="https://github.com/GrapheneOS/platform_packages_apps_SetupWizard2/pull/51">pull request</a>). Puedes añadir reacciones a la incidencia para mostrar tu apoyo, pero comenta solo si tienes algo útil que aportar.
+en: You should use Apple Configurator (<a href="https://redlib.catsarch.com/r/nosurf/comments/1731ozp/how_to_turn_your_your_iphone_into_dumb_phone/">guide1</a> / <a href="https://stopa.io/post/297">guide2</a>) to manage your devices, remove the browser and prevent new app installs. A macOS device and a factory reset of your iPhone/iPad are required for the initial setup.
+es: Te conviene usar Apple Configurator (<a href="https://redlib.catsarch.com/r/nosurf/comments/1731ozp/how_to_turn_your_your_iphone_into_dumb_phone/">guía 1</a> / <a href="https://stopa.io/post/297">guía 2</a>) para gestionar tus dispositivos, quitar el navegador e impedir que se instalen apps nuevas. Para la configuración inicial necesitas un Mac y restablecer de fábrica tu iPhone o iPad.
+
+# /privacy/
+en: Privacy and security – Beeswax
+es: Privacidad y seguridad – Beeswax
+en: Beeswax collects and shares no personal data. The Android APIs it uses, its risks, and how to verify a release.
+es: Beeswax no recopila ni comparte datos personales. Las API de Android que usa, sus riesgos y cómo verificar una versión.
+en: Beeswax collects and shares no personal data. It has no telemetry, one permission, and no network access. It has reproducible builds so you can verify the source code is what runs on your device.
+es: Beeswax no recopila ni comparte datos personales. No tiene telemetría, tiene un solo permiso y no tiene acceso a la red. Sus compilaciones son reproducibles, así que puedes comprobar que el código fuente es lo que se ejecuta en tu dispositivo.
+en: On this page
+es: En esta página
+en: <svg aria-hidden="true"><use href="#arrow"></use></svg>Risks to using Beeswax
+es: <svg aria-hidden="true"><use href="#arrow"></use></svg>Riesgos de usar Beeswax
+en: <svg aria-hidden="true"><use href="#arrow"></use></svg>Verifying a release
+es: <svg aria-hidden="true"><use href="#arrow"></use></svg>Verificar una versión
+en: <svg aria-hidden="true"><use href="#arrow"></use></svg>Reproducible builds
+es: <svg aria-hidden="true"><use href="#arrow"></use></svg>Compilaciones reproducibles
+en: <svg aria-hidden="true"><use href="#arrow"></use></svg>GrapheneOS's notes
+es: <svg aria-hidden="true"><use href="#arrow"></use></svg>Notas de GrapheneOS
+en: <svg aria-hidden="true"><use href="#arrow"></use></svg>Device management APIs used
+es: <svg aria-hidden="true"><use href="#arrow"></use></svg>API de gestión de dispositivos que usa
+en: <svg aria-hidden="true"><use href="#arrow"></use></svg>APIs used to read the phone
+es: <svg aria-hidden="true"><use href="#arrow"></use></svg>API que usa para leer el teléfono
+en: Risks to using Beeswax
+es: Riesgos de usar Beeswax
+en: Beeswax is a device-owner app, which gives it powers far beyond a normal app. Beeswax uses only those listed below, but a future update could, for example, make Beeswax wipe your device. This is a risk with all device owner apps. Beeswax supports reproducible builds and has all device management APIs that are used documented below.
+es: Beeswax es una app propietaria del dispositivo, lo que le da poderes que van mucho más allá de los de una app normal. Beeswax solo usa los que se enumeran abajo, pero una actualización futura podría, por ejemplo, hacer que Beeswax borrara tu dispositivo. Este riesgo existe con todas las apps propietarias del dispositivo. Beeswax admite compilaciones reproducibles y documenta abajo todas las API de gestión de dispositivos que usa.
+en: If the lock code is lost while Beeswax is locked, unblocking apps or allowing new apps requires a factory reset, unless Lost code recovery was turned on beforehand.
+es: Si se pierde el código de bloqueo mientras Beeswax está bloqueado, desbloquear apps o permitir apps nuevas requiere un restablecimiento de fábrica, salvo que se hubiera activado antes la recuperación de código perdido.
+en: By using Beeswax, you're using Android in a non-standard way. Beeswax blocks browsers by default, including the built-in browser. GrapheneOS recognizes device owners as the standard way to manage devices, and ADB is currently the only way to set one up. [1]
+es: Al usar Beeswax, estás usando Android de una forma no estándar. Beeswax bloquea los navegadores por defecto, incluido el que viene integrado. GrapheneOS reconoce a los propietarios del dispositivo como la forma estándar de gestionar dispositivos, y ADB es por ahora la única forma de configurar uno. [1]
+en: Verifying a release
+es: Verificar una versión
+en: Use an app verifier&nbsp;with the package name and hash below. Beeswax has been <a href="https://github.com/privacyguides/verified-apps/issues/7308">domain verified</a> and <a href="https://github.com/privacyguides/verified-apps/issues/7307">submitted</a> to Privacy Guides' <a href="https://github.com/privacyguides/verified-apps">verified-apps</a> database.
+es: Usa una app verificadora&nbsp;con el nombre del paquete y el hash de abajo. Beeswax tiene el <a href="https://github.com/privacyguides/verified-apps/issues/7308">dominio verificado</a> y se ha <a href="https://github.com/privacyguides/verified-apps/issues/7307">enviado</a> a la base de datos <a href="https://github.com/privacyguides/verified-apps">verified-apps</a> de Privacy Guides.
+en: Reproducible builds
+es: Compilaciones reproducibles
+en: By reproducing Beeswax you can confirm that the released APK was built from the public source code. Your build will match the release in every file; only the signature differs.
+es: Al reproducir Beeswax puedes confirmar que el APK publicado se compiló a partir del código fuente público. Tu compilación coincidirá con la versión publicada en todos los archivos; solo cambia la firma.
+en: Being open source with reproducible builds doesn't mean a third party has checked that the code is safe or that the builds match.
+es: Que sea de código abierto con compilaciones reproducibles no significa que un tercero haya comprobado que el código es seguro o que las compilaciones coinciden.
+en: You need:
+es: Necesitas:
+en: JDK 21, for example <a href="https://adoptium.net/temurin/releases/?version=21">Temurin 21</a>. If you have more than one Java installed, set <code>JAVA_HOME</code> to the Java 21 folder. Check that <code>java -version</code> shows 21.
+es: JDK 21, por ejemplo <a href="https://adoptium.net/temurin/releases/?version=21">Temurin 21</a>. Si tienes más de un Java instalado, apunta <code>JAVA_HOME</code> a la carpeta de Java 21. Comprueba que <code>java -version</code> muestra 21.
+en: <a href="https://services.gradle.org/distributions/gradle-9.5.1-bin.zip">Gradle 9.5.1</a>, unzipped, with its <code>bin</code> folder on your <code>PATH</code> so the <code>gradle</code> command works. Package managers usually install a newer version, which won't match.
+es: <a href="https://services.gradle.org/distributions/gradle-9.5.1-bin.zip">Gradle 9.5.1</a>, descomprimido, con su carpeta <code>bin</code> en tu <code>PATH</code> para que funcione el comando <code>gradle</code>. Los gestores de paquetes suelen instalar una versión más nueva, que no coincidirá.
+en: The Android SDK with platform 37.0 and build-tools 37.0.0, from Android Studio or Google's <a href="https://developer.android.com/studio#command-line-tools-only">command-line tools</a>. Set <code>ANDROID_HOME</code> to the SDK folder. With the command-line tools, install the parts with <code>sdkmanager --sdk_root=&quot;$ANDROID_HOME&quot; &quot;platforms;android-37.0&quot; &quot;build-tools;37.0.0&quot;</code>.
+es: El SDK de Android con la plataforma 37.0 y build-tools 37.0.0, desde Android Studio o las <a href="https://developer.android.com/studio#command-line-tools-only">herramientas de línea de comandos</a> de Google. Apunta <code>ANDROID_HOME</code> a la carpeta del SDK. Con las herramientas de línea de comandos, instala las partes con <code>sdkmanager --sdk_root=&quot;$ANDROID_HOME&quot; &quot;platforms;android-37.0&quot; &quot;build-tools;37.0.0&quot;</code>.
+en: Get the source for the release and build it:
+es: Descarga el código fuente de la versión y compílalo:
+en: Download <code>Beeswax-1.04.apk</code> from the <a href="https://github.com/flourish-today/beeswax/releases/tag/v1.04">v1.04 release</a> into the <code>beeswax</code> folder.
+es: Descarga <code>Beeswax-1.04.apk</code> de la <a href="https://github.com/flourish-today/beeswax/releases/tag/v1.04">versión v1.04</a> en la carpeta <code>beeswax</code>.
+en: Unpack both APKs and compare them:
+es: Descomprime los dos APK y compáralos:
+en: If it prints <code>MATCH</code>, the release contains exactly what you built.
+es: Si muestra <code>MATCH</code>, la versión publicada contiene exactamente lo que compilaste.
+en: Please consider sharing the result in an <a href="https://github.com/flourish-today/beeswax/issues">issue</a>.
+es: Si puedes, comparte el resultado en una <a href="https://github.com/flourish-today/beeswax/issues">incidencia</a>.
+en: GrapheneOS on device management
+es: GrapheneOS sobre la gestión de dispositivos
+en: [1] Relevant GrapheneOS posts about apps like Beeswax. They are not specific to Beeswax but device management apps in general.
+es: [1] Publicaciones de GrapheneOS relevantes sobre apps como Beeswax. No hablan de Beeswax en concreto, sino de las apps de gestión de dispositivos en general.
+en: Tweet 1 (August 2021)
+es: Tuit 1 (agosto de 2021)
+en: Device management APIs do work well already. You just need to grant those privileges to a device management app. It's possible Play supports it. We have no setup wizard integrating for setting a device policy manager as a device owner but that isn't an issue for work profiles.
+es: Las API de gestión de dispositivos ya funcionan bien. Solo hay que conceder esos privilegios a una app de gestión de dispositivos. Es posible que Play lo admita. No tenemos integración en el asistente de configuración para establecer un gestor de políticas como propietario del dispositivo, pero eso no es un problema para los perfiles de trabajo.
+en: Tweet 2 (February 2026)
+es: Tuit 2 (febrero de 2026)
+en: MDM apps are still sandboxed and can only do what's allowed by specific device management apps. ADB shell gives far more access than the device policy owner privileges. Just don't install and activate an app using APIs which mainly exist to disallow a bunch of functionality.
+es: Las apps de MDM siguen aisladas y solo pueden hacer lo que permiten las apps concretas de gestión de dispositivos. El shell de ADB da mucho más acceso que los privilegios de propietario del dispositivo. Simplemente no instales ni actives una app que use API que existen sobre todo para desactivar un montón de funciones.
+en: <svg aria-hidden="true"><use href="#doc"/></svg>Privacy policy
+es: <svg aria-hidden="true"><use href="#doc"/></svg>Política de privacidad
+en: Device management APIs used
+es: API de gestión de dispositivos que usa
+en: Beeswax uses its Device Owner capability responsibly by only using these Device Management APIs it needs to function:
+es: Beeswax usa su capacidad de propietario del dispositivo de forma responsable, usando solo estas API de gestión de dispositivos que necesita para funcionar:
+en: All 14 APIs<span class="plus" aria-hidden="true"></span>
+es: Las 14 API<span class="plus" aria-hidden="true"></span>
+en: What it does
+es: Qué hace
+en: Android API
+es: API de Android
+en: When
+es: Cuándo
+en: Blocks adding unmanaged users through Settings
+es: Impide añadir usuarios no gestionados desde Ajustes
+en: <code>DevicePolicyManager.<wbr>addUserRestriction</code> with <code>DISALLOW_ADD_USER</code>
+es: <code>DevicePolicyManager.<wbr>addUserRestriction</code> con <code>DISALLOW_ADD_USER</code>
+en: When you lock
+es: Al bloquear
+en: Blocks debugging features, so ADB can't be used to get around the lock
+es: Bloquea las funciones de depuración, para que no se pueda usar ADB para saltarse el bloqueo
+en: <code>DevicePolicyManager.<wbr>addUserRestriction</code> and <code>clearUserRestriction</code> with <code>DISALLOW_DEBUGGING_FEATURES</code>
+es: <code>DevicePolicyManager.<wbr>addUserRestriction</code> y <code>clearUserRestriction</code> con <code>DISALLOW_DEBUGGING_FEATURES</code>
+en: When Beeswax is activated, when you lock, and when you turn Allow developer options off or on
+es: Al activar Beeswax, al bloquear y al desactivar o activar «Allow developer options»
+en: Blocks factory reset from Settings
+es: Bloquea el restablecimiento de fábrica desde Ajustes
+en: <code>DevicePolicyManager.<wbr>addUserRestriction</code> and <code>clearUserRestriction</code> with <code>DISALLOW_FACTORY_RESET</code>
+es: <code>DevicePolicyManager.<wbr>addUserRestriction</code> y <code>clearUserRestriction</code> con <code>DISALLOW_FACTORY_RESET</code>
+en: When you turn Block factory reset on or off
+es: Al activar o desactivar «Block factory reset»
+en: Locks private DNS
+es: Fija el DNS privado
+en: <code>DevicePolicyManager.<wbr>addUserRestriction</code> and <code>clearUserRestriction</code> with <code>DISALLOW_CONFIG_PRIVATE_DNS</code>
+es: <code>DevicePolicyManager.<wbr>addUserRestriction</code> y <code>clearUserRestriction</code> con <code>DISALLOW_CONFIG_PRIVATE_DNS</code>
+en: When you turn Lock private DNS on or off
+es: Al activar o desactivar «Lock private DNS»
+en: Turns on automatic time and time zone, and prevents clock changes
+es: Activa la fecha, la hora y la zona horaria automáticas, e impide cambiar la hora
+en: <code>DevicePolicyManager.<wbr>setAutoTimeEnabled</code>, <code>setAutoTimeZoneEnabled</code>, <code>addUserRestriction</code> and <code>clearUserRestriction</code> with <code>DISALLOW_CONFIG_DATE_TIME</code>
+es: <code>DevicePolicyManager.<wbr>setAutoTimeEnabled</code>, <code>setAutoTimeZoneEnabled</code>, <code>addUserRestriction</code> y <code>clearUserRestriction</code> con <code>DISALLOW_CONFIG_DATE_TIME</code>
+en: When you turn Lock date and time on or off
+es: Al activar o desactivar «Lock date and time»
+en: Creates a user managed by Beeswax, with all built-in apps and a copy of the Owner profile's lock code (its salt and hash), app choices, schedule and Lost code recovery
+es: Crea un usuario gestionado por Beeswax, con todas las apps integradas y una copia del código de bloqueo del perfil del propietario (su salt y su hash), las apps elegidas, el horario y la recuperación de código perdido
+en: When you create a user in More settings
+es: Al crear un usuario en «More settings»
+en: Blocks Private Space in a managed user on Android 15 and newer
+es: Bloquea el Espacio privado en un usuario gestionado en Android 15 y posteriores
+en: <code>DevicePolicyManager.<wbr>addUserRestriction</code> with <code>DISALLOW_ADD_PRIVATE_PROFILE</code>
+es: <code>DevicePolicyManager.<wbr>addUserRestriction</code> con <code>DISALLOW_ADD_PRIVATE_PROFILE</code>
+en: When the user first starts
+es: Cuando el usuario se inicia por primera vez
+en: Blocks and allows apps
+es: Bloquea y permite apps
+en: Blocks when you lock, switch an app off, or install an app while locked, and again when Guard starts. Allows when you switch an app on, and every app when you deactivate
+es: Bloquea al bloquear, al desactivar una app o al instalar una app estando bloqueado, y de nuevo cuando se inicia Guard. Permite al activar una app, y todas las apps al desactivar Beeswax
+en: Pauses scheduled apps, which stay on the home screen greyed out and can't be opened
+es: Pausa las apps programadas, que se quedan en la pantalla de inicio en gris y no se pueden abrir
+en: During the schedule's window, while Use scheduled blocks is on
+es: Durante la franja del horario, mientras «Use scheduled blocks» está activado
+en: Stops a blocked or paused built-in app from being uninstalled, so "Uninstall updates" can't bring back an unblocked copy
+es: Impide desinstalar una app integrada bloqueada o en pausa, para que «Desinstalar actualizaciones» no pueda traer de vuelta una copia sin bloquear
+en: While the app is blocked or paused
+es: Mientras la app está bloqueada o en pausa
+en: Turns Guard, Beeswax's background service that watches for new apps, on and off
+es: Activa y desactiva Guard, el servicio en segundo plano de Beeswax que vigila las apps nuevas
+en: <code>PackageManager.<wbr>setComponentEnabledSetting</code> (Guard only)
+es: <code>PackageManager.<wbr>setComponentEnabledSetting</code> (solo Guard)
+en: On when you lock, off when you deactivate
+es: Se activa al bloquear y se desactiva al desactivar Beeswax
+en: Turns the backup service on, which Android turns off when a device owner is set
+es: Activa el servicio de copia de seguridad, que Android desactiva al configurar un propietario del dispositivo
+en: When Beeswax is activated, and whenever its screen opens or changes
+es: Al activar Beeswax, y cada vez que su pantalla se abre o cambia
+en: Lifts every restriction above that it set
+es: Quita todas las restricciones anteriores que haya puesto
+en: When you deactivate
+es: Al desactivar Beeswax
+en: Removes itself as device owner, or from a managed user
+es: Se quita como propietario del dispositivo, o de un usuario gestionado
+en: <code>DevicePolicyManager.<wbr>clearDeviceOwnerApp</code>, <code>clearProfileOwner</code>
+es: <code>DevicePolicyManager.<wbr>clearDeviceOwnerApp</code>, <code>clearProfileOwner</code>
+en: APIs used to read the phone
+es: API que usa para leer el teléfono
+en: These only read, and change nothing.
+es: Estas solo leen y no cambian nada.
+en: All 12 APIs<span class="plus" aria-hidden="true"></span>
+es: Las 12 API<span class="plus" aria-hidden="true"></span>
+en: Lists the apps on your phone
+es: Enumera las apps de tu teléfono
+en: <code>PackageManager.<wbr>getInstalledPackages</code>, <code>PackageManager.<wbr>getPackageInfo</code>
+es: <code>PackageManager.<wbr>getInstalledPackages</code>, <code>PackageManager.<wbr>getPackageInfo</code>
+en: Whenever Beeswax shows its list or blocks or allows apps
+es: Cada vez que Beeswax muestra su lista o bloquea o permite apps
+en: Finds browsers (apps that call themselves a browser, and apps that can open any web link) and apps with a home screen icon, so built-in ones are listed too
+es: Encuentra los navegadores (las apps que se declaran navegador y las que pueden abrir cualquier enlace web) y las apps con icono en la pantalla de inicio, para que también aparezcan las integradas
+en: When Beeswax shows its list, and when you lock
+es: Cuando Beeswax muestra su lista, y al bloquear
+en: Shows each app's name and icon
+es: Muestra el nombre y el icono de cada app
+en: <code>ApplicationInfo.<wbr>loadLabel</code>, <code>ApplicationInfo.<wbr>loadIcon</code>
+es: <code>ApplicationInfo.<wbr>loadLabel</code>, <code>ApplicationInfo.<wbr>loadIcon</code>
+en: When Beeswax shows its list
+es: Cuando Beeswax muestra su lista
+en: Finds the keyboards you've turned on, so they're never listed or blocked
+es: Encuentra los teclados que has activado, para que nunca aparezcan en la lista ni se bloqueen
+en: Whenever Beeswax shows its list or blocks apps
+es: Cada vez que Beeswax muestra su lista o bloquea apps
+en: Finds Settings and the built-in phone, messaging and home screen apps in use, so they're never listed or blocked
+es: Encuentra Ajustes y las apps integradas de teléfono, mensajes y pantalla de inicio que estás usando, para que nunca aparezcan en la lista ni se bloqueen
+en: <code>TelecomManager.<wbr>getDefaultDialerPackage</code>, <code>Telephony.<wbr>Sms.getDefaultSmsPackage</code>, <code>PackageManager.<wbr>resolveActivity</code>, <code>PackageManager.<wbr>queryIntentActivities</code>
+es: <code>TelecomManager.<wbr>getDefaultDialerPackage</code>, <code>Telephony.<wbr>Sms.getDefaultSmsPackage</code>, <code>PackageManager.<wbr>resolveActivity</code>, <code>PackageManager.<wbr>queryIntentActivities</code>
+en: Shows which apps are blocked, and finds every blocked app to allow it again
+es: Muestra qué apps están bloqueadas y encuentra todas las bloqueadas para volver a permitirlas
+en: When Beeswax shows its list while locked, and when you deactivate
+es: Cuando Beeswax muestra su lista estando bloqueado, y al desactivar Beeswax
+en: Shows More settings' switches as Android has them
+es: Muestra los interruptores de «More settings» tal como los tiene Android
+en: When More settings opens
+es: Al abrir «More settings»
+en: Reads the private DNS set in Settings, so Lock private DNS can show it and refuse when none is set
+es: Lee el DNS privado configurado en Ajustes, para que «Lock private DNS» pueda mostrarlo y negarse si no hay ninguno
+en: <code>DevicePolicyManager.<wbr>getGlobalPrivateDnsMode</code>, <code>DevicePolicyManager.<wbr>getGlobalPrivateDnsHost</code>
+es: <code>DevicePolicyManager.<wbr>getGlobalPrivateDnsMode</code>, <code>DevicePolicyManager.<wbr>getGlobalPrivateDnsHost</code>
+en: Finds which scheduled apps are paused, and every paused app to lift it
+es: Encuentra qué apps programadas están en pausa, y todas las que estén en pausa para quitarles la pausa
+en: Every minute while the screen is on and Beeswax is locked, and when you deactivate
+es: Cada minuto mientras la pantalla está encendida y Beeswax está bloqueado, y al desactivar Beeswax
+en: Finds every app whose uninstall Beeswax blocked, to lift it
+es: Encuentra todas las apps cuya desinstalación bloqueó Beeswax, para quitar ese bloqueo
+en: Checks for other users before the first Lock
+es: Comprueba si hay otros usuarios antes del primer bloqueo
+en: When you tap Lock, and again when you confirm the code
+es: Al tocar «Lock», y de nuevo al confirmar el código
+en: Checks that Beeswax is the device owner, or manages this user
+es: Comprueba que Beeswax es el propietario del dispositivo o que gestiona este usuario
+en: <code>DevicePolicyManager.<wbr>isDeviceOwnerApp</code>, <code>isProfileOwnerApp</code>
+es: <code>DevicePolicyManager.<wbr>isDeviceOwnerApp</code>, <code>isProfileOwnerApp</code>
+en: Whenever Beeswax's screen opens or changes
+es: Cada vez que la pantalla de Beeswax se abre o cambia
+
+# /privacy-policy/
+en: Privacy policy – Beeswax
+es: Política de privacidad – Beeswax
+en: What this website records about visits, where it goes and how long it's kept.
+es: Qué registra este sitio web sobre las visitas, adónde va y cuánto tiempo se guarda.
+en: Privacy policy
+es: Política de privacidad
+en: Last updated: December 2, 2026
+es: Última actualización: 2 de diciembre de 2026
+en: This is about this website. The Beeswax app collects nothing and shares nothing. See <a href="/privacy/">Privacy and security</a> for the app.
+es: Esto trata sobre este sitio web. La app Beeswax no recopila ni comparte nada. Para la app, consulta <a href="/privacy/">Privacidad y seguridad</a>.
+en: If your browser has Global Privacy Control (GPC) or Do Not Track (DNT) turned on, your visit is never replayed and your clicks and scrolling aren't recorded.
+es: Si tu navegador tiene activado Global Privacy Control (GPC) o Do Not Track (DNT), tu visita nunca se reproduce y no se registran tus clics ni tu desplazamiento.
+en: What's recorded
+es: Qué se registra
+en: Which pages you visit, which site sent you here, and when.
+es: Qué páginas visitas, qué sitio te trajo aquí y cuándo.
+en: Your browser (like Chrome), system (like Windows), type of device, screen size and language.
+es: Tu navegador (como Chrome), tu sistema (como Windows), el tipo de dispositivo, el tamaño de pantalla y el idioma.
+en: Your rough location (country, region and city), worked out from your IP address.
+es: Tu ubicación aproximada (país, región y ciudad), calculada a partir de tu dirección IP.
+en: Where you click and how far you scroll, only shown mixed with everyone else's.
+es: Dónde haces clic y hasta dónde te desplazas, que solo se muestra mezclado con lo de todos los demás.
+en: For about 1 in 5 visits, a replay of your visit: your mouse, scrolling and clicks. Anything you type is hidden.
+es: En aproximadamente 1 de cada 5 visitas, una reproducción de tu visita: el ratón, el desplazamiento y los clics. Todo lo que escribes se oculta.
+en: What isn't recorded
+es: Qué no se registra
+en: Your IP address. It's only used to work out your rough location, to tell which cloud hosting company it belongs to, if any (where most bots run), and to recognise repeat visits for up to a month.
+es: Tu dirección IP. Solo se usa para calcular tu ubicación aproximada, para saber a qué empresa de alojamiento en la nube pertenece, si es el caso (donde funcionan la mayoría de los bots), y para reconocer visitas repetidas durante un mes como máximo.
+en: No cookies.
+es: Sin cookies.
+en: Where it goes
+es: Adónde va
+en: To Umami, open source analytics on a private server. No analytics company gets it. Cloudflare, which hosts this site, passes it along.
+es: A Umami, una herramienta de analítica de código abierto en un servidor privado. Ninguna empresa de analítica recibe estos datos. Cloudflare, que aloja este sitio, los transmite.
+en: How long it's kept
+es: Cuánto tiempo se guarda
+en: Replays and clicks for 30 days. Everything else for 1 year or less.
+es: Las reproducciones y los clics, 30 días. Todo lo demás, 1 año o menos.
+
+# /monero/
+en: Donate with Monero – Beeswax
+es: Dona con Monero – Beeswax
+en: Support Beeswax with a Monero donation, and why Monero.
+es: Apoya Beeswax con una donación en Monero, y por qué Monero.
+en: Donate with Monero
+es: Dona con Monero
+en: QR code for Beeswax's Monero address
+es: Código QR de la dirección de Monero de Beeswax
+en: Monero address
+es: Dirección de Monero
+en: Why Monero?
+es: ¿Por qué Monero?
+en: “Privacy in an open society requires anonymous transaction systems. Until now, cash has been the primary such system.”
+es: “La privacidad en una sociedad abierta requiere sistemas de transacciones anónimos. Hasta ahora, el efectivo ha sido el principal de esos sistemas.”
+en: Eric Hughes, <a href="https://www.activism.net/cypherpunk/manifesto.html">A Cypherpunk's Manifesto</a> (1993)
+es: Eric Hughes, <a href="https://www.activism.net/cypherpunk/manifesto.html">Manifiesto cypherpunk</a> (1993)
+en: Monero brings privacy to online payments. It's like cash but for the internet: low fees and super fast. It's mined on regular computers instead of specialized hardware, which keeps it decentralized.
+es: Monero lleva la privacidad a los pagos en línea. Es como el efectivo, pero para internet: comisiones bajas y muy rápido. Se mina con ordenadores normales en lugar de hardware especializado, lo que lo mantiene descentralizado.
+en: Most cryptocurrencies, like Bitcoin, are fully transparent. Anyone you pay can see your balance and history. Their communities focus on making their coin more valuable. Monero's community focuses on using it as money.
+es: La mayoría de las criptomonedas, como Bitcoin, son totalmente transparentes. Cualquiera a quien pagues puede ver tu saldo y tu historial. Sus comunidades se centran en que su moneda valga más. La comunidad de Monero se centra en usarla como dinero.
+en: What do I have to hide? Nobody cares about my purchases. Who cares what I buy?
+es: ¿Qué tengo que esconder? A nadie le importan mis compras. ¿A quién le importa lo que compro?
+en: Would you let someone follow you around and write down everything you buy?
+es: ¿Dejarías que alguien te siguiera a todas partes y apuntara todo lo que compras?
+en: Now what if they started keeping a file on you? And sold it to strangers?
+es: ¿Y si además empezara a hacerte un expediente? ¿Y se lo vendiera a desconocidos?
+en: This is already happening. Your bank, the card network, and advertisers see, store, and share your transactions. Real, fallible, corruptible humans review them. AI analyzes every purchase and predicts who your friends are, where you go, what you like, and who you're dating. It knows you better than your friends do.
+es: Esto ya está pasando. Tu banco, la red de tarjetas y los anunciantes ven, guardan y comparten tus transacciones. Personas reales, falibles y corruptibles las revisan. La IA analiza cada compra y predice quiénes son tus amigos, adónde vas, qué te gusta y con quién sales. Te conoce mejor que tus amigos.
+en: Do you give your best friend lists of all your purchases and where you made them?&nbsp;
+es: ¿Le das a tu mejor amigo listas de todas tus compras y de dónde las hiciste?&nbsp;
+en: Should companies who's only focus is making money off you know more about you than your best friend?
+es: ¿Deberían las empresas cuyo único objetivo es ganar dinero contigo saber más de ti que tu mejor amigo?
+en: Monero is secure, confidential, and decentralized. No data breaches, no censorship. It's just money: always the same (fungible) and always available.
+es: Monero es seguro, confidencial y descentralizado. Sin filtraciones de datos, sin censura. Es simplemente dinero: siempre igual (fungible) y siempre disponible.
+en: Monero means money, as it should have been.
+es: Monero significa dinero, como debería haber sido.
+en: Official links
+es: Enlaces oficiales
+en: The Monero Project
+es: El Proyecto Monero
+en: Source Code
+es: Código fuente
+en: Third-party reviews
+es: Análisis de terceros
+en: Privacy Guides
+es: =
+en: Comparison of payment methods
+es: Comparativa de métodos de pago
+en: Indexes
+es: Directorios
+en: donatemonero.org
+es: =
+en: monero.eco
+es: =
+en: KYCnot.me
+es: =
+en: Monerica
+es: =
+
+# /license/
+en: CC0 1.0 – Beeswax
+es: =
+en: The public domain dedication Beeswax is released under, the Creative Commons CC0 1.0 Universal legal code.
+es: La dedicación al dominio público bajo la que se publica Beeswax: el texto legal de Creative Commons CC0 1.0 Universal.
+en: CC0 1.0 Universal
+es: =
+en: Beeswax is dedicated to the public domain under the CC0 1.0.
+es: Beeswax está dedicado al dominio público bajo la CC0 1.0.
+en: CREATIVE COMMONS CORPORATION IS NOT A LAW FIRM AND DOES NOT PROVIDE LEGAL SERVICES. DISTRIBUTION OF THIS DOCUMENT DOES NOT CREATE AN ATTORNEY-CLIENT RELATIONSHIP. CREATIVE COMMONS PROVIDES THIS INFORMATION ON AN "AS-IS" BASIS. CREATIVE COMMONS MAKES NO WARRANTIES REGARDING THE USE OF THIS DOCUMENT OR THE INFORMATION OR WORKS PROVIDED HEREUNDER, AND DISCLAIMS LIABILITY FOR DAMAGES RESULTING FROM THE USE OF THIS DOCUMENT OR THE INFORMATION OR WORKS PROVIDED HEREUNDER.
+es: CREATIVE COMMONS CORPORATION NO ES UNA FIRMA DE ABOGADOS Y NO PROVEE SERVICIOS LEGALES. LA DISTRIBUCIÓN DE ESTE DOCUMENTO NO CREA UNA RELACIÓN CLIENTE-ABOGADO. CREATIVE COMMONS PROVEE ESTA INFORMACIÓN “TAL Y COMO ES". CREATIVE COMMONS NO OTORGA GARANTÍAS EN RELACIÓN AL USO DE ESTE DOCUMENTO O LA INFORMACIÓN O LAS OBRAS QUE SE PROVEEN A CONTINUACIÓN Y SE EXIME DE RESPONSABILIDAD POR DAÑOS RESULTANTES POR EL USO DE ESTE DOCUMENTO O LA INFORMACIÓN O LAS OBRAS QUE SE PROVEEN A CONTINUACIÓN.
+en: Statement of Purpose
+es: Declaración de Propósito
+en: The laws of most jurisdictions throughout the world automatically confer exclusive Copyright and Related Rights (defined below) upon the creator and subsequent owner(s) (each and all, an "owner") of an original work of authorship and/or a database (each, a "Work").
+es: Las leyes de la mayoría de las jurisdicciones a lo largo del mundo automáticamente confieren derechos de autor y derechos conexos (definidos más abajo) al creador y al/los titular/es subsiguientes (todos y cada uno, un “titular”) de una obra original de autoría y/o una base de datos (cada una, una “Obra”).
+en: Certain owners wish to permanently relinquish those rights to a Work for the purpose of contributing to a commons of creative, cultural and scientific works ("Commons") that the public can reliably and without fear of later claims of infringement build upon, modify, incorporate in other works, reuse and redistribute as freely as possible in any form whatsoever and for any purposes, including without limitation commercial purposes. These owners may contribute to the Commons to promote the ideal of a free culture and the further production of creative, cultural and scientific works, or to gain reputation or greater distribution for their Work in part through the use and efforts of others.
+es: Ciertos titulares desean renunciar permanentemente a esos derechos sobre una Obra con el propósito de contribuir a un común de obras creativas, culturales y científicas (“Commons”) sobre las cuales el público pueda, de manera segura y sin miedo a recibir reclamos posteriores o cometer infracciones, construir sobre, modificar, incorporar en otras obras, reutilizar y redistribuir tan libremente como sea posible en cualquier forma y con cualquier propósito, incluyendo sin limitación propósitos comerciales. Estos titulares pueden contribuir a los Commons para promover el ideal de una cultura libre y la producción adicional de obras creativas, culturales y científicas, o para ganar reputación o para mayor distribución de su Obra a través del uso y el esfuerzo de otros.
+en: For these and/or other purposes and motivations, and without any expectation of additional consideration or compensation, the person associating CC0 with a Work (the "Affirmer"), to the extent that he or she is an owner of Copyright and Related Rights in the Work, voluntarily elects to apply CC0 to the Work and publicly distribute the Work under its terms, with knowledge of his or her Copyright and Related Rights in the Work and the meaning and intended legal effect of CC0 on those rights.
+es: Por estos y/u otros propósitos y motivaciones, y sin ninguna expectativa de consideración o compensación adicional, la persona que asocia una CC0 a una Obra (el “Afirmante”), en la medida en que él o ella es un/a titular de Derechos de Autor y Derechos Conexos de la Obra, elige voluntariamente aplicar CC0 a la Obra y distribuir públicamente la Obra bajo sus términos, con conocimiento de sus Derechos de Autor y Derechos Conexos sobre la Obra y el significado y el efecto legal buscado por CC0 sobre esos derechos.
+en: 1. Copyright and Related Rights
+es: 1. Derechos de Autor y Derechos Conexos.
+en: A Work made available under CC0 may be protected by copyright and related or neighboring rights ("Copyright and Related Rights"). Copyright and Related Rights include, but are not limited to, the following:
+es: Una Obra disponible bajo una CC0 puede estar protegida por derechos de autor o derechos conexos (“Derechos de Autor y Derechos Conexos”). Los Derechos de Autor y los Derechos Conexos incluyen, pero no están limitados a, lo siguiente:
+en: the right to reproduce, adapt, distribute, perform, display, communicate, and translate a Work;
+es: el derecho a reproducir, adaptar, distribuir, interpretar, exhibir, comunicar y traducir una Obra;
+en: moral rights retained by the original author(s) and/or performer(s);
+es: derechos morales retenidos por el/los autor/autores originales y/o el/los intérprete/s;
+en: publicity and privacy rights pertaining to a person's image or likeness depicted in a Work;
+es: derechos de publicidad y de privacidad pertenecientes a la imagen o parecido de una persona representado en una Obra;
+en: rights protecting against unfair competition in regards to a Work, subject to the limitations in paragraph 4(a), below;
+es: derechos de protección contra la competencia desleal en relación a una Obra, sujeto a las limitaciones del párrafo 4(a), abajo;
+en: rights protecting the extraction, dissemination, use and reuse of data in a Work;
+es: derechos para proteger la extracción, diseminación, uso y reuso de los datos en una Obra;
+en: database rights (such as those arising under Directive 96/9/EC of the European Parliament and of the Council of 11 March 1996 on the legal protection of databases, and under any national implementation thereof, including any amended or successor version of such directive); and
+es: derechos sobre bases de datos (tales como los que emergen bajo la Directiva 96/9/CE del Parlamento Europeo y del Consejo del 11 de marzo de 1996 sobre la protección legal de las bases de datos, y bajo cualquier implementación nacional de aquellos, incluyendo cualquier enmienda o versión posterior de dicha directiva); y
+en: other similar, equivalent or corresponding rights throughout the world based on applicable law or treaty, and any national implementations thereof.
+es: otros derechos similares, equivalentes o correspondientes a lo largo del mundo basados en leyes o tratados aplicables, y cualquier implementación nacional de aquellos.
+en: 2. Waiver
+es: 2. Renuncia.
+en: To the greatest extent permitted by, but not in contravention of, applicable law, Affirmer hereby overtly, fully, permanently, irrevocably and unconditionally waives, abandons, and surrenders all of Affirmer's Copyright and Related Rights and associated claims and causes of action, whether now known or unknown (including existing as well as future claims and causes of action), in the Work (i) in all territories worldwide, (ii) for the maximum duration provided by applicable law or treaty (including future time extensions), (iii) in any current or future medium and for any number of copies, and (iv) for any purpose whatsoever, including without limitation commercial, advertising or promotional purposes (the "Waiver"). Affirmer makes the Waiver for the benefit of each member of the public at large and to the detriment of Affirmer's heirs and successors, fully intending that such Waiver shall not be subject to revocation, rescission, cancellation, termination, or any other legal or equitable action to disrupt the quiet enjoyment of the Work by the public as contemplated by Affirmer's express Statement of Purpose.
+es: En la mayor medida posible de lo permitido por, pero no en contravención a, la ley aplicable, el Afirmante de forma abierta, completa, permanente, irrevocable e incondicional por este medio renuncia, abandona y rinde todos los Derechos de Autor y Derechos Conexos del Afirmante y reclamos asociados y causas de acción, ya sean conocidas ahora o desconocidas (incluyendo reclamos y causas de acción existentes y futuras), sobre la Obra (i) en todos los territorios del mundo, (ii) por el tiempo máximo de duración previsto por la ley o tratado aplicable (incluyendo extensiones de tiempo futuras), (iii) en cualquier medio actual o futuro y para cualquier número de copias y (iv) para cualquier propósito de cualquier naturaleza, incluyendo sin limitación comercial, anuncios y fines promocionales (la “Renuncia”). El Afirmante hace la Renuncia en beneficio de cada miembro del público en general y en detrimento de los herederos y sucesores del Afirmante, con la intención plena de que tal Renuncia no será sujeto de revocación, rescisión, cancelación, terminación o cualquier otra acción legal o similar para interrumpir el plácido disfrute de la Obra por el público tal como se contempla en la expresa Declaración de Propósitos del Afirmante.
+en: 3. Public License Fallback
+es: 3. Repliego de la Licencia Pública.
+en: Should any part of the Waiver for any reason be judged legally invalid or ineffective under applicable law, then the Waiver shall be preserved to the maximum extent permitted taking into account Affirmer's express Statement of Purpose. In addition, to the extent the Waiver is so judged Affirmer hereby grants to each affected person a royalty-free, non transferable, non sublicensable, non exclusive, irrevocable and unconditional license to exercise Affirmer's Copyright and Related Rights in the Work (i) in all territories worldwide, (ii) for the maximum duration provided by applicable law or treaty (including future time extensions), (iii) in any current or future medium and for any number of copies, and (iv) for any purpose whatsoever, including without limitation commercial, advertising or promotional purposes (the "License"). The License shall be deemed effective as of the date CC0 was applied by Affirmer to the Work. Should any part of the License for any reason be judged legally invalid or ineffective under applicable law, such partial invalidity or ineffectiveness shall not invalidate the remainder of the License, and in such case Affirmer hereby affirms that he or she will not (i) exercise any of his or her remaining Copyright and Related Rights in the Work or (ii) assert any associated claims and causes of action with respect to the Work, in either case contrary to Affirmer's express Statement of Purpose.
+es: Si cualquier parte de la Renuncia por cualquier razón sea juzgada como legalmente inválida o inefectiva bajo la ley aplicable, entonces la Renuncia deberá ser preservada hasta la máxima medida posible teniendo en cuenta la expresa Declaración de Propósitos del Afirmante. Además, en la medida en que la Renuncia es así juzgada el Afirmante por este medio le otorga a cada persona afectada una licencia sin costo, intransferible, no sublicenciable, no exclusiva, irrevocable e incondicional para ejercer los Derechos de Autor y Derechos Conexos del Afirmante sobre la Obra (i) en todos los territorios del mundo, (ii) por el tiempo máximo de duración previsto por la ley o tratado aplicable (incluyendo extensiones de tiempo futuras), (iii) en cualquier medio actual o futuro y para cualquier número de copias y (iv) para cualquier propósito de cualquier naturaleza, incluyendo sin limitación comercial, anuncios y fines promocionales (la “Licencia”). La Licencia se considerará efectiva a partir de la fecha en que el Afirmante aplicó la CC0 a la Obra. Si cualquier parte de la Licencia por cualquier razón sea juzgada legalmente inválida o inefectiva bajo la ley aplicable, tal invalidez parcial o inefectividad no invalidará el resto de la Licencia, y en tal caso el Afirmante por este medio afirma que él o ella (i) no ejercerá ninguna de sus restantes Derechos de Autor y Derechos Conexos sobre la Obra, (ii) ni efectuará ningún reclamo asociado ni causa de acción con respecto a la Obra, en cualquier caso contraria a la expresa Declaración de Propósitos del Afirmante.
+en: 4. Limitations and Disclaimers
+es: 4. Limitaciones y Descargo de Responsabilidad.
+en: No trademark or patent rights held by Affirmer are waived, abandoned, surrendered, licensed or otherwise affected by this document.
+es: Ningún derecho sobre marcas registradas o sobre patentes retenido por el Afirmante son renunciados, abandonados, rendidos, licenciados o en cualquier caso afectados por este documento.
+en: Affirmer offers the Work as-is and makes no representations or warranties of any kind concerning the Work, express, implied, statutory or otherwise, including without limitation warranties of title, merchantability, fitness for a particular purpose, non infringement, or the absence of latent or other defects, accuracy, or the present or absence of errors, whether or not discoverable, all to the greatest extent permissible under applicable law.
+es: El Afirmante ofrece la Obra “tal y como es” y no hace representaciones o garantías de ningún tipo concernientes a la Obra, expresas, implícitas, estatutarias o de otro tipo, incluyendo sin limitación garantías de título, comerciabilidad, adecuación para un propósito particular, no infracción o la ausencia de defectos latentes o de otro tipo, exactitud, o la presencia o ausencia de errores, ya sean hallables o no, todo bajo la máxima medida posible bajo la ley aplicable.
+en: Affirmer disclaims responsibility for clearing rights of other persons that may apply to the Work or any use thereof, including without limitation any person's Copyright and Related Rights in the Work. Further, Affirmer disclaims responsibility for obtaining any necessary consents, permissions or other rights required for any use of the Work.
+es: El Afirmante renuncia a la responsabilidad de los derechos de compensación de otras personas que puedan aplicarse a la Obra o a cualquier uso en esto, incluyendo sin limitación los Derechos de Autor y Derechos Conexos sobre la Obra de cualquier persona. Además, el Afirmante renuncia a la responsabilidad de obtener cualquier consentimiento o permiso necesario, así como cualquier otros derechos requeridos para cualquier uso de la Obra.
+en: Affirmer understands and acknowledges that Creative Commons is not a party to this document and has no duty or obligation with respect to this CC0 or use of the Work.
+es: El Afirmante entiende y reconoce que Creative Commons no es una parte en este documento y no tiene ningún derecho u obligación con respecto a esta CC0 o al uso de la Obra.
+
+# 404
+en: Page not found – Beeswax
+es: Página no encontrada – Beeswax
+en: Page not found
+es: Página no encontrada
+en: Back to Beeswax
+es: Volver a Beeswax
+
+# (menu)
+en: Language
+es: Idioma
+en: Human-written
+es: Escrito por una persona
+en: Translated by AI
+es: Traducido con IA
+en: Translated by AI from English.
+es: Traducido con IA del inglés.
+en: Read the English original
+es: Leer el original en inglés

@@ -36,3 +36,10 @@ const openAsked = () => {
 };
 openAsked();
 addEventListener('hashchange', openAsked);
+
+// Language menu: a tap outside it or Escape closes it
+const langs = document.querySelector('.langs');
+if (langs) {
+  addEventListener('click', (e) => { if (langs.open && !langs.contains(e.target)) langs.open = false; });
+  addEventListener('keydown', (e) => { if (e.key === 'Escape' && langs.open) { langs.open = false; langs.querySelector('summary').focus(); } });
+}
