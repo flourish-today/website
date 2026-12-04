@@ -687,7 +687,7 @@ de: Ziel der Analyse dieser Website ist es zu sehen, wie Menschen die Website nu
 en: Like a restaurant owner watching how the waiters and customers move through the line, without knowing who any of the customers are.
 de: Wie ein Restaurantbesitzer, der beobachtet, wie sich Kellner und Gäste durch die Schlange bewegen, ohne zu wissen, wer die Gäste sind.
 en: If your browser has Global Privacy Control (GPC) turned on, replays of your visit and your clicks and scrolling are kept for 3 days instead of 7. GPC asks websites not to sell, share your data, or use it for advertising. This website never does those to any user's data. The shorter storage time is an extra protection.
-de: Wenn in deinem Browser Global Privacy Control (GPC) eingeschaltet ist, werden Wiedergaben deines Besuchs sowie deine Klicks und dein Scrollen 3 statt 7 Tage aufbewahrt. GPC bittet Websites, deine Daten nicht zu verkaufen, nicht weiterzugeben und nicht für Werbung zu nutzen. Diese Website tut das mit niemandes Daten. Die kürzere Aufbewahrung ist ein zusätzlicher Schutz.
+de: Wenn in deinem Browser Global Privacy Control (GPC) eingeschaltet ist, werden Wiedergaben deines Besuchs sowie deine Klicks und dein Scrollen drei statt sieben Tage aufbewahrt. GPC bittet Websites, deine Daten nicht zu verkaufen, nicht weiterzugeben und nicht für Werbung zu nutzen. Diese Website tut das mit niemandes Daten. Die kürzere Aufbewahrung ist ein zusätzlicher Schutz.
 en: A replay of your visit: your mouse, scrolling and clicks.
 de: Eine Wiedergabe deines Besuchs: Maus, Scrollen und Klicks.
 en: Which pages you visit, your referrer, and when.
@@ -713,11 +713,11 @@ de: An Umami, ein Open-Source-Analysetool auf einem privaten Server. Kein Analys
 en: How long it's kept (maximum)
 de: Wie lange es aufbewahrt wird (höchstens)
 en: Replays, clicks and scrolling for 7 days, or 3 days with GPC turned on.
-de: Wiedergaben, Klicks und Scrollen 7 Tage, oder 3 Tage mit eingeschaltetem GPC.
+de: Wiedergaben, Klicks und Scrollen sieben Tage oder drei Tage mit eingeschaltetem GPC.
 en: The exact link that sent you here and any search terms in page addresses for 30 days.
 de: Der genaue Link, über den du hergekommen bist, und Suchbegriffe in Seitenadressen 30 Tage.
 en: Everything else, like which pages were visited, from which country and with which browser, for 1 year or less.
-de: Alles andere, etwa welche Seiten besucht wurden, aus welchem Land und mit welchem Browser, höchstens 1 Jahr.
+de: Alles andere, etwa welche Seiten besucht wurden, aus welchem Land und mit welchem Browser, höchstens ein Jahr.
 en: Turn analytics off
 de: Analyse abschalten
 en: Turn off analytics for this website in this browser. If you have JavaScript turned off, analytics are already turned off.
