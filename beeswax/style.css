@@ -476,6 +476,10 @@ footer a.xmr-label:hover { color: var(--ink); text-decoration: underline; text-d
 /* Chinese and Japanese break between any two characters: keep each highlighted phrase in the headline whole */
 :lang(zh) .hero h1 .stick, :lang(ja) .hero h1 .stick { white-space: nowrap; }
 
+/* Translated pages: a slim line under the top bar saying so */
+.mt-note { display: flex; align-items: center; justify-content: center; gap: 8px; padding: 9px 16px; background: var(--white); border-bottom: 2px solid var(--ink); font-size: 0.95rem; line-height: 1.4; text-align: center; }
+.mt-note svg { width: 20px; height: 20px; flex: none; color: var(--ink); }
+
 /* Right-to-left languages: the text and its lists mirror, the drawings stay where they are */
 .acts:dir(rtl) { margin-left: 0; margin-right: auto; }
 .lang-menu:dir(rtl) { right: auto; left: 0; }

@@ -355,7 +355,11 @@ def translate(page, path, code, tag, direction, pairs, missing, bad):
     page = page.replace('<html lang="en">', f'<html lang="{tag}"' + (' dir="rtl"' if direction == "rtl" else "") + ">", 1)
     page = localize_links(page, path, code)
     t = lambda s: html.escape(pairs.get(s) or s)
-    return with_blocks(page, path, code, t)
+    page = with_blocks(page, path, code, t)
+    if path:
+        note = f'<div class="mt-note">{ROBOT}<p>{t("Translated")}</p></div>\n'
+        page = re.sub(r'(<header class="top">.*?</header>\n)', lambda m: m.group(1) + note, page, count=1, flags=re.S)
+    return page
 
 
 def worker_block():
