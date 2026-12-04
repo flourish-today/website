@@ -1,0 +1,698 @@
+
+# /
+en: Beeswax – Create a dumbphone on Android
+ja: Beeswax – Android をガラケー化
+en: Beeswax blocks web browsers, newly installed apps and any app you pick until you enter your lock code. Open source, no network access, one permission.
+ja: Beeswax は、ロックコードを入力するまで、ウェブブラウザ、新しくインストールしたアプリ、選んだアプリをブロックします。オープンソース、ネットワークアクセスなし、権限は 1 つだけ。
+en: Beeswax: Create a dumbphone on Android
+ja: Beeswax：Android をガラケー化
+en: Skip to content
+ja: コンテンツへスキップ
+en: Beeswax home
+ja: Beeswax ホーム
+en: <svg aria-hidden="true"><use href="#icon"/></svg>Beeswax
+ja: =
+en: <span class="wide-only">Human </span>Blog
+ja: <span class="wide-only">人間の</span>ブログ
+en: <svg aria-hidden="true"><use href="#gh"/></svg>Source
+ja: <svg aria-hidden="true"><use href="#gh"/></svg>ソース
+en: Create a <span class="stick">dumbphone</span><br>on <span class="stick green">Android</span>
+ja: <span class="stick green">Android</span> を<br><span class="stick">ガラケー化</span>
+en: Beeswax blocks web browsers, newly installed apps and any app you pick until you enter your lock code. Give the code to someone you trust, or put it somewhere inconvenient.
+ja: Beeswax は、ロックコードを入力するまで、ウェブブラウザ、新しくインストールしたアプリ、選んだアプリをブロックします。コードは信頼できる人に預けるか、取り出しにくい場所に保管してください。
+en: <svg aria-hidden="true"><use href="#dl"/></svg>Download
+ja: <svg aria-hidden="true"><use href="#dl"/></svg>ダウンロード
+en: <svg aria-hidden="true"><use href="#list"/></svg>Setup guide
+ja: <svg aria-hidden="true"><use href="#list"/></svg>設定ガイド
+en: App drawer before locking, with Brave, Instagram, Vanadium and YouTube
+ja: ロック前のアプリ一覧。Brave、Instagram、Vanadium、YouTube があります
+en: Before
+ja: ロック前
+en: App drawer after locking, without Brave, Instagram, Vanadium and YouTube
+ja: ロック後のアプリ一覧。Brave、Instagram、Vanadium、YouTube がありません
+en: After
+ja: ロック後
+en: Screenshots
+ja: スクリーンショット
+en: Steps
+ja: 手順
+en: Beeswax before locking: Brave, Instagram, Vanadium and YouTube under Blocked; Aurora Store, Bitwarden, Obtainium, Organic Maps and Signal under Allowed
+ja: ロック前の Beeswax：Brave、Instagram、Vanadium、YouTube は「Blocked」に、Aurora Store、Bitwarden、Obtainium、Organic Maps、Signal は「Allowed」にあります
+en: Pick what to block
+ja: ブロックするものを選ぶ
+en: The new lock code, shown once to save
+ja: 新しいロックコード。保存できるよう一度だけ表示されます
+en: Save your lock code
+ja: ロックコードを保存
+en: Beeswax locked, asking for the lock code
+ja: ロック中の Beeswax。ロックコードの入力を求めています
+en: Lock it
+ja: ロックする
+en: Aurora Store downloading Subway Surfers
+ja: Aurora Store で Subway Surfers をダウンロード中
+en: Later, you install a game
+ja: あとでゲームをインストールすると
+en: The apps list: Subway Surfers, outlined, is already under Blocked
+ja: Beeswax のアプリ一覧：枠で囲まれた Subway Surfers は、すでに「Blocked」にあります
+en: It's blocked until you enter your code
+ja: コードを入力するまでブロックされたまま
+en: Features
+ja: 機能
+en: Block any app
+ja: どんなアプリもブロック
+en: Pick any app, like Instagram or YouTube, and it disappears from your phone.
+ja: Instagram や YouTube など、選んだアプリがスマホから消えます。
+en: Block browsers
+ja: ブラウザをブロック
+en: Block any browser, even the built-in one that can't be uninstalled.
+ja: アンインストールできない標準ブラウザも含め、どのブラウザもブロックできます。
+en: Block new apps
+ja: 新しいアプリをブロック
+en: Every app you install after locking is blocked to prevent bypassing.
+ja: ロック後にインストールしたアプリはすべてブロックされるので、抜け道になりません。
+en: No easy bypass
+ja: 簡単な抜け道はありません
+en: Access requires the lock code, a factory reset, or a recovery wait you enabled beforehand.
+ja: 解除には、ロックコード、出荷時設定へのリセット、または事前に有効にした復旧の待ち時間が必要です。
+en: More features<svg aria-hidden="true"><use href="#arrow"/></svg>
+ja: その他の機能<svg aria-hidden="true"><use href="#arrow"/></svg>
+en: Privacy and security
+ja: プライバシーとセキュリティ
+en: Beeswax collects and shares no personal data.
+ja: Beeswax は個人データを収集も共有もしません。
+en: No
+ja: なし
+en: network access
+ja: ネットワークアクセス
+en: permission
+ja: つの権限
+en: reproducible builds
+ja: 再現可能なビルド
+en: <svg aria-hidden="true"><use href="#doc"/></svg>Privacy and security
+ja: <svg aria-hidden="true"><use href="#doc"/></svg>プライバシーとセキュリティ
+en: Setup
+ja: 設定
+en: You'll need ADB on a computer or on the phone itself, and no accounts or users on the phone while you set the device owner.
+ja: パソコンまたはスマホ本体で ADB を使います。デバイスオーナーを設定する間、スマホにアカウントや他のユーザーがあってはいけません。
+en: Install Beeswax and make it device owner with one ADB command.
+ja: Beeswax をインストールし、ADB コマンド 1 つでデバイスオーナーにします。
+en: Lock Beeswax and keep the lock code somewhere you can't easily reach.
+ja: Beeswax をロックし、ロックコードは簡単に取り出せない場所に保管します。
+en: Use the code whenever you want to change which apps are blocked.
+ja: ブロックするアプリを変えたいときは、そのコードを使います。
+en: <svg aria-hidden="true"><use href="#list"></use></svg>Full Setup guide
+ja: <svg aria-hidden="true"><use href="#list"></use></svg>設定ガイドの全文
+en: FAQ
+ja: よくある質問
+en: Does Beeswax work on my phone?<span class="plus" aria-hidden="true"></span>
+ja: Beeswax は私のスマホで動きますか？<span class="plus" aria-hidden="true"></span>
+en: Beeswax supports Android 13 and newer and uses standard Android APIs.
+ja: Beeswax は Android 13 以降に対応し、Android の標準 API を使っています。
+en: Do I need a computer or a factory reset?<span class="plus" aria-hidden="true"></span>
+ja: パソコンや出荷時設定へのリセットは必要ですか？<span class="plus" aria-hidden="true"></span>
+en: You need ADB during setup. You can use a computer with wireless debugging, USB debugging, or on your phone directly with Termux. Android only lets Beeswax manage a phone with no accounts, no other user profiles and no Private Spaces, so you remove those first.
+ja: 設定の際に ADB が必要です。ワイヤレス デバッグか USB デバッグでパソコンから使うか、Termux でスマホ上で直接使えます。Android が Beeswax にスマホの管理を許すのは、アカウント、他のユーザー プロファイル、プライベート スペースがないときだけなので、先にそれらを削除します。
+en: What if I forget my lock code?<span class="plus" aria-hidden="true"></span>
+ja: ロックコードを忘れたら？<span class="plus" aria-hidden="true"></span>
+en: To prevent losing access while preserving a strong lock, Beeswax offers a Lost code recovery feature that you can configure to reset your lock code after requesting to reset and waiting the configured amount of time.
+ja: 強力なロックを保ちつつ、アクセスを失わないように、Beeswax にはコード紛失時の復旧機能（「Lost code recovery」）があります。有効にしておけば、リセットを申請して設定した時間だけ待つと、ロックコードをリセットできます。
+en: Without your lock code, you can't access new apps you install and can't access apps you've blocked. You can still export all your data and access the apps you already have.
+ja: ロックコードがないと、新しくインストールしたアプリもブロックしたアプリも開けません。ただし、すべてのデータの書き出しと、もともと使えるアプリの利用はできます。
+en: What doesn't work with Beeswax?<span class="plus" aria-hidden="true"></span>
+ja: Beeswax と一緒に使えないものは？<span class="plus" aria-hidden="true"></span>
+en: You can't use Private Spaces.
+ja: プライベート スペースは使えません。
+en: Links that would open in a browser don't open while Beeswax is locked, unless you've allowed a browser.
+ja: Beeswax のロック中は、ブラウザを許可していない限り、ブラウザで開くはずのリンクは開きません。
+en: Apps with a built-in browser, like a help link or an in-app browser, may still open websites. Choose the apps you keep with that in mind.
+ja: ヘルプのリンクやアプリ内ブラウザなど、ブラウザを内蔵したアプリでは、ウェブサイトが開けることがあります。残すアプリを選ぶときは、この点を考慮してください。
+en: How do I remove Beeswax?<span class="plus" aria-hidden="true"></span>
+ja: Beeswax を削除するには？<span class="plus" aria-hidden="true"></span>
+en: Enter your lock code, tap Unlock, then tap Deactivate and confirm.
+ja: ロックコードを入力して「Unlock」をタップし、次に「Deactivate」をタップして確定します。
+en: What if I have an iPhone or iPad?<span class="plus" aria-hidden="true"></span>
+ja: iPhone や iPad の場合は？<span class="plus" aria-hidden="true"></span>
+en: You should use Apple Configurator (<a href="https://reddit.com/r/nosurf/comments/1731ozp/how_to_turn_your_your_iphone_into_dumb_phone/">guide1</a> / <a href="https://stopa.io/post/297">guide2</a>) to manage your devices, remove the browser and prevent new app installs. A macOS device and a factory reset of your iPhone/iPad are required for the initial setup.
+ja: Apple Configurator（<a href="https://reddit.com/r/nosurf/comments/1731ozp/how_to_turn_your_your_iphone_into_dumb_phone/">ガイド 1</a> / <a href="https://stopa.io/post/297">ガイド 2</a>）を使って、デバイスを管理し、ブラウザを削除し、新しいアプリのインストールを禁止してください。最初の設定には macOS デバイスと、iPhone / iPad の初期化が必要です。
+en: <svg aria-hidden="true"><use href="#doc"/></svg>Full FAQ
+ja: <svg aria-hidden="true"><use href="#doc"/></svg>よくある質問をすべて見る
+en: Download
+ja: ダウンロード
+en: <svg aria-hidden="true"><use href="#gh"/></svg>Get it on GitHub<svg aria-hidden="true"><use href="#arrow"/></svg>
+ja: <svg aria-hidden="true"><use href="#gh"/></svg>GitHub で入手<svg aria-hidden="true"><use href="#arrow"/></svg>
+en: <svg aria-hidden="true"><use href="#obtainium"/></svg>Add to Obtainium
+ja: <svg aria-hidden="true"><use href="#obtainium"/></svg>Obtainium に追加
+en: Verify your download with an app verifier:
+ja: アプリ検証ツールでダウンロードを検証してください：
+en: Copy
+ja: コピー
+en: Beeswax is dedicated to the public domain under the <a href="/license/">CC0 1.0</a>.
+ja: Beeswax は <a href="/license/">CC0 1.0</a> のもとでパブリックドメインに提供されています。
+en: Learn more
+ja: 詳しく知る
+en: Setup guide
+ja: 設定ガイド
+en: Human Blog
+ja: 人間のブログ
+en: Contact
+ja: 連絡先
+en: flourish.today@protonmail.com
+ja: =
+en: SimpleX
+ja: =
+en: GitHub
+ja: =
+en: Support
+ja: 支援
+en: <svg aria-hidden="true"><use href="#xmr-logo"/></svg>Donate with Monero
+ja: <svg aria-hidden="true"><use href="#xmr-logo"/></svg>Monero で寄付
+en: 82omZG3aUU7gqJhR6dZGSReYvKD7kHFuxj5MGKMAGiJdcSYLnMb9Nky9UBxeuadSSzCNYpwfUueQBdQPEaTXmLH4Tkmbv39
+ja: =
+
+# /features/
+en: More features – Beeswax
+ja: その他の機能 – Beeswax
+en: Schedules, user profiles, recovery and extra settings in Beeswax.
+ja: Beeswax のスケジュール、ユーザー プロファイル、復旧、追加の設定。
+en: More features
+ja: その他の機能
+en: Scheduled blocks, recovery, and more restrictions.
+ja: スケジュールによるブロック、復旧、その他の制限。
+en: Scheduled blocks
+ja: スケジュールによるブロック
+en: Block chosen apps during a time window. While blocked, they are greyed out and can't be opened. Turn on Lock date and time so changing the clock can't get around a scheduled block.
+ja: 選んだアプリを、決めた時間帯にブロックします。ブロック中のアプリはグレー表示になり、開けません。「Lock date and time」をオンにすれば、時計を変えてスケジュールによるブロックを回避することはできません。
+en: Lost code recovery
+ja: コード紛失時の復旧
+en: Turn it on in More settings and choose a wait. If you lose your lock code, tap Lost code to start the wait, and when it ends, set a new code. Without it, a factory reset is the way back in.
+ja: 「More settings」でオンにして、待ち時間を選びます。ロックコードをなくしたら「Lost code」をタップして待ち時間を開始し、終わったら新しいコードを設定します。この機能がない場合、再び使えるようにする方法は出荷時設定へのリセットだけです。
+en: Block factory reset
+ja: 出荷時設定へのリセットをブロック
+en: Prevent a factory reset from Android Settings. A factory reset from the phone's recovery screen remains possible as this is impossible for any device owner app to block. The only way to block a factory reset through recovery mode would be a custom operating system.
+ja: Android の設定からの出荷時設定へのリセットを防ぎます。スマホのリカバリー画面からのリセットはどのデバイスオーナー アプリにもブロックできないため、引き続き可能です。リカバリーモードからのリセットを防ぐ唯一の方法は、カスタム OS です。
+en: Lock private DNS
+ja: プライベート DNS を固定
+en: Keep the private DNS host you chose in Android Settings, such as a filtering service. Set a host before turning this on. An allowed VPN app may replace it.
+ja: フィルタリング サービスなど、Android の設定で選んだプライベート DNS のホストを維持します。オンにする前にホストを設定してください。許可した VPN アプリがこれを置き換えることがあります。
+en: User profiles
+ja: ユーザー プロファイル
+en: Create another user from More settings in the Owner profile. It starts as a copy of the Owner profile, with the same lock code, blocked apps, scheduled blocks and Lost code recovery.
+ja: オーナー プロファイルの「More settings」から別のユーザーを作成します。新しいユーザーは、同じロックコード、ブロックしたアプリ、スケジュールによるブロック、コード紛失時の復旧を含め、オーナー プロファイルのコピーとして始まります。
+en: Allow developer options
+ja: 開発者向けオプションを許可
+en: Developer options are blocked by default when you activate Beeswax to prevent added attack surface and users forgetting to turn them off. You may allow them if you want through this switch in More settings.
+ja: Beeswax を有効にすると、攻撃対象領域を広げないため、またオフにし忘れることのないよう、開発者向けオプションは初期状態でブロックされます。必要なら「More settings」のこのスイッチで許可できます。
+
+# /setup/
+en: Setup – Beeswax
+ja: 設定 – Beeswax
+en: How to set up Beeswax.
+ja: Beeswax の設定方法。
+en: You need a phone with Android 13 or newer, and ADB on a computer or on the phone itself.
+ja: Android 13 以降のスマホと、パソコンまたはスマホ本体の ADB が必要です。
+en: Remove every account, other user profile and Private Space from your phone, or factory reset it.
+ja: スマホからすべてのアカウント、他のユーザー プロファイル、プライベート スペースを削除するか、出荷時設定にリセットします。
+en: Install Beeswax.
+ja: Beeswax をインストールします。
+en: Turn on Developer options: in Settings → About phone, tap Build number seven times.
+ja: 開発者向けオプションをオンにします。設定 → デバイス情報 で、ビルド番号 を 7 回タップします。
+en: Connect ADB, from a computer or from the phone itself. See <a href="#connecting-adb">Connecting ADB</a> below.
+ja: パソコンまたはスマホ本体から ADB を接続します。下の<a href="#connecting-adb">ADB の接続</a>をご覧ください。
+en: Run this command to activate Beeswax as the device owner:<div class="copyable"><button class="copy" type="button" data-copy="cmd" aria-label="Copy" hidden=""><svg class="idle" aria-hidden="true"><use href="#copy"></use></svg><svg class="done" aria-hidden="true"><use href="#tick"></use></svg></button><pre id="cmd">adb shell dpm set-device-owner org.getflourish.beeswax/.Receiver</pre></div>Beeswax now lists your apps.
+ja: 次のコマンドを実行し、Beeswax をデバイスオーナーとして有効にします：<div class="copyable"><button class="copy" type="button" data-copy="cmd" aria-label="コピー" hidden=""><svg class="idle" aria-hidden="true"><use href="#copy"></use></svg><svg class="done" aria-hidden="true"><use href="#tick"></use></svg></button><pre id="cmd">adb shell dpm set-device-owner org.getflourish.beeswax/.Receiver</pre></div>これで Beeswax にアプリが一覧表示されます。
+en: Beeswax turns off ADB and blocks Developer options as soon as you activate it, so you don't need to turn them off yourself.
+ja: Beeswax は有効になるとすぐに ADB をオフにし、開発者向けオプションをブロックするので、自分でオフにする必要はありません。
+en: In Beeswax, switch off every app you want blocked and configure the additional settings you want.
+ja: Beeswax で、ブロックしたいアプリのスイッチをすべてオフにし、必要な追加設定を行います。
+en: Tap Lock, save the lock code, type it back and tap Lock again. Save it somewhere you can't easily get to, or give it to someone you trust.
+ja: 「Lock」をタップし、ロックコードを保存してからもう一度入力し、再び「Lock」をタップします。コードは簡単に取り出せない場所に保管するか、信頼できる人に預けてください。
+en: Congrats, you're done! The apps you switched off can no longer be opened without your lock code. See the <a href="/faq/">FAQ</a>&nbsp;if you have any questions and don't hesitate to open an issue or contact me if you're having trouble.
+ja: おめでとうございます、完了です！スイッチをオフにしたアプリは、ロックコードなしでは開けなくなりました。わからないことがあれば<a href="/faq/">よくある質問</a>をご覧ください。困ったときは、遠慮なく issue を作成するか、ご連絡ください。
+en: Connecting ADB
+ja: ADB の接続
+en: USB Debugging
+ja: USB デバッグ
+en: Install <a href="https://developer.android.com/tools/releases/platform-tools">ADB</a> on your computer.
+ja: パソコンに <a href="https://developer.android.com/tools/releases/platform-tools">ADB</a> をインストールします。
+en: On the phone, turn on Settings → System → Developer options → USB debugging.
+ja: スマホで 設定 → システム → 開発者向けオプション → USB デバッグ をオンにします。
+en: Connect the phone with a USB cable, and tap Allow on the phone.
+ja: USB ケーブルでスマホをつなぎ、スマホで「許可」をタップします。
+en: Open a terminal on the computer (Command Prompt on Windows) and run step 5's command there.
+ja: パソコンでターミナル（Windows ではコマンド プロンプト）を開き、手順 5 のコマンドを実行します。
+en: Wireless Debugging
+ja: ワイヤレス デバッグ
+en: No cable. The phone and computer need to be on the same Wi-Fi.&nbsp;
+ja: ケーブル不要です。スマホとパソコンは同じ Wi-Fi につないでください。
+en: If you use a VPN on your Android, turn off Block Connections without VPN in VPN settings and enable local network access in your VPN app. Alternatively turn it off temporarily.
+ja: Android で VPN を使っている場合は、VPN の設定で「VPN なしの接続をブロック」をオフにし、VPN アプリでローカル ネットワークへのアクセスを許可してください。または、一時的に VPN をオフにしてください。
+en: Install <a href="https://developer.android.com/tools/releases/platform-tools">ADB</a> on your computer, and open a terminal (Command Prompt on Windows).
+ja: パソコンに <a href="https://developer.android.com/tools/releases/platform-tools">ADB</a> をインストールし、ターミナル（Windows ではコマンド プロンプト）を開きます。
+en: On the phone, turn on Settings → System → Developer options → Wireless debugging, then tap Pair device with pairing code.
+ja: スマホで 設定 → システム → 開発者向けオプション → ワイヤレス デバッグ をオンにし、「ペア設定コードによるデバイスのペア設定」をタップします。
+en: On the computer, run <code>adb pair</code> followed by the IP address and port shown under the code, then type the code.
+ja: パソコンで <code>adb pair</code> に続けて、コードの下に表示された IP アドレスとポートを指定して実行し、コードを入力します。
+en: Run <code>adb connect</code> followed by the IP address and port under "IP address &amp; Port" on the Wireless debugging screen.
+ja: <code>adb connect</code> に続けて、ワイヤレス デバッグ画面の「IP アドレスとポート」の下にある IP アドレスとポートを指定して実行します。
+en: Run step 5's command.
+ja: 手順 5 のコマンドを実行します。
+en: Without a computer
+ja: パソコンを使わない場合
+en: You can use <a href="https://f-droid.org/packages/com.termux/">Termux</a>, a terminal app, and wireless debugging to activate Beeswax without a second device.
+ja: ターミナル アプリの <a href="https://f-droid.org/packages/com.termux/">Termux</a> とワイヤレス デバッグを使えば、2 台目のデバイスなしで Beeswax を有効にできます。
+en: Install Termux, open it and run <code>pkg install android-tools</code>.
+ja: Termux をインストールして開き、<code>pkg install android-tools</code> を実行します。
+en: Turn on Settings → System → Developer options → Wireless debugging.
+ja: 設定 → システム → 開発者向けオプション → ワイヤレス デバッグ をオンにします。
+en: Put Settings and Termux side by side in split screen. In Wireless debugging, tap Pair device with pairing code. In Termux, run <code>adb pair localhost:</code> followed by the port shown under the code, then type the code.
+ja: 分割画面で 設定 と Termux を並べます。ワイヤレス デバッグで「ペア設定コードによるデバイスのペア設定」をタップします。Termux で <code>adb pair localhost:</code> に続けてコードの下に表示されたポートを指定して実行し、コードを入力します。
+en: Run <code>adb connect localhost:</code> followed by the port under "IP address &amp; Port" on the Wireless debugging screen.
+ja: <code>adb connect localhost:</code> に続けて、ワイヤレス デバッグ画面の「IP アドレスとポート」の下にあるポートを指定して実行します。
+en: Run step 5's command in Termux.
+ja: Termux で手順 5 のコマンドを実行します。
+
+# /faq/
+en: FAQ – Beeswax
+ja: よくある質問 – Beeswax
+en: Answers to common questions about Beeswax.
+ja: Beeswax についてのよくある質問と回答。
+en: You need ADB during setup. You can use a computer with wireless debugging, USB debugging, or on your phone directly with Termux.
+ja: 設定の際に ADB が必要です。ワイヤレス デバッグか USB デバッグでパソコンから使うか、Termux でスマホ上で直接使えます。
+en: How do I allow or block an app later?<span class="plus" aria-hidden="true"></span>
+ja: あとからアプリを許可したりブロックしたりするには？<span class="plus" aria-hidden="true"></span>
+en: Open Beeswax, enter your lock code, tap Unlock and flip the app's switch. New apps are blocked when you install them, and you allow them the same way.
+ja: Beeswax を開いてロックコードを入力し、「Unlock」をタップして、そのアプリのスイッチを切り替えます。新しいアプリはインストール時にブロックされ、同じ方法で許可できます。
+en: Links that would open in a browser don't open if you've blocked all browsers.
+ja: すべてのブラウザをブロックしている場合、ブラウザで開くはずのリンクは開きません。
+en: Apps with a built-in browser, like a help link or an in-app browser, may still open websites. The vast majority of websites do not allow this bypass and this practice is recommended against by Android's security guidelines.
+ja: ヘルプのリンクやアプリ内ブラウザなど、ブラウザを内蔵したアプリでは、ウェブサイトが開けることがあります。大半のウェブサイトはこの抜け道を許しておらず、この方法は Android のセキュリティ ガイドラインでも推奨されていません。
+en: Was Beeswax built with AI?<span class="plus" aria-hidden="true"></span>
+ja: Beeswax は AI で作られましたか？<span class="plus" aria-hidden="true"></span>
+en: Yes. Beeswax was developed with frontier AI like Claude Opus 5.5 and GPT 6.2 Sol. It has been reviewed multiple times and all issues have been fixed or found inconsequential. Every release has its full functionality tested on real phones.
+ja: はい。Beeswax は Claude Opus 5.5 や GPT 6.2 Sol などの最先端 AI を使って開発されました。何度もレビューを受け、問題はすべて修正されたか、影響がないと判断されています。各リリースは、実機ですべての機能をテストしています。
+en: Is Beeswax secure?<span class="plus" aria-hidden="true"></span>
+ja: Beeswax は安全ですか？<span class="plus" aria-hidden="true"></span>
+en: Yes. Beeswax uses the intended way to restrict devices on Android. It's tiny and only does what it says. See more info in <a href="/privacy/">Privacy and security</a>.
+ja: はい。Beeswax は、Android が想定しているデバイス制限の方法を使っています。とても小さく、説明どおりのことしかしません。詳しくは<a href="/privacy/">プライバシーとセキュリティ</a>をご覧ください。
+en: Is Beeswax privacy respecting?<span class="plus" aria-hidden="true"></span>
+ja: Beeswax はプライバシーを尊重していますか？<span class="plus" aria-hidden="true"></span>
+en: Yes. There's absolutely no telemetry and no network access.
+ja: はい。テレメトリもネットワークアクセスも一切ありません。
+en: What are the risks?<span class="plus" aria-hidden="true"></span>
+ja: どんなリスクがありますか？<span class="plus" aria-hidden="true"></span>
+en: One risk with Beeswax, and device-owner apps in general, is the amount of trust you have to put in them. Device-owner apps are given a huge number of abilities by Android. Beeswax uses only the few listed in <a href="/privacy/#device-management-apis-used">Privacy and security</a>, and they are undone cleanly if you deactivate it. There's no prompt for them, unlike certain permissions in regular apps.
+ja: Beeswax、そしてデバイスオーナー アプリ全般のリスクの 1 つは、アプリに大きな信頼を置く必要があることです。Android はデバイスオーナー アプリに膨大な能力を与えます。Beeswax が使うのは<a href="/privacy/#device-management-apis-used">プライバシーとセキュリティ</a>に挙げたわずかなものだけで、Beeswax を無効にするとすべてきれいに元に戻ります。一般的なアプリの一部の権限とは違い、これらには確認画面が出ません。
+en: Will I always need ADB to activate Beeswax?<span class="plus" aria-hidden="true"></span>
+ja: Beeswax の有効化には、今後もずっと ADB が必要ですか？<span class="plus" aria-hidden="true"></span>
+en: In the future, depending on GrapheneOS, Beeswax will be updated so you can install it and make it the device owner without ADB, through QR code provisioning during initial device setup (<a href="https://github.com/GrapheneOS/platform_packages_apps_SetupWizard2/issues/35">issue</a> / <a href="https://github.com/GrapheneOS/platform_packages_apps_SetupWizard2/pull/51">pull request</a>). You can add reactions to the issue to show support, but please only comment if you have something meaningful to add.
+ja: 将来、GrapheneOS の対応次第で、デバイスの初期設定中に QR コードによるプロビジョニングを使い、ADB なしでインストールしてデバイスオーナーにできるよう Beeswax を更新する予定です（<a href="https://github.com/GrapheneOS/platform_packages_apps_SetupWizard2/issues/35">issue</a> / <a href="https://github.com/GrapheneOS/platform_packages_apps_SetupWizard2/pull/51">pull request</a>）。issue にリアクションを付けて支持を示すことはできますが、コメントは意味のある内容を加えられる場合だけにしてください。
+en: You should use Apple Configurator (<a href="https://redlib.catsarch.com/r/nosurf/comments/1731ozp/how_to_turn_your_your_iphone_into_dumb_phone/">guide1</a> / <a href="https://stopa.io/post/297">guide2</a>) to manage your devices, remove the browser and prevent new app installs. A macOS device and a factory reset of your iPhone/iPad are required for the initial setup.
+ja: Apple Configurator（<a href="https://redlib.catsarch.com/r/nosurf/comments/1731ozp/how_to_turn_your_your_iphone_into_dumb_phone/">ガイド 1</a> / <a href="https://stopa.io/post/297">ガイド 2</a>）を使って、デバイスを管理し、ブラウザを削除し、新しいアプリのインストールを禁止してください。最初の設定には macOS デバイスと、iPhone / iPad の初期化が必要です。
+
+# /privacy/
+en: Privacy and security – Beeswax
+ja: プライバシーとセキュリティ – Beeswax
+en: Beeswax collects and shares no personal data. The Android APIs it uses, its risks, and how to verify a release.
+ja: Beeswax は個人データを収集も共有もしません。使用している Android API、リスク、リリースの検証方法。
+en: Beeswax collects and shares no personal data. It has no telemetry, one permission, and no network access. It has reproducible builds so you can verify the source code is what runs on your device.
+ja: Beeswax は個人データを収集も共有もしません。テレメトリはなく、権限は 1 つだけで、ネットワークアクセスもありません。ビルドは再現可能なので、デバイスで動いているのがソースコードどおりのものか確認できます。
+en: On this page
+ja: このページの内容
+en: <svg aria-hidden="true"><use href="#arrow"></use></svg>Risks to using Beeswax
+ja: <svg aria-hidden="true"><use href="#arrow"></use></svg>Beeswax を使うリスク
+en: <svg aria-hidden="true"><use href="#arrow"></use></svg>Verifying a release
+ja: <svg aria-hidden="true"><use href="#arrow"></use></svg>リリースの検証
+en: <svg aria-hidden="true"><use href="#arrow"></use></svg>Reproducible builds
+ja: <svg aria-hidden="true"><use href="#arrow"></use></svg>再現可能なビルド
+en: <svg aria-hidden="true"><use href="#arrow"></use></svg>GrapheneOS's notes
+ja: <svg aria-hidden="true"><use href="#arrow"></use></svg>GrapheneOS の見解
+en: <svg aria-hidden="true"><use href="#arrow"></use></svg>Device management APIs used
+ja: <svg aria-hidden="true"><use href="#arrow"></use></svg>使用しているデバイス管理 API
+en: <svg aria-hidden="true"><use href="#arrow"></use></svg>APIs used to read the phone
+ja: <svg aria-hidden="true"><use href="#arrow"></use></svg>スマホの情報を読み取る API
+en: Risks to using Beeswax
+ja: Beeswax を使うリスク
+en: Beeswax is a device-owner app, which gives it powers far beyond a normal app. Beeswax uses only those listed below, but a future update could, for example, make Beeswax wipe your device. This is a risk with all device owner apps. Beeswax supports reproducible builds and has all device management APIs that are used documented below.
+ja: Beeswax はデバイスオーナー アプリなので、普通のアプリをはるかに超える力を持ちます。Beeswax が使うのは下に挙げたものだけですが、将来のアップデートで、たとえば Beeswax がデバイスを消去するようになる可能性はあります。これはすべてのデバイスオーナー アプリに共通するリスクです。Beeswax は再現可能なビルドに対応し、使用するデバイス管理 API をすべて下に記載しています。
+en: If the lock code is lost while Beeswax is locked, unblocking apps or allowing new apps requires a factory reset, unless Lost code recovery was turned on beforehand.
+ja: Beeswax のロック中にロックコードをなくした場合、事前にコード紛失時の復旧をオンにしていない限り、アプリのブロック解除や新しいアプリの許可には出荷時設定へのリセットが必要です。
+en: By using Beeswax, you're using Android in a non-standard way. Beeswax blocks browsers by default, including the built-in browser. GrapheneOS recognizes device owners as the standard way to manage devices, and ADB is currently the only way to set one up. [1]
+ja: Beeswax を使うことは、Android を標準的でない方法で使うことになります。Beeswax は標準ブラウザも含め、初期状態でブラウザをブロックします。GrapheneOS はデバイスオーナーをデバイス管理の標準的な方法と認めており、現在デバイスオーナーを設定する方法は ADB だけです。[1]
+en: Verifying a release
+ja: リリースの検証
+en: Use an app verifier&nbsp;with the package name and hash below. Beeswax has been <a href="https://github.com/privacyguides/verified-apps/issues/7308">domain verified</a> and <a href="https://github.com/privacyguides/verified-apps/issues/7307">submitted</a> to Privacy Guides' <a href="https://github.com/privacyguides/verified-apps">verified-apps</a> database.
+ja: 下のパッケージ名とハッシュで、アプリ検証ツールを使ってください。Beeswax は Privacy Guides の <a href="https://github.com/privacyguides/verified-apps">verified-apps</a> データベースで<a href="https://github.com/privacyguides/verified-apps/issues/7308">ドメイン検証</a>済みで、<a href="https://github.com/privacyguides/verified-apps/issues/7307">登録申請</a>されています。
+en: Reproducible builds
+ja: 再現可能なビルド
+en: By reproducing Beeswax you can confirm that the released APK was built from the public source code. Your build will match the release in every file; only the signature differs.
+ja: Beeswax を再現ビルドすれば、公開されている APK が公開ソースコードからビルドされたことを確認できます。あなたのビルドは、署名を除くすべてのファイルでリリースと一致します。
+en: Being open source with reproducible builds doesn't mean a third party has checked that the code is safe or that the builds match.
+ja: オープンソースで再現可能なビルドだからといって、第三者がコードの安全性やビルドの一致を確認済みというわけではありません。
+en: You need:
+ja: 必要なもの：
+en: JDK 21, for example <a href="https://adoptium.net/temurin/releases/?version=21">Temurin 21</a>. If you have more than one Java installed, set <code>JAVA_HOME</code> to the Java 21 folder. Check that <code>java -version</code> shows 21.
+ja: JDK 21（例：<a href="https://adoptium.net/temurin/releases/?version=21">Temurin 21</a>）。Java が複数入っている場合は、<code>JAVA_HOME</code> を Java 21 のフォルダに設定します。<code>java -version</code> が 21 と表示することを確認してください。
+en: <a href="https://services.gradle.org/distributions/gradle-9.5.1-bin.zip">Gradle 9.5.1</a>, unzipped, with its <code>bin</code> folder on your <code>PATH</code> so the <code>gradle</code> command works. Package managers usually install a newer version, which won't match.
+ja: <a href="https://services.gradle.org/distributions/gradle-9.5.1-bin.zip">Gradle 9.5.1</a> を展開し、<code>gradle</code> コマンドが使えるように <code>bin</code> フォルダを <code>PATH</code> に追加します。パッケージ マネージャーでは通常より新しいバージョンが入り、一致しません。
+en: The Android SDK with platform 37.0 and build-tools 37.0.0, from Android Studio or Google's <a href="https://developer.android.com/studio#command-line-tools-only">command-line tools</a>. Set <code>ANDROID_HOME</code> to the SDK folder. With the command-line tools, install the parts with <code>sdkmanager --sdk_root=&quot;$ANDROID_HOME&quot; &quot;platforms;android-37.0&quot; &quot;build-tools;37.0.0&quot;</code>.
+ja: プラットフォーム 37.0 と build-tools 37.0.0 を含む Android SDK。Android Studio または Google の<a href="https://developer.android.com/studio#command-line-tools-only">コマンドライン ツール</a>から入手します。<code>ANDROID_HOME</code> を SDK のフォルダに設定します。コマンドライン ツールの場合は、<code>sdkmanager --sdk_root=&quot;$ANDROID_HOME&quot; &quot;platforms;android-37.0&quot; &quot;build-tools;37.0.0&quot;</code> で必要なものをインストールします。
+en: Get the source for the release and build it:
+ja: リリースのソースを取得してビルドします：
+en: Download <code>Beeswax-1.04.apk</code> from the <a href="https://github.com/flourish-today/beeswax/releases/tag/v1.04">v1.04 release</a> into the <code>beeswax</code> folder.
+ja: <a href="https://github.com/flourish-today/beeswax/releases/tag/v1.04">v1.04 リリース</a>から <code>Beeswax-1.04.apk</code> を <code>beeswax</code> フォルダにダウンロードします。
+en: Unpack both APKs and compare them:
+ja: 両方の APK を展開して比較します：
+en: If it prints <code>MATCH</code>, the release contains exactly what you built.
+ja: <code>MATCH</code> と表示されれば、リリースの中身はあなたがビルドしたものとまったく同じです。
+en: Please consider sharing the result in an <a href="https://github.com/flourish-today/beeswax/issues">issue</a>.
+ja: よろしければ、結果を <a href="https://github.com/flourish-today/beeswax/issues">issue</a> で共有してください。
+en: GrapheneOS on device management
+ja: デバイス管理についての GrapheneOS の見解
+en: [1] Relevant GrapheneOS posts about apps like Beeswax. They are not specific to Beeswax but device management apps in general.
+ja: [1] Beeswax のようなアプリに関する GrapheneOS の投稿です。Beeswax に限った話ではなく、デバイス管理アプリ全般についてのものです。
+en: Tweet 1 (August 2021)
+ja: ツイート 1（2021 年 8 月）
+en: Device management APIs do work well already. You just need to grant those privileges to a device management app. It's possible Play supports it. We have no setup wizard integrating for setting a device policy manager as a device owner but that isn't an issue for work profiles.
+ja: デバイス管理 API はすでにうまく機能しています。それらの権限をデバイス管理アプリに付与するだけです。Play が対応している可能性もあります。デバイス ポリシー マネージャーをデバイスオーナーとして設定するためのセットアップ ウィザードとの連携はありませんが、仕事用プロファイルではそれは問題になりません。
+en: Tweet 2 (February 2026)
+ja: ツイート 2（2026 年 2 月）
+en: MDM apps are still sandboxed and can only do what's allowed by specific device management apps. ADB shell gives far more access than the device policy owner privileges. Just don't install and activate an app using APIs which mainly exist to disallow a bunch of functionality.
+ja: MDM アプリは引き続きサンドボックス化されており、特定のデバイス管理アプリで許可されたことしかできません。ADB シェルは、デバイス ポリシー オーナーの権限よりはるかに大きなアクセスを与えます。多くの機能を禁止するためにある API を使うアプリを、インストールして有効にしなければよいだけです。
+en: <svg aria-hidden="true"><use href="#doc"/></svg>Privacy policy
+ja: <svg aria-hidden="true"><use href="#doc"/></svg>プライバシー ポリシー
+en: Device management APIs used
+ja: 使用しているデバイス管理 API
+en: Beeswax uses its Device Owner capability responsibly by only using these Device Management APIs it needs to function:
+ja: Beeswax はデバイスオーナーの能力を責任を持って使い、動作に必要な次のデバイス管理 API だけを使用します：
+en: All 14 APIs<span class="plus" aria-hidden="true"></span>
+ja: 14 個の API すべて<span class="plus" aria-hidden="true"></span>
+en: What it does
+ja: 内容
+en: Android API
+ja: Android API
+en: When
+ja: タイミング
+en: Blocks adding unmanaged users through Settings
+ja: 設定から管理対象外のユーザーを追加できないようにする
+en: <code>DevicePolicyManager.<wbr>addUserRestriction</code> with <code>DISALLOW_ADD_USER</code>
+ja: <code>DevicePolicyManager.<wbr>addUserRestriction</code>（<code>DISALLOW_ADD_USER</code>）
+en: When you lock
+ja: ロックしたとき
+en: Blocks debugging features, so ADB can't be used to get around the lock
+ja: デバッグ機能をブロックし、ADB でロックを回避できないようにする
+en: <code>DevicePolicyManager.<wbr>addUserRestriction</code> and <code>clearUserRestriction</code> with <code>DISALLOW_DEBUGGING_FEATURES</code>
+ja: <code>DevicePolicyManager.<wbr>addUserRestriction</code> と <code>clearUserRestriction</code>（<code>DISALLOW_DEBUGGING_FEATURES</code>）
+en: When Beeswax is activated, when you lock, and when you turn Allow developer options off or on
+ja: Beeswax を有効にしたとき、ロックしたとき、「Allow developer options」をオフまたはオンにしたとき
+en: Blocks factory reset from Settings
+ja: 設定からの出荷時設定へのリセットをブロック
+en: <code>DevicePolicyManager.<wbr>addUserRestriction</code> and <code>clearUserRestriction</code> with <code>DISALLOW_FACTORY_RESET</code>
+ja: <code>DevicePolicyManager.<wbr>addUserRestriction</code> と <code>clearUserRestriction</code>（<code>DISALLOW_FACTORY_RESET</code>）
+en: When you turn Block factory reset on or off
+ja: 「Block factory reset」をオンまたはオフにしたとき
+en: Locks private DNS
+ja: プライベート DNS を固定
+en: <code>DevicePolicyManager.<wbr>addUserRestriction</code> and <code>clearUserRestriction</code> with <code>DISALLOW_CONFIG_PRIVATE_DNS</code>
+ja: <code>DevicePolicyManager.<wbr>addUserRestriction</code> と <code>clearUserRestriction</code>（<code>DISALLOW_CONFIG_PRIVATE_DNS</code>）
+en: When you turn Lock private DNS on or off
+ja: 「Lock private DNS」をオンまたはオフにしたとき
+en: Turns on automatic time and time zone, and prevents clock changes
+ja: 日時とタイムゾーンの自動設定をオンにし、時計の変更を防ぐ
+en: <code>DevicePolicyManager.<wbr>setAutoTimeEnabled</code>, <code>setAutoTimeZoneEnabled</code>, <code>addUserRestriction</code> and <code>clearUserRestriction</code> with <code>DISALLOW_CONFIG_DATE_TIME</code>
+ja: <code>DevicePolicyManager.<wbr>setAutoTimeEnabled</code>、<code>setAutoTimeZoneEnabled</code>、<code>addUserRestriction</code>、<code>clearUserRestriction</code>（<code>DISALLOW_CONFIG_DATE_TIME</code>）
+en: When you turn Lock date and time on or off
+ja: 「Lock date and time」をオンまたはオフにしたとき
+en: Creates a user managed by Beeswax, with all built-in apps and a copy of the Owner profile's lock code (its salt and hash), app choices, schedule and Lost code recovery
+ja: Beeswax が管理するユーザーを作成する。すべての標準アプリと、オーナー プロファイルのロックコード（ソルトとハッシュ）、アプリの選択、スケジュール、コード紛失時の復旧のコピーを含む
+en: When you create a user in More settings
+ja: 「More settings」でユーザーを作成したとき
+en: Blocks Private Space in a managed user on Android 15 and newer
+ja: Android 15 以降で、管理対象ユーザーのプライベート スペースをブロック
+en: <code>DevicePolicyManager.<wbr>addUserRestriction</code> with <code>DISALLOW_ADD_PRIVATE_PROFILE</code>
+ja: <code>DevicePolicyManager.<wbr>addUserRestriction</code>（<code>DISALLOW_ADD_PRIVATE_PROFILE</code>）
+en: When the user first starts
+ja: そのユーザーを初めて起動したとき
+en: Blocks and allows apps
+ja: アプリをブロック・許可する
+en: Blocks when you lock, switch an app off, or install an app while locked, and again when Guard starts. Allows when you switch an app on, and every app when you deactivate
+ja: ロックしたとき、アプリのスイッチをオフにしたとき、ロック中にアプリをインストールしたとき、Guard の起動時にもブロックします。アプリのスイッチをオンにしたときにそのアプリを、Beeswax を無効にしたときにすべてのアプリを許可します
+en: Pauses scheduled apps, which stay on the home screen greyed out and can't be opened
+ja: スケジュール中のアプリを一時停止する。アプリはホーム画面にグレー表示で残り、開けません
+en: During the schedule's window, while Use scheduled blocks is on
+ja: スケジュールの時間帯で、「Use scheduled blocks」がオンのとき
+en: Stops a blocked or paused built-in app from being uninstalled, so "Uninstall updates" can't bring back an unblocked copy
+ja: ブロック中・一時停止中の標準アプリをアンインストールできないようにし、「アップデートのアンインストール」でブロックされていないコピーが戻らないようにする
+en: While the app is blocked or paused
+ja: アプリがブロック中または一時停止中の間
+en: Turns Guard, Beeswax's background service that watches for new apps, on and off
+ja: 新しいアプリを監視する Beeswax のバックグラウンド サービス、Guard をオン・オフする
+en: <code>PackageManager.<wbr>setComponentEnabledSetting</code> (Guard only)
+ja: <code>PackageManager.<wbr>setComponentEnabledSetting</code>（Guard のみ）
+en: On when you lock, off when you deactivate
+ja: ロックしたときにオン、Beeswax を無効にしたときにオフ
+en: Turns the backup service on, which Android turns off when a device owner is set
+ja: デバイスオーナーを設定すると Android がオフにするバックアップ サービスをオンにする
+en: When Beeswax is activated, and whenever its screen opens or changes
+ja: Beeswax を有効にしたとき、および Beeswax の画面を開いたり変化したりするたび
+en: Lifts every restriction above that it set
+ja: 上記で自分が設定した制限をすべて解除する
+en: When you deactivate
+ja: Beeswax を無効にしたとき
+en: Removes itself as device owner, or from a managed user
+ja: デバイスオーナー、または管理対象ユーザーから自分を外す
+en: <code>DevicePolicyManager.<wbr>clearDeviceOwnerApp</code>, <code>clearProfileOwner</code>
+ja: <code>DevicePolicyManager.<wbr>clearDeviceOwnerApp</code>、<code>clearProfileOwner</code>
+en: APIs used to read the phone
+ja: スマホの情報を読み取る API
+en: These only read, and change nothing.
+ja: これらは読み取るだけで、何も変更しません。
+en: All 12 APIs<span class="plus" aria-hidden="true"></span>
+ja: 12 個の API すべて<span class="plus" aria-hidden="true"></span>
+en: Lists the apps on your phone
+ja: スマホのアプリを一覧表示する
+en: <code>PackageManager.<wbr>getInstalledPackages</code>, <code>PackageManager.<wbr>getPackageInfo</code>
+ja: <code>PackageManager.<wbr>getInstalledPackages</code>、<code>PackageManager.<wbr>getPackageInfo</code>
+en: Whenever Beeswax shows its list or blocks or allows apps
+ja: Beeswax が一覧を表示するとき、またはアプリをブロック・許可するたび
+en: Finds browsers (apps that call themselves a browser, and apps that can open any web link) and apps with a home screen icon, so built-in ones are listed too
+ja: 標準アプリも一覧に出るよう、ブラウザ（ブラウザを名乗るアプリと、あらゆるウェブリンクを開けるアプリ）とホーム画面アイコンのあるアプリを見つける
+en: When Beeswax shows its list, and when you lock
+ja: Beeswax が一覧を表示するとき、およびロックしたとき
+en: Shows each app's name and icon
+ja: 各アプリの名前とアイコンを表示する
+en: <code>ApplicationInfo.<wbr>loadLabel</code>, <code>ApplicationInfo.<wbr>loadIcon</code>
+ja: <code>ApplicationInfo.<wbr>loadLabel</code>、<code>ApplicationInfo.<wbr>loadIcon</code>
+en: When Beeswax shows its list
+ja: Beeswax が一覧を表示するとき
+en: Finds the keyboards you've turned on, so they're never listed or blocked
+ja: オンにしているキーボードを見つけ、一覧に出したりブロックしたりしないようにする
+en: Whenever Beeswax shows its list or blocks apps
+ja: Beeswax が一覧を表示するとき、またはアプリをブロックするたび
+en: Finds Settings and the built-in phone, messaging and home screen apps in use, so they're never listed or blocked
+ja: 設定と、使用中の標準の電話・メッセージ・ホーム画面アプリを見つけ、一覧に出したりブロックしたりしないようにする
+en: <code>TelecomManager.<wbr>getDefaultDialerPackage</code>, <code>Telephony.<wbr>Sms.getDefaultSmsPackage</code>, <code>PackageManager.<wbr>resolveActivity</code>, <code>PackageManager.<wbr>queryIntentActivities</code>
+ja: <code>TelecomManager.<wbr>getDefaultDialerPackage</code>、<code>Telephony.<wbr>Sms.getDefaultSmsPackage</code>、<code>PackageManager.<wbr>resolveActivity</code>、<code>PackageManager.<wbr>queryIntentActivities</code>
+en: Shows which apps are blocked, and finds every blocked app to allow it again
+ja: どのアプリがブロックされているかを表示し、再び許可するためにブロック中のアプリをすべて見つける
+en: When Beeswax shows its list while locked, and when you deactivate
+ja: ロック中に Beeswax が一覧を表示するとき、および Beeswax を無効にしたとき
+en: Shows More settings' switches as Android has them
+ja: 「More settings」のスイッチを Android の実際の状態どおりに表示する
+en: When More settings opens
+ja: 「More settings」を開いたとき
+en: Reads the private DNS set in Settings, so Lock private DNS can show it and refuse when none is set
+ja: 設定のプライベート DNS を読み取り、「Lock private DNS」で表示したり、未設定のときに拒否したりできるようにする
+en: <code>DevicePolicyManager.<wbr>getGlobalPrivateDnsMode</code>, <code>DevicePolicyManager.<wbr>getGlobalPrivateDnsHost</code>
+ja: <code>DevicePolicyManager.<wbr>getGlobalPrivateDnsMode</code>、<code>DevicePolicyManager.<wbr>getGlobalPrivateDnsHost</code>
+en: Finds which scheduled apps are paused, and every paused app to lift it
+ja: 一時停止中のスケジュール対象アプリと、停止を解除するために一時停止中のアプリをすべて見つける
+en: Every minute while the screen is on and Beeswax is locked, and when you deactivate
+ja: 画面がオンで Beeswax のロック中は毎分、および Beeswax を無効にしたとき
+en: Finds every app whose uninstall Beeswax blocked, to lift it
+ja: Beeswax がアンインストールをブロックしたアプリをすべて見つけ、その制限を解除する
+en: Checks for other users before the first Lock
+ja: 最初のロックの前に、他のユーザーがいないか確認する
+en: When you tap Lock, and again when you confirm the code
+ja: 「Lock」をタップしたとき、およびコードを確認したとき
+en: Checks that Beeswax is the device owner, or manages this user
+ja: Beeswax がデバイスオーナーであるか、このユーザーを管理しているかを確認する
+en: <code>DevicePolicyManager.<wbr>isDeviceOwnerApp</code>, <code>isProfileOwnerApp</code>
+ja: <code>DevicePolicyManager.<wbr>isDeviceOwnerApp</code>、<code>isProfileOwnerApp</code>
+en: Whenever Beeswax's screen opens or changes
+ja: Beeswax の画面を開いたり変化したりするたび
+
+# /privacy-policy/
+en: Privacy policy – Beeswax
+ja: プライバシー ポリシー – Beeswax
+en: What this website records about visits, where it goes and how long it's kept.
+ja: このウェブサイトが訪問について記録する内容、その送り先、保存期間。
+en: Privacy policy
+ja: プライバシー ポリシー
+en: Last updated: December 2, 2026
+ja: 最終更新：2026 年 12 月 2 日
+en: This is about this website. The Beeswax app collects nothing and shares nothing. See <a href="/privacy/">Privacy and security</a> for the app.
+ja: これはこのウェブサイトについての説明です。Beeswax アプリは何も収集せず、何も共有しません。アプリについては<a href="/privacy/">プライバシーとセキュリティ</a>をご覧ください。
+en: If your browser has Global Privacy Control (GPC) or Do Not Track (DNT) turned on, your visit is never replayed and your clicks and scrolling aren't recorded.
+ja: ブラウザで Global Privacy Control（GPC）または Do Not Track（DNT）がオンになっている場合、訪問のリプレイは行われず、クリックやスクロールも記録されません。
+en: What's recorded
+ja: 記録する内容
+en: Which pages you visit, which site sent you here, and when.
+ja: 訪問したページ、ここへ来る前のサイト、訪問日時。
+en: Your browser (like Chrome), system (like Windows), type of device, screen size and language.
+ja: ブラウザ（Chrome など）、システム（Windows など）、デバイスの種類、画面サイズ、言語。
+en: Your rough location (country, region and city), worked out from your IP address.
+ja: IP アドレスから割り出したおおよその位置（国、地域、都市）。
+en: Where you click and how far you scroll, only shown mixed with everyone else's.
+ja: クリックした場所とスクロールした範囲。他の全員のデータと混ぜた形でのみ表示されます。
+en: For about 1 in 5 visits, a replay of your visit: your mouse, scrolling and clicks. Anything you type is hidden.
+ja: 約 5 回に 1 回の訪問では、訪問のリプレイ：マウス、スクロール、クリック。入力した内容はすべて隠されます。
+en: What isn't recorded
+ja: 記録しない内容
+en: Your IP address. It's only used to work out your rough location, to tell which cloud hosting company it belongs to, if any (where most bots run), and to recognise repeat visits for up to a month.
+ja: IP アドレス。おおよその位置の割り出し、どのクラウド ホスティング会社のものか（該当する場合。ボットの大半はそこで動いています）の判別、1 か月以内の再訪問の識別にだけ使います。
+en: No cookies.
+ja: Cookie は使いません。
+en: Where it goes
+ja: 送り先
+en: To Umami, open source analytics on a private server. No analytics company gets it. Cloudflare, which hosts this site, passes it along.
+ja: プライベート サーバー上のオープンソースの分析ツール Umami に送られます。分析会社がこのデータを受け取ることはありません。このサイトをホストしている Cloudflare が中継します。
+en: How long it's kept
+ja: 保存期間
+en: Replays and clicks for 30 days. Everything else for 1 year or less.
+ja: リプレイとクリックは 30 日間。それ以外は 1 年以内です。
+
+# /monero/
+en: Donate with Monero – Beeswax
+ja: Monero で寄付 – Beeswax
+en: Support Beeswax with a Monero donation, and why Monero.
+ja: Monero での寄付で Beeswax を支援する方法と、なぜ Monero なのか。
+en: Donate with Monero
+ja: Monero で寄付
+en: QR code for Beeswax's Monero address
+ja: Beeswax の Monero アドレスの QR コード
+en: Monero address
+ja: Monero アドレス
+en: Why Monero?
+ja: なぜ Monero なのか
+en: “Privacy in an open society requires anonymous transaction systems. Until now, cash has been the primary such system.”
+ja: 「開かれた社会におけるプライバシーには、匿名の取引システムが必要だ。これまで、その主なシステムは現金だった。」
+en: Eric Hughes, <a href="https://www.activism.net/cypherpunk/manifesto.html">A Cypherpunk's Manifesto</a> (1993)
+ja: Eric Hughes、<a href="https://www.activism.net/cypherpunk/manifesto.html">『サイファーパンク宣言』</a>（1993 年）
+en: Monero brings privacy to online payments. It's like cash but for the internet: low fees and super fast. It's mined on regular computers instead of specialized hardware, which keeps it decentralized.
+ja: Monero はオンライン決済にプライバシーをもたらします。インターネットのための現金のようなもので、手数料が安く、とても速く送れます。専用ハードウェアではなく普通のパソコンで採掘されるため、分散性が保たれます。
+en: Most cryptocurrencies, like Bitcoin, are fully transparent. Anyone you pay can see your balance and history. Their communities focus on making their coin more valuable. Monero's community focuses on using it as money.
+ja: Bitcoin をはじめ、ほとんどの暗号通貨は完全に透明です。あなたが支払った相手は誰でも、あなたの残高と履歴を見られます。そのコミュニティはコインの価値を上げることに力を注いでいます。Monero のコミュニティは、お金として使うことに力を注いでいます。
+en: What do I have to hide? Nobody cares about my purchases. Who cares what I buy?
+ja: 隠すことなんてある？誰も私の買い物なんて気にしない。私が何を買おうと誰が気にする？
+en: Would you let someone follow you around and write down everything you buy?
+ja: 誰かがあなたについて回り、買ったものを全部書き留めるのを許しますか？
+en: Now what if they started keeping a file on you? And sold it to strangers?
+ja: では、その人があなたについての記録を作り始めたら？そして見知らぬ人に売ったら？
+en: This is already happening. Your bank, the card network, and advertisers see, store, and share your transactions. Real, fallible, corruptible humans review them. AI analyzes every purchase and predicts who your friends are, where you go, what you like, and who you're dating. It knows you better than your friends do.
+ja: これはもう起きています。銀行、カード会社、広告主は、あなたの取引を見て、保存し、共有しています。間違いもすれば買収もされうる生身の人間がそれを確認しています。AI はすべての買い物を分析し、あなたの友人、行く場所、好きなもの、デートの相手を予測します。あなたの友人よりもあなたのことをよく知っているのです。
+en: Do you give your best friend lists of all your purchases and where you made them?&nbsp;
+ja: 親友に、すべての買い物とその場所のリストを渡しますか？
+en: Should companies who's only focus is making money off you know more about you than your best friend?
+ja: あなたからお金を稼ぐことしか考えていない企業が、親友よりもあなたのことを知っているべきでしょうか？
+en: Monero is secure, confidential, and decentralized. No data breaches, no censorship. It's just money: always the same (fungible) and always available.
+ja: Monero は安全で、秘匿性が高く、分散型です。データ漏洩も検閲もありません。ただのお金です。いつも同じ価値（代替可能）で、いつでも使えます。
+en: Monero means money, as it should have been.
+ja: Monero の意味は「お金」。本来あるべきお金です。
+en: Official links
+ja: 公式リンク
+en: The Monero Project
+ja: Monero プロジェクト
+en: Source Code
+ja: ソースコード
+en: Third-party reviews
+ja: 第三者によるレビュー
+en: Privacy Guides
+ja: =
+en: Comparison of payment methods
+ja: 支払い方法の比較
+en: Indexes
+ja: 一覧サイト
+en: donatemonero.org
+ja: =
+en: monero.eco
+ja: =
+en: KYCnot.me
+ja: =
+en: Monerica
+ja: =
+
+# /license/
+en: CC0 1.0 – Beeswax
+ja: =
+en: The public domain dedication Beeswax is released under, the Creative Commons CC0 1.0 Universal legal code.
+ja: Beeswax が採用しているパブリックドメイン提供：クリエイティブ・コモンズ CC0 1.0 全世界のリーガル・コード。
+en: CC0 1.0 Universal
+ja: CC0 1.0 全世界
+en: Beeswax is dedicated to the public domain under the CC0 1.0.
+ja: Beeswax は CC0 1.0 のもとでパブリックドメインに提供されています。
+en: CREATIVE COMMONS CORPORATION IS NOT A LAW FIRM AND DOES NOT PROVIDE LEGAL SERVICES. DISTRIBUTION OF THIS DOCUMENT DOES NOT CREATE AN ATTORNEY-CLIENT RELATIONSHIP. CREATIVE COMMONS PROVIDES THIS INFORMATION ON AN "AS-IS" BASIS. CREATIVE COMMONS MAKES NO WARRANTIES REGARDING THE USE OF THIS DOCUMENT OR THE INFORMATION OR WORKS PROVIDED HEREUNDER, AND DISCLAIMS LIABILITY FOR DAMAGES RESULTING FROM THE USE OF THIS DOCUMENT OR THE INFORMATION OR WORKS PROVIDED HEREUNDER.
+ja: クリエイティブ・コモンズは法律事務所ではなく、法律業務を提供するものではありません。 この文書の配布は、法律家と依頼者の関係性を形成するものではありません。クリエイティブ・コモンズは、この情報を現状有姿の状態で提供します。 クリエイティブ・コモンズは、この文書の利用、もしくはこの文書の下に提供される情報又は作品に関し、いかなる保証も行わず、この文書もしくはこの文書の下に提供される情報又は作品の利用の結果生じた損害に関するいかなる責任も負いません。
+en: Statement of Purpose
+ja: 目的の説明
+en: The laws of most jurisdictions throughout the world automatically confer exclusive Copyright and Related Rights (defined below) upon the creator and subsequent owner(s) (each and all, an "owner") of an original work of authorship and/or a database (each, a "Work").
+ja: 世界の大部分の法域の法律は、新規の著作物および（または）データベース（以下、それぞれを「作品」という。）の創作者およびその承継人（以下、あわせて「権利者」という。）に対して、独占的な著作権および関連する権利（定義は後述する。）を自動的に与えている。
+en: Certain owners wish to permanently relinquish those rights to a Work for the purpose of contributing to a commons of creative, cultural and scientific works ("Commons") that the public can reliably and without fear of later claims of infringement build upon, modify, incorporate in other works, reuse and redistribute as freely as possible in any form whatsoever and for any purposes, including without limitation commercial purposes. These owners may contribute to the Commons to promote the ideal of a free culture and the further production of creative, cultural and scientific works, or to gain reputation or greater distribution for their Work in part through the use and efforts of others.
+ja: 権利者の中には、創作的、文化的、科学的作品の共有地（以下「コモンズ」という。）に貢献する目的で、作品についての自己の権利を恒久的に放棄することを望む者がいる。コモンズでは、一般の人々が、確実に、かつ後発的な侵害の主張をおそれることなく、そのような作品をベースに使い、改変し、他の作品に取り込み、再利用し、再配布することができる。これらの行為は、どのような態様によっても、商業目的を含むどのような目的でも、可能な限り自由に行うことができる。このような権利者は、フリー・カルチャーの理念を普及させ、創造的、文化的、科学的作品のさらなる創造を促すことでコモンズへ貢献することができる。あるいはまた、他人による利用や他人の活動を通じて、自己の作品の評価の獲得や、自己の作品のさらなる流通を実現するために、コモンズへ貢献することができる。
+en: For these and/or other purposes and motivations, and without any expectation of additional consideration or compensation, the person associating CC0 with a Work (the "Affirmer"), to the extent that he or she is an owner of Copyright and Related Rights in the Work, voluntarily elects to apply CC0 to the Work and publicly distribute the Work under its terms, with knowledge of his or her Copyright and Related Rights in the Work and the meaning and intended legal effect of CC0 on those rights.
+ja: 上記ならびに（または）その他の目的および動機のために、作品にCC0を付する者（以下「確約者」という。）は、追加の対価または補償を一切求めることなく、確約者が本作品の著作権および関連する権利の権利者である限り、すすんで本作品にCC0を適用し、CC0の規程に従って、自らの作品を公に配布する。この行為は、確約者が、本作品について確約者が所有している著作権および関連する権利、CC0の意味、およびCC0がこれらの権利に及ぼす法的効果を理解したうえで行われる。
+en: 1. Copyright and Related Rights
+ja: 1.著作権および関連する権利
+en: A Work made available under CC0 may be protected by copyright and related or neighboring rights ("Copyright and Related Rights"). Copyright and Related Rights include, but are not limited to, the following:
+ja: CC0の下で利用可能とされる作品は、著作権、および関連しまたは隣接する権利（本規程において「著作権および関連する権利」という。）によって保護されている場合がある。著作権および関連する権利には以下に掲げるものを含むが、これに限られない。
+en: the right to reproduce, adapt, distribute, perform, display, communicate, and translate a Work;
+ja: 作品を複製し、改変・翻案し、配布し、上演・演奏し、展示し、提供し、および翻訳する権利
+en: moral rights retained by the original author(s) and/or performer(s);
+ja: 著作者および（または）実演家が保有する人格的権利
+en: publicity and privacy rights pertaining to a person's image or likeness depicted in a Work;
+ja: 作品中に表現される人物の画像または肖像に関するパブリシティ権およびプライバシー権
+en: rights protecting against unfair competition in regards to a Work, subject to the limitations in paragraph 4(a), below;
+ja: 作品に関連して行われる不正競争を防止する権利（ただし、4(a)に基づく制限の対象となる）
+en: rights protecting the extraction, dissemination, use and reuse of data in a Work;
+ja: 作品に含まれるデータを抽出し、拡布し、利用し、および再利用する権利
+en: database rights (such as those arising under Directive 96/9/EC of the European Parliament and of the Council of 11 March 1996 on the legal protection of databases, and under any national implementation thereof, including any amended or successor version of such directive); and
+ja: データベースの権利（たとえば「データベースの法的保護に関する指令」（1996年3月11日の、欧州議会および欧州委員会による、96/9/EC指令）、およびその指令のあらゆる国レベルでの履行により生じる権利をいい、そのような指令のあらゆる改正版および後継版により生じる権利を含むものとする。）、および、
+en: other similar, equivalent or corresponding rights throughout the world based on applicable law or treaty, and any national implementations thereof.
+ja: その他、世界中で、適用される法令または条約、および、それらのあらゆる国内履行に基づいて生じる、上記各権利に類似し、同等の、または対応する権利。
+en: 2. Waiver
+ja: 2.権利放棄
+en: To the greatest extent permitted by, but not in contravention of, applicable law, Affirmer hereby overtly, fully, permanently, irrevocably and unconditionally waives, abandons, and surrenders all of Affirmer's Copyright and Related Rights and associated claims and causes of action, whether now known or unknown (including existing as well as future claims and causes of action), in the Work (i) in all territories worldwide, (ii) for the maximum duration provided by applicable law or treaty (including future time extensions), (iii) in any current or future medium and for any number of copies, and (iv) for any purpose whatsoever, including without limitation commercial, advertising or promotional purposes (the "Waiver"). Affirmer makes the Waiver for the benefit of each member of the public at large and to the detriment of Affirmer's heirs and successors, fully intending that such Waiver shall not be subject to revocation, rescission, cancellation, termination, or any other legal or equitable action to disrupt the quiet enjoyment of the Work by the public as contemplated by Affirmer's express Statement of Purpose.
+ja: 確約者は、適用される法令に基づいて許容され、かつこれに反しない最大限の範囲で、明示的に、完全に、恒久的に、取消不能および無条件の形で、現に知られているか否かにかかわらず、確約者の本作品の著作権および関連する権利、ならびに関連する請求および請求原因（現在および将来の請求および請求原因を含む。）を放棄し、または主張しない（以下、あわせて「権利放棄」という。）。その権利放棄は、(1)世界中のあらゆる地域で、(2)適用される法令または条約により与えられる最大限の期間（将来の期間延長を含む。）について、(3)現在または将来のあらゆる媒体について、かつ複製回数を問わず、(4)商用、広告、または宣伝目的を含むあらゆる利用目的について行うものとする。確約者は、公衆に属するあらゆる者の利益のために、確約者の相続人および承継人に不利益が及ぶ形であっても、権利放棄を行う。この権利放棄は、「目的の説明」において述べたような公衆による本作品の平穏な享受を害するような撤回、取消、解約、解除その他実体法上または衡平法上の訴えの対象としないことをまさに意図して行うものである。
+en: 3. Public License Fallback
+ja: 3.パブリックライセンスによる補完
+en: Should any part of the Waiver for any reason be judged legally invalid or ineffective under applicable law, then the Waiver shall be preserved to the maximum extent permitted taking into account Affirmer's express Statement of Purpose. In addition, to the extent the Waiver is so judged Affirmer hereby grants to each affected person a royalty-free, non transferable, non sublicensable, non exclusive, irrevocable and unconditional license to exercise Affirmer's Copyright and Related Rights in the Work (i) in all territories worldwide, (ii) for the maximum duration provided by applicable law or treaty (including future time extensions), (iii) in any current or future medium and for any number of copies, and (iv) for any purpose whatsoever, including without limitation commercial, advertising or promotional purposes (the "License"). The License shall be deemed effective as of the date CC0 was applied by Affirmer to the Work. Should any part of the License for any reason be judged legally invalid or ineffective under applicable law, such partial invalidity or ineffectiveness shall not invalidate the remainder of the License, and in such case Affirmer hereby affirms that he or she will not (i) exercise any of his or her remaining Copyright and Related Rights in the Work or (ii) assert any associated claims and causes of action with respect to the Work, in either case contrary to Affirmer's express Statement of Purpose.
+ja: 権利放棄のいずれかの部分について、その理由の如何にかかわらず、適用される法令の下で無効であり、または効力が生じないものと司法上の判断がされたときは、権利放棄の効果は、確約者による「目的の説明」の表明内容を考慮して許容される最大限の範囲で維持される。さらに、確約者は、無効・不効力により影響を受ける人に対し、権利放棄が前記のとおり判断された範囲内において、無償、譲渡不可、再許諾不可、非独占、取消不能および無条件の形で、確約者が本作品について有する著作権および関連する権利の利用を許諾する（以下「利用許諾」という。）。この利用許諾は、(1)世界中のすべての地域で、(2)適用される法令または条約により与えられる最大限の期間（将来の期間延長を含む。）について、(3)現在または将来のあらゆる媒体について、かつ複製回数を問わず、(4)商用、広告、または宣伝目的を含むあらゆる利用目的について行うものとする。その利用許諾は、確約者によって作品にCC0が適用された日から効力が生じたものとみなす。利用許諾のいずれかの部分について、その理由の如何にかかわらず、適用される法令上無効であり、または効力が生じないものと司法上の判断がされたときは、その部分的な無効または効力の不存在は、それ以外の利用許諾を無効化しない。かかる場合において確約者は、(1)本作品についての手元にある著作権および関連する権利を行使しないこと、または(2)本作品に関連するあらゆる請求をせず、および請求原因を主張しないものとし、いずれの場合も確約者が明示的に述べられた「目的の説明」に反する行為をしないことを確約する。
+en: 4. Limitations and Disclaimers
+ja: 4.制限と免責
+en: No trademark or patent rights held by Affirmer are waived, abandoned, surrendered, licensed or otherwise affected by this document.
+ja: 確約者が有する一切の商標権または特許権は、この文書によっては放棄されず、他人に譲渡されず、委任されず、または許諾されず、その他の影響を受けることもない。
+en: Affirmer offers the Work as-is and makes no representations or warranties of any kind concerning the Work, express, implied, statutory or otherwise, including without limitation warranties of title, merchantability, fitness for a particular purpose, non infringement, or the absence of latent or other defects, accuracy, or the present or absence of errors, whether or not discoverable, all to the greatest extent permissible under applicable law.
+ja: 確約者は本作品を現状のまま提供し、明示であるか黙示であるかを問わず、法令の定めその他の根拠の如何にかかわらず、本作品に関するいかなる表明も保証も提供しない。提供しない表明や保証には、権原の存在、商品性、特定の利用目的への適合性、権利侵害または潜在的な瑕疵その他の欠陥の不存在、正確性、誤りの有無についての表明や保証が含まれるが、これらに限られないものとし、発見可能性の有無を問わず、いずれも適用される法令の下で認められる最大限の範囲とする。
+en: Affirmer disclaims responsibility for clearing rights of other persons that may apply to the Work or any use thereof, including without limitation any person's Copyright and Related Rights in the Work. Further, Affirmer disclaims responsibility for obtaining any necessary consents, permissions or other rights required for any use of the Work.
+ja: 確約者は、本作品、または本作品のあらゆる利用に関連して適用される、他人のすべての権利（あらゆる者の著作権および関連する権利を含み、かつこれに限られない。）について、その処理を行う責任を負わない。さらに確約者は、どのようなものであれ本作品の何らかの態様による利用のために必要な同意、許諾、またはその他の権利を取得する責任を負わない。
+en: Affirmer understands and acknowledges that Creative Commons is not a party to this document and has no duty or obligation with respect to this CC0 or use of the Work.
+ja: 確約者は、クリエイティブ・コモンズが本文書の当事者ではなく、このCC0または本作品の利用に関連するいかなる義務または責任を負わないことを理解し、同意する。
+
+# 404
+en: Page not found – Beeswax
+ja: ページが見つかりません – Beeswax
+en: Page not found
+ja: ページが見つかりません
+en: Back to Beeswax
+ja: Beeswax に戻る
+
+# (menu)
+en: Language
+ja: 言語
+en: Human-written
+ja: 人間が執筆
+en: Translated by AI
+ja: AI による翻訳
+en: Translated by AI from English.
+ja: このページは英語から AI で翻訳されています。
+en: Read the English original
+ja: 英語の原文を読む

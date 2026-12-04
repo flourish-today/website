@@ -25,8 +25,16 @@ ORIGIN = "https://beeswax.getflourish.org"
 
 # (path code, BCP 47 tag, own name, direction, Accept-Language tags that pick it)
 LANGUAGES = [
+    ("de", "de", "Deutsch", "ltr", ["de"]),
     ("es", "es", "Español", "ltr", ["es"]),
+    ("fr", "fr", "Français", "ltr", ["fr"]),
+    ("it", "it", "Italiano", "ltr", ["it"]),
+    ("nl", "nl", "Nederlands", "ltr", ["nl"]),
+    ("pl", "pl", "Polski", "ltr", ["pl"]),
+    ("pt-br", "pt-BR", "Português (Brasil)", "ltr", ["pt"]),
+    ("ja", "ja", "日本語", "ltr", ["ja"]),
     ("zh-hant", "zh-Hant", "繁體中文", "ltr", ["zh-hant", "zh-tw", "zh-hk", "zh-mo"]),
+    ("hi", "hi", "हिन्दी", "ltr", ["hi"]),
     ("ar", "ar", "العربية", "rtl", ["ar"]),
 ]
 # English page file, its address. The blog stays English only.

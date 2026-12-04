@@ -7,6 +7,8 @@
 @font-face { font-family: "Fredoka"; font-weight: 700; font-style: normal; font-display: swap; src: url(/fonts/fredoka-700.woff2) format("woff2"); }
 @font-face { font-family: "Nunito"; font-weight: 400; font-style: normal; font-display: swap; src: url(/fonts/nunito-400.woff2) format("woff2"); }
 @font-face { font-family: "Nunito"; font-weight: 700; font-style: normal; font-display: swap; src: url(/fonts/nunito-700.woff2) format("woff2"); }
+/* Letters beyond Western European ones (Polish ą, ł…), fetched only by pages that use them */
+@font-face { font-family: "Nunito"; font-weight: 400 700; font-style: normal; font-display: swap; src: url(/fonts/nunito-ext.woff2) format("woff2"); unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF; }
 :root {
   --ink: #1A1A1A;
   --text: #3A4049;
@@ -442,7 +444,7 @@ footer a.xmr-label:hover { color: var(--ink); text-decoration: underline; text-d
 .langs summary:hover, .langs[open] summary { background: var(--sky-pale); }
 .langs summary:focus-visible { border-radius: 50%; }
 .langs summary svg { width: 24px; height: 24px; }
-.lang-menu { position: absolute; right: 0; top: calc(100% + 10px); z-index: 11; width: max-content; min-width: 200px; padding: 10px; border-radius: 16px; }
+.lang-menu { position: absolute; right: 0; top: calc(100% + 10px); z-index: 11; width: max-content; min-width: 200px; max-height: calc(100vh - 100px); overflow-y: auto; padding: 10px; border-radius: 16px; }
 .lang-menu p { display: flex; align-items: center; gap: 8px; padding: 6px 10px 4px; font: 600 0.88rem/1.3 var(--display); color: var(--text); }
 .lang-menu p + ul + p { margin-top: 6px; border-top: 1px solid #E3E7EC; padding-top: 12px; }
 .lang-menu p svg { width: 18px; height: 18px; flex: none; }
@@ -462,6 +464,9 @@ footer a.xmr-label:hover { color: var(--ink); text-decoration: underline; text-d
 .mt-note { display: flex; align-items: center; justify-content: center; gap: 8px; padding: 9px 16px; background: var(--white); border-bottom: 2px solid var(--ink); font-size: 0.95rem; line-height: 1.4; text-align: center; }
 .mt-note svg { width: 20px; height: 20px; flex: none; color: var(--ink); }
 .mt-note a { white-space: nowrap; }
+
+/* Fredoka has no Polish letters with marks (ą, ę, ś…): Polish headings use the system's font, so no word mixes two */
+:root:lang(pl) { --display: ui-rounded, system-ui, sans-serif; }
 
 /* Chinese and Japanese break between any two characters: keep each highlighted phrase in the headline whole */
 :lang(zh) .hero h1 .stick, :lang(ja) .hero h1 .stick { white-space: nowrap; }

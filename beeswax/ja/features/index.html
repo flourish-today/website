@@ -1,0 +1,213 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; connect-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<meta name="color-scheme" content="light">
+<title>その他の機能 – Beeswax</title>
+<meta name="description" content="Beeswax のスケジュール、ユーザー プロファイル、復旧、追加の設定。">
+<link rel="canonical" href="https://beeswax.getflourish.org/ja/features/">
+<link rel="alternate" hreflang="en" href="https://beeswax.getflourish.org/features/">
+<link rel="alternate" hreflang="de" href="https://beeswax.getflourish.org/de/features/">
+<link rel="alternate" hreflang="es" href="https://beeswax.getflourish.org/es/features/">
+<link rel="alternate" hreflang="fr" href="https://beeswax.getflourish.org/fr/features/">
+<link rel="alternate" hreflang="it" href="https://beeswax.getflourish.org/it/features/">
+<link rel="alternate" hreflang="nl" href="https://beeswax.getflourish.org/nl/features/">
+<link rel="alternate" hreflang="pl" href="https://beeswax.getflourish.org/pl/features/">
+<link rel="alternate" hreflang="pt-BR" href="https://beeswax.getflourish.org/pt-br/features/">
+<link rel="alternate" hreflang="ja" href="https://beeswax.getflourish.org/ja/features/">
+<link rel="alternate" hreflang="zh-Hant" href="https://beeswax.getflourish.org/zh-hant/features/">
+<link rel="alternate" hreflang="hi" href="https://beeswax.getflourish.org/hi/features/">
+<link rel="alternate" hreflang="ar" href="https://beeswax.getflourish.org/ar/features/">
+<link rel="alternate" hreflang="x-default" href="https://beeswax.getflourish.org/features/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Beeswax">
+<meta property="og:title" content="その他の機能 – Beeswax">
+<meta property="og:description" content="Beeswax のスケジュール、ユーザー プロファイル、復旧、追加の設定。">
+<meta property="og:url" content="https://beeswax.getflourish.org/ja/features/">
+<meta property="og:image" content="https://beeswax.getflourish.org/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Beeswax：Android をガラケー化">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="preload" href="/fonts/fredoka-600.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/fredoka-700.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/nunito-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/nunito-700.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/style.css?v=97303c56">
+<script src="/site.js?v=d85698ed" defer></script>
+<script src="/-/ux.js" data-website-id="3a959d0f-0abb-4981-85f1-0064a8232124" defer></script>
+<script src="/-/uxr.js" data-website-id="3a959d0f-0abb-4981-85f1-0064a8232124" defer></script>
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <defs>
+    <g id="bee-parts">
+      <path fill="#F7CB46" d="M43,60.5A11,13.5 0 1,1 65,60.5A11,13.5 0 1,1 43,60.5Z"/>
+      <path fill="#1A1A1A" d="M43.03,59.5H64.97A11,13.5 0 0,1 64.93,62H43.07A11,13.5 0 0,1 43.03,59.5Z M43.78,65.5H64.22A11,13.5 0 0,1 63.15,68H44.85A11,13.5 0 0,1 43.78,65.5Z"/>
+      <path stroke="#1A1A1A" stroke-width="2.2" stroke-linejoin="round" fill="none" d="M43,60.5A11,13.5 0 1,1 65,60.5A11,13.5 0 1,1 43,60.5Z"/>
+      <path stroke="#1A1A1A" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" fill="none" d="M51.2,28.2Q49.8,24.8 46.6,23.6 M56.8,28.2Q58.2,24.8 61.4,23.6"/>
+      <path fill="#1A1A1A" d="M43,37.5A11,10 0 1,1 65,37.5A11,10 0 1,1 43,37.5Z"/>
+      <path fill="#7A7A7A" d="M46.95,40.07A7.5,7.5 0 0,1 52.7,30.11A10,10 0 0,0 46.95,40.07Z"/>
+      <path fill="#C8CDD2" stroke="#1A1A1A" stroke-width="2.2" stroke-linejoin="round" d="M38.56,49.02A12,6 -24 0,0 43.44,59.98C48.92,57.54 51,51 54,45.5C51,47 44.04,46.58 38.56,49.02Z"/>
+      <path fill="#C8CDD2" stroke="#1A1A1A" stroke-width="2.2" stroke-linejoin="round" d="M69.44,49.02A12,6 24 0,1 64.56,59.98C59.08,57.54 57,51 54,45.5C57,47 63.96,46.58 69.44,49.02Z"/>
+      <path fill="#FFFFFF" stroke="#1A1A1A" stroke-width="2.2" stroke-linejoin="round" d="M37.19,41.72A13.5,7.5 -14 0,0 40.81,56.28C48.09,54.47 50.5,48.5 54,45.5C50.5,44 44.47,39.91 37.19,41.72Z"/>
+      <path fill="#FFFFFF" stroke="#1A1A1A" stroke-width="2.2" stroke-linejoin="round" d="M70.81,41.72A13.5,7.5 14 0,1 67.19,56.28C59.91,54.47 57.5,48.5 54,45.5C57.5,44 63.53,39.91 70.81,41.72Z"/>
+    </g>
+  </defs>
+  <symbol id="icon" viewBox="18 18 72 72">
+    <circle cx="54" cy="54" r="36" fill="#A6C8E4"/>
+    <g transform="translate(0 5.2)"><use href="#bee-parts"/></g>
+  </symbol>
+  <symbol id="bee" viewBox="22 24 64 59">
+    <g transform="translate(0 5.2)"><use href="#bee-parts"/></g>
+  </symbol>
+  <symbol id="skep" viewBox="0 0 150 136">
+    <ellipse cx="75" cy="126" rx="70" ry="5" fill="#1A1A1A" opacity=".15"/>
+    <g stroke="#1A1A1A" stroke-width="3" stroke-linejoin="round">
+      <rect x="57" y="10" width="36" height="22" rx="11" fill="#E9B230"/>
+      <rect x="43" y="26" width="64" height="24" rx="12" fill="#F7CB46"/>
+      <rect x="31" y="45" width="88" height="25" rx="12.5" fill="#E9B230"/>
+      <rect x="21" y="65" width="108" height="26" rx="13" fill="#F7CB46"/>
+      <rect x="13" y="86" width="124" height="28" rx="14" fill="#E9B230"/>
+      <path d="M61 114v-9a14 14 0 0 1 28 0v9Z" fill="#1A1A1A"/>
+    </g>
+    <rect x="6" y="113" width="138" height="11" rx="4" fill="#C98B4B" stroke="#1A1A1A" stroke-width="3"/>
+    <path d="M40 33h10M36 74h14M28 95h16M98 54h10" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round" opacity=".7"/>
+  </symbol>
+  <symbol id="flower" viewBox="0 0 44 70">
+    <path d="M22 30v40" stroke="#1A1A1A" stroke-width="2.6" stroke-linecap="round"/>
+    <path d="M22 52c-8-1-12-6-12-11 7 0 11 4 12 11Z" fill="#7DB46A" stroke="#1A1A1A" stroke-width="2.4" stroke-linejoin="round"/>
+    <g fill="#FFFFFF" stroke="#1A1A1A" stroke-width="2.4"><circle cx="22" cy="12" r="7"/><circle cx="31" cy="19" r="7"/><circle cx="28" cy="30" r="7"/><circle cx="16" cy="30" r="7"/><circle cx="13" cy="19" r="7"/></g>
+    <circle cx="22" cy="22" r="6.5" fill="#F7CB46" stroke="#1A1A1A" stroke-width="2.4"/>
+  </symbol>
+  <symbol id="flowers" viewBox="0 0 92 100">
+    <use href="#flower" x="0" y="30" width="44" height="70"/>
+    <use href="#flower" x="40" y="0" width="52" height="100"/>
+  </symbol>
+  <symbol id="cloud" viewBox="0 0 240 92">
+    <g fill="#D3E2F3" transform="translate(0 7)"><rect x="8" y="54" width="224" height="28" rx="14"/><circle cx="62" cy="54" r="28"/><circle cx="114" cy="42" r="36"/><circle cx="166" cy="52" r="28"/><circle cx="202" cy="62" r="20"/></g>
+    <g fill="#F0F7FE"><rect x="8" y="54" width="224" height="28" rx="14"/><circle cx="62" cy="54" r="28"/><circle cx="114" cy="42" r="36"/><circle cx="166" cy="52" r="28"/><circle cx="202" cy="62" r="20"/></g>
+  </symbol>
+  <symbol id="cloud-b" viewBox="0 0 200 80">
+    <g fill="#D3E2F3" transform="translate(0 7)"><rect x="6" y="46" width="188" height="26" rx="13"/><circle cx="48" cy="48" r="22"/><circle cx="88" cy="34" r="28"/><circle cx="134" cy="40" r="24"/><circle cx="166" cy="52" r="16"/></g>
+    <g fill="#F0F7FE"><rect x="6" y="46" width="188" height="26" rx="13"/><circle cx="48" cy="48" r="22"/><circle cx="88" cy="34" r="28"/><circle cx="134" cy="40" r="24"/><circle cx="166" cy="52" r="16"/></g>
+  </symbol>
+  <!-- Monero symbol, from the Monero Project's logo (orange, white M, band in pure black) -->
+  <symbol id="xmr-logo" viewBox="0 0 1430 1430">
+    <circle cx="715" cy="715" r="615" fill="#FFFFFF"/>
+    <path fill="#FFFFFF" d="M33 931H1397A715 715 0 0 1 1319 1097H111A715 715 0 0 1 33 931Z"/>
+    <path fill="#F16822" d="M715 0C320 0 0 320 0 715C0 794 13 870 36 941L250 941L250 339L715 804L1180 339L1180 941L1394 941C1418 870 1430 794 1430 715C1431 320 1110 0 715 0Z"/>
+    <path fill="#000000" d="M608 911L406 708L406 1087L250 1087L104 1087C230 1292 456 1430 715 1430C974 1430 1201 1292 1326 1087L1180 1087L1025 1087L1025 708L822 911L715 1018L608 911Z"/>
+  </symbol>
+  <symbol id="gh" viewBox="0 0 24 24"><path fill="currentColor" d="M12 .5a11.5 11.5 0 0 0-3.64 22.41c.58.1.79-.25.79-.56v-2c-3.2.7-3.870-1.370-3.87-1.37-.53-1.330-1.280-1.690-1.280-1.690-1.050-.71.080-.7.080-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.550-2.550-.290-5.240-1.280-5.240-5.680 0-1.26.45-2.28 1.190-3.090-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.83 1.19 3.09 0 4.41-2.69 5.38-5.25 5.67.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 12 .5Z"/></symbol>
+  <symbol id="dl" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" d="M12 3v12m0 0-5-5m5 5 5-5M4 20h16"/></symbol>
+  <symbol id="copy" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2.4" stroke-linejoin="round"><rect x="8.5" y="8.5" width="12" height="12" rx="2.5"/><path d="M15.5 8.5V6a2.5 2.5 0 0 0-2.5-2.5H6A2.5 2.5 0 0 0 3.5 6v7A2.5 2.5 0 0 0 6 15.5h2.5"/></g></symbol>
+  <symbol id="tick" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" d="m5 12.5 4.5 4.5L19 7.5"/></symbol>
+  <symbol id="arrow" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" d="M5 12h14m-6-6 6 6-6 6"/></symbol>
+  <!-- Small pages: round icons for the ways to connect ADB, and for notes -->
+  <symbol id="i-usb" viewBox="0 0 48 48"><circle cx="24" cy="24" r="21" fill="#F7CB46" stroke="#1A1A1A" stroke-width="2.5"/><g fill="none" stroke="#1A1A1A" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M24 14v20.5M24 31 17.5 25.2V20.6M24 27.2l6.5-5V19"/></g><g fill="#1A1A1A"><path d="M24 9.2 27.3 14.6H20.7Z"/><circle cx="24" cy="35.6" r="2.7"/><circle cx="17.5" cy="18.6" r="2.4"/><rect x="28.3" y="14.6" width="4.4" height="4.4" rx=".6"/></g></symbol>
+  <symbol id="i-wifi" viewBox="0 0 48 48"><circle cx="24" cy="24" r="21" fill="#F7CB46" stroke="#1A1A1A" stroke-width="2.5"/><g fill="none" stroke="#1A1A1A" stroke-width="2.6" stroke-linecap="round"><path d="M11.98 18.98A17 17 0 0 1 36.02 18.98"/><path d="M15.87 22.87A11.5 11.5 0 0 1 32.13 22.87"/><path d="M19.76 26.76A6 6 0 0 1 28.24 26.76"/></g><circle cx="24" cy="31" r="2.4" fill="#1A1A1A"/></symbol>
+  <symbol id="i-phone" viewBox="0 0 48 48"><circle cx="24" cy="24" r="21" fill="#F7CB46" stroke="#1A1A1A" stroke-width="2.5"/><g stroke="#1A1A1A" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><rect x="16.5" y="11" width="15" height="26" rx="3.5" fill="#FFFFFF"/><path d="M21.5 32.5h5" fill="none"/></g></symbol>
+  <symbol id="i-ok" viewBox="0 0 48 48"><circle cx="24" cy="24" r="21" fill="#99D27F" stroke="#1A1A1A" stroke-width="3"/><path d="m15.5 24.5 6 6 11-12" fill="none" stroke="#1A1A1A" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-warn" viewBox="0 0 48 48"><circle cx="24" cy="24" r="21" fill="#F7CB46" stroke="#1A1A1A" stroke-width="3"/><path d="M24 13.5v13" stroke="#1A1A1A" stroke-width="4" stroke-linecap="round"/><circle cx="24" cy="33.5" r="2.6" fill="#1A1A1A"/></symbol>
+</svg>
+
+<a class="skip" href="#main">コンテンツへスキップ</a>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="/ja/" aria-label="Beeswax ホーム"><svg aria-hidden="true"><use href="#icon"/></svg>Beeswax</a>
+    <div class="acts">
+      <details class="langs"><summary aria-label="言語" title="言語"><svg viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><ellipse cx="12" cy="12" rx="3.8" ry="9"/><path d="M3 12h18"/></g></svg></summary><div class="lang-menu card"><p><svg viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="8" r="4"/><path d="M4.5 20.5a7.5 7.5 0 0 1 15 0"/></g></svg>人間が執筆</p><ul><li><a href="/features/" hreflang="en" lang="en">English</a></li></ul><p><svg viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="8" width="16" height="12" rx="3"/><path d="M12 8V4.5M1.5 13v3M22.5 13v3"/></g><circle cx="12" cy="3.6" r="1.6" fill="currentColor"/><circle cx="9" cy="13.5" r="1.6" fill="currentColor"/><circle cx="15" cy="13.5" r="1.6" fill="currentColor"/></svg>AI による翻訳</p><ul translate="no"><li><a href="/de/features/" hreflang="de" lang="de">Deutsch</a></li><li><a href="/es/features/" hreflang="es" lang="es">Español</a></li><li><a href="/fr/features/" hreflang="fr" lang="fr">Français</a></li><li><a href="/it/features/" hreflang="it" lang="it">Italiano</a></li><li><a href="/nl/features/" hreflang="nl" lang="nl">Nederlands</a></li><li><a href="/pl/features/" hreflang="pl" lang="pl">Polski</a></li><li><a href="/pt-br/features/" hreflang="pt-BR" lang="pt-BR">Português (Brasil)</a></li><li><a href="/ja/features/" hreflang="ja" lang="ja" aria-current="page">日本語</a></li><li><a href="/zh-hant/features/" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a></li><li><a href="/hi/features/" hreflang="hi" lang="hi">हिन्दी</a></li><li><a href="/ar/features/" hreflang="ar" lang="ar">العربية</a></li></ul></div></details>
+      <a class="btn btn-sm btn-sky nav" href="/blog/"><span><span class="wide-only">人間の</span>ブログ</span></a>
+      <a class="btn btn-sm btn-light" style="min-height:44px" href="https://github.com/flourish-today/beeswax"><svg aria-hidden="true"><use href="#gh"/></svg>ソース</a>
+    </div>
+  </div>
+</header>
+<div class="mt-note"><svg viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="8" width="16" height="12" rx="3"/><path d="M12 8V4.5M1.5 13v3M22.5 13v3"/></g><circle cx="12" cy="3.6" r="1.6" fill="currentColor"/><circle cx="9" cy="13.5" r="1.6" fill="currentColor"/><circle cx="15" cy="13.5" r="1.6" fill="currentColor"/></svg><p>このページは英語から AI で翻訳されています。 <a href="/features/" hreflang="en" lang="en">英語の原文を読む</a></p></div>
+
+<main id="main" class="page">
+  <header class="page-head">
+    <div class="flight b-r to-left flip" style="--dx:300px;--y:10px;--w:186px;--tilt:-6deg;--ym:-46px" aria-hidden="true"><svg class="path" viewBox="0 0 200 90"><path d="M196 38C160 38 126 66 88 68C50 70 32 38 48 30C64 22 76 38 64 56C52 74 26 84 4 70" fill="none" stroke="#5E8FBA" stroke-width="2.5" stroke-linecap="round" stroke-dasharray="2 9" stroke-dashoffset="-4" opacity=".7" vector-effect="non-scaling-stroke"/></svg><span class="buzz"><svg><use href="#bee"/></svg><span class="bzz">bzzz</span></span></div>
+    <svg class="cloud nm" aria-hidden="true" style="top:-24px;left:6%;width:200px;height:77px;opacity:0.55"><use href="#cloud"/></svg>
+    <div class="wrap">
+      <h1>その他の機能</h1>
+      <p class="lead">スケジュールによるブロック、復旧、その他の制限。</p>
+    </div>
+  </header>
+  <section class="part">
+    <svg class="cloud" aria-hidden="true" style="top:150px;right:-44px;width:230px;height:92px;opacity:0.6"><use href="#cloud-b"/></svg>
+    <svg class="cloud" aria-hidden="true" style="top:520px;left:-50px;width:220px;height:88px;opacity:0.55"><use href="#cloud"/></svg>
+    <svg class="cloud" aria-hidden="true" style="top:900px;right:4%;width:150px;height:57px;opacity:0.45"><use href="#cloud"/></svg>
+    <div class="wrap">
+      <div class="card sheet">
+        <h3 id="scheduled-blocks">スケジュールによるブロック</h3>
+        <p>選んだアプリを、決めた時間帯にブロックします。ブロック中のアプリはグレー表示になり、開けません。「Lock date and time」をオンにすれば、時計を変えてスケジュールによるブロックを回避することはできません。</p>
+        <h3 id="lost-code-recovery">コード紛失時の復旧</h3>
+        <p>「More settings」でオンにして、待ち時間を選びます。ロックコードをなくしたら「Lost code」をタップして待ち時間を開始し、終わったら新しいコードを設定します。この機能がない場合、再び使えるようにする方法は出荷時設定へのリセットだけです。</p>
+        <h3 id="block-factory-reset">出荷時設定へのリセットをブロック</h3>
+        <p>Android の設定からの出荷時設定へのリセットを防ぎます。スマホのリカバリー画面からのリセットはどのデバイスオーナー アプリにもブロックできないため、引き続き可能です。リカバリーモードからのリセットを防ぐ唯一の方法は、カスタム OS です。</p>
+        <h3 id="lock-private-dns">プライベート DNS を固定</h3>
+        <p>フィルタリング サービスなど、Android の設定で選んだプライベート DNS のホストを維持します。オンにする前にホストを設定してください。許可した VPN アプリがこれを置き換えることがあります。</p>
+        <h3 id="user-profiles">ユーザー プロファイル</h3>
+        <p>オーナー プロファイルの「More settings」から別のユーザーを作成します。新しいユーザーは、同じロックコード、ブロックしたアプリ、スケジュールによるブロック、コード紛失時の復旧を含め、オーナー プロファイルのコピーとして始まります。</p>
+        <h3 id="allow-developer-options">開発者向けオプションを許可</h3>
+        <p>Beeswax を有効にすると、攻撃対象領域を広げないため、またオフにし忘れることのないよう、開発者向けオプションは初期状態でブロックされます。必要なら「More settings」のこのスイッチで許可できます。</p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<div class="ground" aria-hidden="true">
+  <svg class="skep"><use href="#skep"/></svg>
+  <svg class="flowers-b"><use href="#flower"/></svg>
+  <svg class="flowers-a"><use href="#flowers"/></svg>
+  <span class="buzz bee-door"><svg><use href="#bee"/></svg><span class="bzz">bzz bzz</span></span>
+  <span class="buzz bee-flower"><svg><use href="#bee"/></svg><span class="bzz">bz</span></span>
+  <svg class="trail-low" viewBox="0 0 220 90"><path d="M216 42C200 50 204 28 150 20C96 12 62 68 86 78C110 88 130 64 100 52C70 40 40 80 4 70" fill="none" stroke="#5E8FBA" stroke-width="2.5" stroke-linecap="round" stroke-dasharray="2 9" stroke-dashoffset="-4" opacity=".7"/></svg>
+  <span class="buzz bee-low"><svg><use href="#bee"/></svg><span class="bzz">bzzzz</span></span>
+  <div class="grass"></div>
+</div>
+
+<footer>
+  <div class="wrap foot">
+    <div>
+      <a class="brand" href="/ja/"><svg aria-hidden="true"><use href="#icon"/></svg>Beeswax</a>
+      <p>Beeswax は <a href="/ja/license/">CC0 1.0</a> のもとでパブリックドメインに提供されています。</p>
+    </div>
+    <div>
+      <h3>詳しく知る</h3>
+      <ul>
+        <li><a href="/ja/setup/">設定ガイド</a></li>
+        <li><a href="/ja/faq/">よくある質問</a></li>
+        <li><a href="/ja/privacy/">プライバシーとセキュリティ</a></li>
+        <li><a href="/blog/">人間のブログ</a></li>
+      </ul>
+    </div>
+    <div>
+      <h3>連絡先</h3>
+      <ul>
+        <li><a href="mailto:flourish.today@protonmail.com">flourish.today@protonmail.com</a></li>
+        <li><a href="https://smp17.simplex.im/a#OYNzLgLMY-vsrI69LroxLrhc4xkyLGpT2Q5ygNvoaAc">SimpleX</a></li>
+        <li><a href="https://github.com/flourish-today">GitHub</a></li>
+      </ul>
+    </div>
+    <div>
+      <h3>支援</h3>
+      <ul>
+        <li><a class="xmr-label" href="/ja/monero/"><svg aria-hidden="true"><use href="#xmr-logo"/></svg>Monero で寄付</a></li>
+        <li class="xmr-box"><button class="copy" type="button" data-copy="xmr" aria-label="コピー" hidden><svg class="idle" aria-hidden="true"><use href="#copy"/></svg><svg class="done" aria-hidden="true"><use href="#tick"/></svg></button><span class="xmr" id="xmr">82omZG3aUU7gqJhR6dZGSReYvKD7kHFuxj5MGKMAGiJdcSYLnMb9Nky9UBxeuadSSzCNYpwfUueQBdQPEaTXmLH4Tkmbv39</span></li>
+      </ul>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>

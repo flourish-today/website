@@ -1,0 +1,279 @@
+<!doctype html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; connect-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<meta name="color-scheme" content="light">
+<title>Privacy en beveiliging – Beeswax</title>
+<meta name="description" content="Beeswax verzamelt en deelt geen persoonsgegevens. De Android-API&#x27;s die het gebruikt, de risico&#x27;s en hoe je een release controleert.">
+<link rel="canonical" href="https://beeswax.getflourish.org/nl/privacy/">
+<link rel="alternate" hreflang="en" href="https://beeswax.getflourish.org/privacy/">
+<link rel="alternate" hreflang="de" href="https://beeswax.getflourish.org/de/privacy/">
+<link rel="alternate" hreflang="es" href="https://beeswax.getflourish.org/es/privacy/">
+<link rel="alternate" hreflang="fr" href="https://beeswax.getflourish.org/fr/privacy/">
+<link rel="alternate" hreflang="it" href="https://beeswax.getflourish.org/it/privacy/">
+<link rel="alternate" hreflang="nl" href="https://beeswax.getflourish.org/nl/privacy/">
+<link rel="alternate" hreflang="pl" href="https://beeswax.getflourish.org/pl/privacy/">
+<link rel="alternate" hreflang="pt-BR" href="https://beeswax.getflourish.org/pt-br/privacy/">
+<link rel="alternate" hreflang="ja" href="https://beeswax.getflourish.org/ja/privacy/">
+<link rel="alternate" hreflang="zh-Hant" href="https://beeswax.getflourish.org/zh-hant/privacy/">
+<link rel="alternate" hreflang="hi" href="https://beeswax.getflourish.org/hi/privacy/">
+<link rel="alternate" hreflang="ar" href="https://beeswax.getflourish.org/ar/privacy/">
+<link rel="alternate" hreflang="x-default" href="https://beeswax.getflourish.org/privacy/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Beeswax">
+<meta property="og:title" content="Privacy en beveiliging – Beeswax">
+<meta property="og:description" content="Beeswax verzamelt en deelt geen persoonsgegevens. De Android-API&#x27;s die het gebruikt, de risico&#x27;s en hoe je een release controleert.">
+<meta property="og:url" content="https://beeswax.getflourish.org/nl/privacy/">
+<meta property="og:image" content="https://beeswax.getflourish.org/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Beeswax: maak van je Android een dumbphone">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="preload" href="/fonts/fredoka-600.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/fredoka-700.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/nunito-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/nunito-700.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/style.css?v=97303c56">
+<script src="/site.js?v=d85698ed" defer></script>
+<script src="/-/ux.js" data-website-id="3a959d0f-0abb-4981-85f1-0064a8232124" defer></script>
+<script src="/-/uxr.js" data-website-id="3a959d0f-0abb-4981-85f1-0064a8232124" defer></script>
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <defs>
+    <g id="bee-parts">
+      <path fill="#F7CB46" d="M43,60.5A11,13.5 0 1,1 65,60.5A11,13.5 0 1,1 43,60.5Z"/>
+      <path fill="#1A1A1A" d="M43.03,59.5H64.97A11,13.5 0 0,1 64.93,62H43.07A11,13.5 0 0,1 43.03,59.5Z M43.78,65.5H64.22A11,13.5 0 0,1 63.15,68H44.85A11,13.5 0 0,1 43.78,65.5Z"/>
+      <path stroke="#1A1A1A" stroke-width="2.2" stroke-linejoin="round" fill="none" d="M43,60.5A11,13.5 0 1,1 65,60.5A11,13.5 0 1,1 43,60.5Z"/>
+      <path stroke="#1A1A1A" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" fill="none" d="M51.2,28.2Q49.8,24.8 46.6,23.6 M56.8,28.2Q58.2,24.8 61.4,23.6"/>
+      <path fill="#1A1A1A" d="M43,37.5A11,10 0 1,1 65,37.5A11,10 0 1,1 43,37.5Z"/>
+      <path fill="#7A7A7A" d="M46.95,40.07A7.5,7.5 0 0,1 52.7,30.11A10,10 0 0,0 46.95,40.07Z"/>
+      <path fill="#C8CDD2" stroke="#1A1A1A" stroke-width="2.2" stroke-linejoin="round" d="M38.56,49.02A12,6 -24 0,0 43.44,59.98C48.92,57.54 51,51 54,45.5C51,47 44.04,46.58 38.56,49.02Z"/>
+      <path fill="#C8CDD2" stroke="#1A1A1A" stroke-width="2.2" stroke-linejoin="round" d="M69.44,49.02A12,6 24 0,1 64.56,59.98C59.08,57.54 57,51 54,45.5C57,47 63.96,46.58 69.44,49.02Z"/>
+      <path fill="#FFFFFF" stroke="#1A1A1A" stroke-width="2.2" stroke-linejoin="round" d="M37.19,41.72A13.5,7.5 -14 0,0 40.81,56.28C48.09,54.47 50.5,48.5 54,45.5C50.5,44 44.47,39.91 37.19,41.72Z"/>
+      <path fill="#FFFFFF" stroke="#1A1A1A" stroke-width="2.2" stroke-linejoin="round" d="M70.81,41.72A13.5,7.5 14 0,1 67.19,56.28C59.91,54.47 57.5,48.5 54,45.5C57.5,44 63.53,39.91 70.81,41.72Z"/>
+    </g>
+  </defs>
+  <symbol id="icon" viewBox="18 18 72 72">
+    <circle cx="54" cy="54" r="36" fill="#A6C8E4"/>
+    <g transform="translate(0 5.2)"><use href="#bee-parts"/></g>
+  </symbol>
+  <symbol id="bee" viewBox="22 24 64 59">
+    <g transform="translate(0 5.2)"><use href="#bee-parts"/></g>
+  </symbol>
+  <symbol id="skep" viewBox="0 0 150 136">
+    <ellipse cx="75" cy="126" rx="70" ry="5" fill="#1A1A1A" opacity=".15"/>
+    <g stroke="#1A1A1A" stroke-width="3" stroke-linejoin="round">
+      <rect x="57" y="10" width="36" height="22" rx="11" fill="#E9B230"/>
+      <rect x="43" y="26" width="64" height="24" rx="12" fill="#F7CB46"/>
+      <rect x="31" y="45" width="88" height="25" rx="12.5" fill="#E9B230"/>
+      <rect x="21" y="65" width="108" height="26" rx="13" fill="#F7CB46"/>
+      <rect x="13" y="86" width="124" height="28" rx="14" fill="#E9B230"/>
+      <path d="M61 114v-9a14 14 0 0 1 28 0v9Z" fill="#1A1A1A"/>
+    </g>
+    <rect x="6" y="113" width="138" height="11" rx="4" fill="#C98B4B" stroke="#1A1A1A" stroke-width="3"/>
+    <path d="M40 33h10M36 74h14M28 95h16M98 54h10" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round" opacity=".7"/>
+  </symbol>
+  <symbol id="flower" viewBox="0 0 44 70">
+    <path d="M22 30v40" stroke="#1A1A1A" stroke-width="2.6" stroke-linecap="round"/>
+    <path d="M22 52c-8-1-12-6-12-11 7 0 11 4 12 11Z" fill="#7DB46A" stroke="#1A1A1A" stroke-width="2.4" stroke-linejoin="round"/>
+    <g fill="#FFFFFF" stroke="#1A1A1A" stroke-width="2.4"><circle cx="22" cy="12" r="7"/><circle cx="31" cy="19" r="7"/><circle cx="28" cy="30" r="7"/><circle cx="16" cy="30" r="7"/><circle cx="13" cy="19" r="7"/></g>
+    <circle cx="22" cy="22" r="6.5" fill="#F7CB46" stroke="#1A1A1A" stroke-width="2.4"/>
+  </symbol>
+  <symbol id="flowers" viewBox="0 0 92 100">
+    <use href="#flower" x="0" y="30" width="44" height="70"/>
+    <use href="#flower" x="40" y="0" width="52" height="100"/>
+  </symbol>
+  <symbol id="cloud" viewBox="0 0 240 92">
+    <g fill="#D3E2F3" transform="translate(0 7)"><rect x="8" y="54" width="224" height="28" rx="14"/><circle cx="62" cy="54" r="28"/><circle cx="114" cy="42" r="36"/><circle cx="166" cy="52" r="28"/><circle cx="202" cy="62" r="20"/></g>
+    <g fill="#F0F7FE"><rect x="8" y="54" width="224" height="28" rx="14"/><circle cx="62" cy="54" r="28"/><circle cx="114" cy="42" r="36"/><circle cx="166" cy="52" r="28"/><circle cx="202" cy="62" r="20"/></g>
+  </symbol>
+  <symbol id="cloud-b" viewBox="0 0 200 80">
+    <g fill="#D3E2F3" transform="translate(0 7)"><rect x="6" y="46" width="188" height="26" rx="13"/><circle cx="48" cy="48" r="22"/><circle cx="88" cy="34" r="28"/><circle cx="134" cy="40" r="24"/><circle cx="166" cy="52" r="16"/></g>
+    <g fill="#F0F7FE"><rect x="6" y="46" width="188" height="26" rx="13"/><circle cx="48" cy="48" r="22"/><circle cx="88" cy="34" r="28"/><circle cx="134" cy="40" r="24"/><circle cx="166" cy="52" r="16"/></g>
+  </symbol>
+  <!-- Monero symbol, from the Monero Project's logo (orange, white M, band in pure black) -->
+  <symbol id="xmr-logo" viewBox="0 0 1430 1430">
+    <circle cx="715" cy="715" r="615" fill="#FFFFFF"/>
+    <path fill="#FFFFFF" d="M33 931H1397A715 715 0 0 1 1319 1097H111A715 715 0 0 1 33 931Z"/>
+    <path fill="#F16822" d="M715 0C320 0 0 320 0 715C0 794 13 870 36 941L250 941L250 339L715 804L1180 339L1180 941L1394 941C1418 870 1430 794 1430 715C1431 320 1110 0 715 0Z"/>
+    <path fill="#000000" d="M608 911L406 708L406 1087L250 1087L104 1087C230 1292 456 1430 715 1430C974 1430 1201 1292 1326 1087L1180 1087L1025 1087L1025 708L822 911L715 1018L608 911Z"/>
+  </symbol>
+  <symbol id="gh" viewBox="0 0 24 24"><path fill="currentColor" d="M12 .5a11.5 11.5 0 0 0-3.64 22.41c.58.1.79-.25.79-.56v-2c-3.2.7-3.870-1.370-3.87-1.37-.53-1.330-1.280-1.690-1.280-1.690-1.050-.71.080-.7.080-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.550-2.550-.290-5.240-1.280-5.240-5.680 0-1.26.45-2.28 1.190-3.090-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.83 1.19 3.09 0 4.41-2.69 5.38-5.25 5.67.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 12 .5Z"/></symbol>
+  <symbol id="dl" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" d="M12 3v12m0 0-5-5m5 5 5-5M4 20h16"/></symbol>
+  <symbol id="copy" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2.4" stroke-linejoin="round"><rect x="8.5" y="8.5" width="12" height="12" rx="2.5"/><path d="M15.5 8.5V6a2.5 2.5 0 0 0-2.5-2.5H6A2.5 2.5 0 0 0 3.5 6v7A2.5 2.5 0 0 0 6 15.5h2.5"/></g></symbol>
+  <symbol id="tick" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" d="m5 12.5 4.5 4.5L19 7.5"/></symbol>
+  <symbol id="arrow" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" d="M5 12h14m-6-6 6 6-6 6"/></symbol>
+  <!-- Small pages: round icons for the ways to connect ADB, and for notes -->
+  <symbol id="i-usb" viewBox="0 0 48 48"><circle cx="24" cy="24" r="21" fill="#F7CB46" stroke="#1A1A1A" stroke-width="2.5"/><g fill="none" stroke="#1A1A1A" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M24 14v20.5M24 31 17.5 25.2V20.6M24 27.2l6.5-5V19"/></g><g fill="#1A1A1A"><path d="M24 9.2 27.3 14.6H20.7Z"/><circle cx="24" cy="35.6" r="2.7"/><circle cx="17.5" cy="18.6" r="2.4"/><rect x="28.3" y="14.6" width="4.4" height="4.4" rx=".6"/></g></symbol>
+  <symbol id="i-wifi" viewBox="0 0 48 48"><circle cx="24" cy="24" r="21" fill="#F7CB46" stroke="#1A1A1A" stroke-width="2.5"/><g fill="none" stroke="#1A1A1A" stroke-width="2.6" stroke-linecap="round"><path d="M11.98 18.98A17 17 0 0 1 36.02 18.98"/><path d="M15.87 22.87A11.5 11.5 0 0 1 32.13 22.87"/><path d="M19.76 26.76A6 6 0 0 1 28.24 26.76"/></g><circle cx="24" cy="31" r="2.4" fill="#1A1A1A"/></symbol>
+  <symbol id="i-phone" viewBox="0 0 48 48"><circle cx="24" cy="24" r="21" fill="#F7CB46" stroke="#1A1A1A" stroke-width="2.5"/><g stroke="#1A1A1A" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><rect x="16.5" y="11" width="15" height="26" rx="3.5" fill="#FFFFFF"/><path d="M21.5 32.5h5" fill="none"/></g></symbol>
+  <symbol id="i-ok" viewBox="0 0 48 48"><circle cx="24" cy="24" r="21" fill="#99D27F" stroke="#1A1A1A" stroke-width="3"/><path d="m15.5 24.5 6 6 11-12" fill="none" stroke="#1A1A1A" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-warn" viewBox="0 0 48 48"><circle cx="24" cy="24" r="21" fill="#F7CB46" stroke="#1A1A1A" stroke-width="3"/><path d="M24 13.5v13" stroke="#1A1A1A" stroke-width="4" stroke-linecap="round"/><circle cx="24" cy="33.5" r="2.6" fill="#1A1A1A"/></symbol>
+</svg>
+
+<a class="skip" href="#main">Naar de inhoud</a>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="/nl/" aria-label="Beeswax-startpagina"><svg aria-hidden="true"><use href="#icon"/></svg>Beeswax</a>
+    <div class="acts">
+      <details class="langs"><summary aria-label="Taal" title="Taal"><svg viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><ellipse cx="12" cy="12" rx="3.8" ry="9"/><path d="M3 12h18"/></g></svg></summary><div class="lang-menu card"><p><svg viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="8" r="4"/><path d="M4.5 20.5a7.5 7.5 0 0 1 15 0"/></g></svg>Door een mens geschreven</p><ul><li><a href="/privacy/" hreflang="en" lang="en">English</a></li></ul><p><svg viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="8" width="16" height="12" rx="3"/><path d="M12 8V4.5M1.5 13v3M22.5 13v3"/></g><circle cx="12" cy="3.6" r="1.6" fill="currentColor"/><circle cx="9" cy="13.5" r="1.6" fill="currentColor"/><circle cx="15" cy="13.5" r="1.6" fill="currentColor"/></svg>Vertaald door AI</p><ul translate="no"><li><a href="/de/privacy/" hreflang="de" lang="de">Deutsch</a></li><li><a href="/es/privacy/" hreflang="es" lang="es">Español</a></li><li><a href="/fr/privacy/" hreflang="fr" lang="fr">Français</a></li><li><a href="/it/privacy/" hreflang="it" lang="it">Italiano</a></li><li><a href="/nl/privacy/" hreflang="nl" lang="nl" aria-current="page">Nederlands</a></li><li><a href="/pl/privacy/" hreflang="pl" lang="pl">Polski</a></li><li><a href="/pt-br/privacy/" hreflang="pt-BR" lang="pt-BR">Português (Brasil)</a></li><li><a href="/ja/privacy/" hreflang="ja" lang="ja">日本語</a></li><li><a href="/zh-hant/privacy/" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a></li><li><a href="/hi/privacy/" hreflang="hi" lang="hi">हिन्दी</a></li><li><a href="/ar/privacy/" hreflang="ar" lang="ar">العربية</a></li></ul></div></details>
+      <a class="btn btn-sm btn-sky nav" href="/blog/"><span>Blog<span class="wide-only"> van mensen</span></span></a>
+      <a class="btn btn-sm btn-light" href="https://github.com/flourish-today/beeswax"><svg aria-hidden="true"><use href="#gh"/></svg>Broncode</a>
+    </div>
+  </div>
+</header>
+<div class="mt-note"><svg viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="8" width="16" height="12" rx="3"/><path d="M12 8V4.5M1.5 13v3M22.5 13v3"/></g><circle cx="12" cy="3.6" r="1.6" fill="currentColor"/><circle cx="9" cy="13.5" r="1.6" fill="currentColor"/><circle cx="15" cy="13.5" r="1.6" fill="currentColor"/></svg><p>Vertaald door AI uit het Engels. <a href="/privacy/" hreflang="en" lang="en">Lees het Engelse origineel</a></p></div>
+
+<main id="main" class="page">
+  <header class="page-head">
+    <div class="flight b-l flip wide" style="--dx:380px;--y:-6px;--w:150px;--tilt:4deg;--ym:-44px" aria-hidden="true"><svg class="path" viewBox="0 0 200 90"><path d="M196 38C160 38 140 50 100 60C60 70 40 0 4 20" fill="none" stroke="#5E8FBA" stroke-width="2.5" stroke-linecap="round" stroke-dasharray="2 9" stroke-dashoffset="-4" opacity=".7" vector-effect="non-scaling-stroke"/></svg><span class="buzz"><svg><use href="#bee"/></svg><span class="bzz">bz</span></span></div>
+    <svg class="cloud nm" aria-hidden="true" style="top:-40px;right:-40px;width:180px;height:72px;opacity:0.55"><use href="#cloud-b"/></svg>
+    <svg class="cloud nm" aria-hidden="true" style="top:300px;left:-60px;width:220px;height:84px;opacity:0.6"><use href="#cloud"/></svg>
+    <div class="wrap">
+      <h1>Privacy en beveiliging</h1>
+      <p class="lead">Beeswax verzamelt en deelt geen persoonsgegevens. Het heeft geen telemetrie, één toestemming en geen netwerktoegang. Het heeft reproduceerbare builds, zodat je kunt controleren of de broncode is wat er op je apparaat draait.</p>
+      <ul class="contents" aria-label="Op deze pagina"><li><a href="#risks-to-using-beeswax"><svg aria-hidden="true"><use href="#arrow"></use></svg>Risico's van Beeswax</a></li><li><a href="#verifying-a-release"><svg aria-hidden="true"><use href="#arrow"></use></svg>Een release controleren</a></li><li><a href="#reproducible-builds"><svg aria-hidden="true"><use href="#arrow"></use></svg>Reproduceerbare builds</a></li><li><a href="#notes"><svg aria-hidden="true"><use href="#arrow"></use></svg>Wat GrapheneOS zegt</a></li><li><a href="#device-management-apis-used"><svg aria-hidden="true"><use href="#arrow"></use></svg>Gebruikte apparaatbeheer-API's</a></li><li><a href="#apis-used-to-read-the-phone"><svg aria-hidden="true"><use href="#arrow"></use></svg>API's om de telefoon uit te lezen</a></li></ul>
+    </div>
+  </header>
+  <section class="part" aria-labelledby="risks-to-using-beeswax">
+    <svg class="cloud" aria-hidden="true" style="top:250px;right:-24px;width:180px;height:69px;opacity:0.5"><use href="#cloud"/></svg>
+    <div class="wrap">
+      <h2 id="risks-to-using-beeswax">Risico's van Beeswax</h2>
+      <div class="card sheet">
+<ul><li>Beeswax is een apparaateigenaar-app, wat het veel meer macht geeft dan een gewone app. Beeswax gebruikt alleen wat hieronder staat, maar een toekomstige update zou Beeswax bijvoorbeeld je apparaat kunnen laten wissen. Dat risico geldt voor alle apparaateigenaar-apps. Beeswax ondersteunt reproduceerbare builds en documenteert hieronder alle apparaatbeheer-API's die het gebruikt.</li><li>Raak je de vergrendelcode kwijt terwijl Beeswax vergrendeld is, dan is voor het deblokkeren van apps of het toestaan van nieuwe apps een fabrieksreset nodig, tenzij ‘Lost code recovery’ vooraf was ingeschakeld.</li><li>Met Beeswax gebruik je Android op een niet-standaard manier. Beeswax blokkeert standaard browsers, ook de ingebouwde browser. GrapheneOS erkent apparaateigenaren als de standaardmanier om apparaten te beheren, en ADB is op dit moment de enige manier om er een in te stellen. [1]</li></ul>
+      </div>
+    </div>
+  <section class="part" aria-labelledby="verifying-a-release">
+    <svg class="cloud nm" aria-hidden="true" style="top:70px;left:-40px;width:220px;height:88px;opacity:0.55"><use href="#cloud-b"></use></svg>
+    <div class="wrap">
+      <h2 id="verifying-a-release">Een release controleren</h2>
+      <div class="card sheet">
+<p>Gebruik een app-verifier&nbsp;met de pakketnaam en hash hieronder. Beeswax is <a href="https://github.com/privacyguides/verified-apps/issues/7308">domeingeverifieerd</a> en <a href="https://github.com/privacyguides/verified-apps/issues/7307">ingediend</a> bij de <a href="https://github.com/privacyguides/verified-apps">verified-apps</a>-database van Privacy Guides.</p>
+<div class="copyable"><button class="copy" type="button" data-copy="code1" aria-label="Kopiëren" hidden=""><svg class="idle" aria-hidden="true"><use href="#copy"></use></svg><svg class="done" aria-hidden="true"><use href="#tick"></use></svg></button><pre id="code1">org.getflourish.beeswax
+F5:37:A3:91:23:40:95:AC:42:53:85:D4:9E:B0:AA:43:C8:ED:84:4D:FC:84:15:F2:1C:C4:BF:63:52:86:34:54</pre></div>
+      </div>
+    </div>
+  </section>
+  <section class="part" aria-labelledby="reproducible-builds">
+    <div class="flight b-r to-left flip" style="--dx:260px;--y:30px;--w:190px;--tilt:6deg" aria-hidden="true"><svg class="path" viewBox="0 0 200 90"><path d="M4 60C30 70 50 30 80 40s10 34-12 26S90 10 130 18s46 30 66 22" fill="none" stroke="#5E8FBA" stroke-width="2.5" stroke-linecap="round" stroke-dasharray="2 9" stroke-dashoffset="-4" opacity=".7" vector-effect="non-scaling-stroke"/></svg><span class="buzz"><svg><use href="#bee"/></svg><span class="bzz">bz</span></span></div>
+    <svg class="cloud" aria-hidden="true" style="top:560px;right:-30px;width:200px;height:77px;opacity:0.5"><use href="#cloud"/></svg>
+    <svg class="cloud" aria-hidden="true" style="top:980px;left:4%;width:150px;height:57px;opacity:0.45"><use href="#cloud"/></svg>
+    <div class="wrap">
+      <h2 id="reproducible-builds">Reproduceerbare builds</h2>
+      <div class="card sheet">
+<p>Door Beeswax te reproduceren kun je bevestigen dat de uitgebrachte APK is gebouwd uit de openbare broncode. Jouw build komt in elk bestand overeen met de release; alleen de handtekening verschilt.</p><p>Open source met reproduceerbare builds betekent niet dat een derde partij heeft gecontroleerd dat de code veilig is of dat de builds overeenkomen.</p>
+<p>Je hebt nodig:</p>
+<ul><li>JDK 21, bijvoorbeeld <a href="https://adoptium.net/temurin/releases/?version=21">Temurin 21</a>. Heb je meer dan één Java geïnstalleerd, zet <code>JAVA_HOME</code> dan op de map van Java 21. Controleer of <code>java -version</code> 21 toont.</li><li><a href="https://services.gradle.org/distributions/gradle-9.5.1-bin.zip">Gradle 9.5.1</a>, uitgepakt, met de map <code>bin</code> in je <code>PATH</code> zodat de opdracht <code>gradle</code> werkt. Pakketbeheerders installeren meestal een nieuwere versie, en die komt niet overeen.</li><li>De Android SDK met platform 37.0 en build-tools 37.0.0, uit Android Studio of de <a href="https://developer.android.com/studio#command-line-tools-only">opdrachtregeltools</a> van Google. Zet <code>ANDROID_HOME</code> op de SDK-map. Installeer met de opdrachtregeltools de onderdelen met <code>sdkmanager --sdk_root=&quot;$ANDROID_HOME&quot; &quot;platforms;android-37.0&quot; &quot;build-tools;37.0.0&quot;</code>.</li></ul>
+<ol><li><p>Haal de broncode van de release op en bouw hem:</p>
+<div class="copyable"><button class="copy" type="button" data-copy="code2" aria-label="Kopiëren" hidden><svg class="idle" aria-hidden="true"><use href="#copy"/></svg><svg class="done" aria-hidden="true"><use href="#tick"/></svg></button><pre id="code2">git clone https://github.com/flourish-today/beeswax.git
+cd beeswax
+git checkout v1.04
+gradle --no-daemon :app:assembleRelease -Pandroid.aapt2FromMavenOverride="$ANDROID_HOME/build-tools/37.0.0/aapt2"</pre></div></li><li><p>Download <code>Beeswax-1.04.apk</code> van de <a href="https://github.com/flourish-today/beeswax/releases/tag/v1.04">release v1.04</a> naar de map <code>beeswax</code>.</p></li><li><p>Pak beide APK's uit en vergelijk ze:</p>
+<div class="copyable"><button class="copy" type="button" data-copy="code3" aria-label="Kopiëren" hidden=""><svg class="idle" aria-hidden="true"><use href="#copy"></use></svg><svg class="done" aria-hidden="true"><use href="#tick"></use></svg></button><pre id="code3">mkdir rel mine
+unzip -q Beeswax-1.04.apk -d rel
+unzip -q app/build/outputs/apk/release/app-release-unsigned.apk -d mine
+diff -rq rel mine &amp;&amp; echo MATCH</pre></div></li></ol>
+<p>Als er <code>MATCH</code> verschijnt, bevat de release precies wat jij hebt gebouwd.</p>
+<div class="copyable"><button class="copy" type="button" data-copy="code4" aria-label="Kopiëren" hidden=""><svg class="idle" aria-hidden="true"><use href="#copy"></use></svg><svg class="done" aria-hidden="true"><use href="#tick"></use></svg></button><pre id="code4">sha256sum app/build/outputs/apk/release/app-release-unsigned.apk</pre></div>
+<p>Deel het resultaat gerust in een <a href="https://github.com/flourish-today/beeswax/issues">issue</a>.</p>
+      </div>
+    </div>
+  </section>
+  <section class="part" aria-labelledby="notes">
+    <div class="flight b-l flip" style="--dx:120px;--y:-4px;--w:160px;--tilt:-14deg" aria-hidden="true"><svg class="path" viewBox="0 0 200 90"><path d="M196 38C160 38 126 66 88 68C50 70 32 38 48 30C64 22 76 38 64 56C52 74 26 84 4 70" fill="none" stroke="#5E8FBA" stroke-width="2.5" stroke-linecap="round" stroke-dasharray="2 9" stroke-dashoffset="-4" opacity=".7" vector-effect="non-scaling-stroke"/></svg><span class="buzz"><svg><use href="#bee"/></svg><span class="bzz">bzzz</span></span></div>
+    <svg class="cloud nm" aria-hidden="true" style="top:40px;right:6%;width:170px;height:68px;opacity:0.5"><use href="#cloud-b"/></svg>
+    <svg class="cloud" aria-hidden="true" style="top:520px;left:-50px;width:230px;height:88px;opacity:0.55"><use href="#cloud"/></svg>
+    <div class="wrap">
+      <h2 id="notes">GrapheneOS over apparaatbeheer</h2>
+      <div class="card sheet">
+<p>[1] Relevante berichten van GrapheneOS over apps zoals Beeswax. Ze gaan niet specifiek over Beeswax, maar over apparaatbeheer-apps in het algemeen.</p>
+<p><a href="https://xxcancel.com/GrapheneOS/status/1422158415728627715">Tweet 1 (augustus 2021)</a></p>
+<blockquote><p>Apparaatbeheer-API's werken al goed. Je moet die rechten alleen toekennen aan een apparaatbeheer-app. Het is mogelijk dat Play het ondersteunt. We hebben in de installatiewizard geen integratie om een apparaatbeleidsbeheerder als apparaateigenaar in te stellen, maar dat is geen probleem voor werkprofielen.</p></blockquote>
+<p><a href="https://xxcancel.com/GrapheneOS/status/2023608038637146442">Tweet 2 (februari 2026)</a></p>
+<blockquote><p>MDM-apps zijn nog steeds gesandboxt en kunnen alleen doen wat specifieke apparaatbeheer-apps toestaan. Een ADB-shell geeft veel meer toegang dan de rechten van een apparaatbeleidseigenaar. Installeer en activeer gewoon geen app die API's gebruikt die vooral bestaan om een hoop functionaliteit uit te schakelen.</p></blockquote>
+      </div>
+      <p class="more"><a href="/nl/privacy-policy/"><svg aria-hidden="true"><use href="#doc"/></svg>Privacybeleid</a></p>
+    </div>
+  </section>
+  <section class="part" aria-labelledby="device-management-apis-used">
+    <svg class="cloud" aria-hidden="true" style="top:560px;left:3%;width:150px;height:57px;opacity:0.45"><use href="#cloud"/></svg>
+    <svg class="cloud" aria-hidden="true" style="top:1060px;right:-40px;width:230px;height:92px;opacity:0.6"><use href="#cloud-b"/></svg>
+    <svg class="cloud" aria-hidden="true" style="top:1640px;right:4%;width:200px;height:77px;opacity:0.55"><use href="#cloud"/></svg>
+    <div class="wrap">
+      <h2 id="device-management-apis-used">Gebruikte apparaatbeheer-API's</h2>
+      <div class="card sheet">
+<p>Beeswax gaat verantwoord om met zijn rol als apparaateigenaar en gebruikt alleen deze apparaatbeheer-API's die het nodig heeft om te werken:</p>
+<details><summary>Alle 14 API's<span class="plus" aria-hidden="true"></span></summary><div class="table"><table><thead><tr><th>Wat het doet</th><th>Android-API</th><th>Wanneer</th></tr></thead><tbody><tr><td>Blokkeert het toevoegen van onbeheerde gebruikers via Instellingen</td><td><code>DevicePolicyManager.<wbr>addUserRestriction</code> met <code>DISALLOW_ADD_USER</code></td><td>Als je vergrendelt</td></tr><tr><td>Blokkeert foutopsporingsfuncties, zodat ADB niet kan worden gebruikt om de vergrendeling te omzeilen</td><td><code>DevicePolicyManager.<wbr>addUserRestriction</code> en <code>clearUserRestriction</code> met <code>DISALLOW_DEBUGGING_FEATURES</code></td><td>Als Beeswax wordt geactiveerd, als je vergrendelt, en als je ‘Allow developer options’ uit- of aanzet</td></tr><tr><td>Blokkeert fabrieksreset via Instellingen</td><td><code>DevicePolicyManager.<wbr>addUserRestriction</code> en <code>clearUserRestriction</code> met <code>DISALLOW_FACTORY_RESET</code></td><td>Als je ‘Block factory reset’ aan- of uitzet</td></tr><tr><td>Zet privé-DNS vast</td><td><code>DevicePolicyManager.<wbr>addUserRestriction</code> en <code>clearUserRestriction</code> met <code>DISALLOW_CONFIG_PRIVATE_DNS</code></td><td>Als je ‘Lock private DNS’ aan- of uitzet</td></tr><tr><td>Zet automatische tijd en tijdzone aan en voorkomt dat de klok wordt verzet</td><td><code>DevicePolicyManager.<wbr>setAutoTimeEnabled</code>, <code>setAutoTimeZoneEnabled</code>, <code>addUserRestriction</code> en <code>clearUserRestriction</code> met <code>DISALLOW_CONFIG_DATE_TIME</code></td><td>Als je ‘Lock date and time’ aan- of uitzet</td></tr><tr><td>Maakt een gebruiker aan die door Beeswax wordt beheerd, met alle ingebouwde apps en een kopie van de vergrendelcode van het eigenaarsprofiel (de salt en hash), de app-keuzes, het schema en ‘Lost code recovery’</td><td><code>DevicePolicyManager.<wbr>createAndManageUser</code></td><td>Als je een gebruiker aanmaakt in ‘More settings’</td></tr><tr><td>Blokkeert Privéruimte bij een beheerde gebruiker op Android 15 en nieuwer</td><td><code>DevicePolicyManager.<wbr>addUserRestriction</code> met <code>DISALLOW_ADD_PRIVATE_PROFILE</code></td><td>Als de gebruiker voor het eerst start</td></tr><tr><td>Blokkeert en staat apps toe</td><td><code>DevicePolicyManager.<wbr>setApplicationHidden</code></td><td>Blokkeert als je vergrendelt, een app uitzet of een app installeert terwijl Beeswax vergrendeld is, en opnieuw als Guard start. Staat toe als je een app aanzet, en alle apps als je deactiveert</td></tr><tr><td>Pauzeert geplande apps, die grijs op het startscherm blijven staan en niet kunnen worden geopend</td><td><code>DevicePolicyManager.<wbr>setPackagesSuspended</code></td><td>Tijdens het tijdvak van het schema, zolang ‘Use scheduled blocks’ aan staat</td></tr><tr><td>Voorkomt dat een geblokkeerde of gepauzeerde ingebouwde app wordt verwijderd, zodat ‘Updates verwijderen’ geen ongeblokkeerde kopie kan terugbrengen</td><td><code>DevicePolicyManager.<wbr>setUninstallBlocked</code></td><td>Zolang de app geblokkeerd of gepauzeerd is</td></tr><tr><td>Zet Guard aan en uit, de achtergrondservice van Beeswax die op nieuwe apps let</td><td><code>PackageManager.<wbr>setComponentEnabledSetting</code> (alleen Guard)</td><td>Aan als je vergrendelt, uit als je deactiveert</td></tr><tr><td>Zet de back-upservice aan, die Android uitzet als er een apparaateigenaar wordt ingesteld</td><td><code>DevicePolicyManager.<wbr>setBackupServiceEnabled</code></td><td>Als Beeswax wordt geactiveerd, en telkens als het scherm ervan opent of verandert</td></tr><tr><td>Heft alle bovenstaande beperkingen op die het heeft ingesteld</td><td><code>DevicePolicyManager.<wbr>clearUserRestriction</code></td><td>Als je deactiveert</td></tr><tr><td>Verwijdert zichzelf als apparaateigenaar, of uit een beheerde gebruiker</td><td><code>DevicePolicyManager.<wbr>clearDeviceOwnerApp</code>, <code>clearProfileOwner</code></td><td>Als je deactiveert</td></tr></tbody></table></div></details>
+      </div>
+    </div>
+  </section>
+  <section class="part" aria-labelledby="apis-used-to-read-the-phone">
+    <div class="flight b-r to-left" style="--dx:290px;--y:-4px;--w:176px;--tilt:-8deg" aria-hidden="true"><svg class="path" viewBox="0 0 200 90"><path d="M196 38C160 38 126 66 88 68C50 70 32 38 48 30C64 22 76 38 64 56C52 74 26 84 4 70" fill="none" stroke="#5E8FBA" stroke-width="2.5" stroke-linecap="round" stroke-dasharray="2 9" stroke-dashoffset="-4" opacity=".7" vector-effect="non-scaling-stroke"/></svg><span class="buzz"><svg><use href="#bee"/></svg><span class="bzz">bzzz</span></span></div>
+    <svg class="cloud nm" aria-hidden="true" style="top:30px;left:5%;width:170px;height:68px;opacity:0.5"><use href="#cloud-b"/></svg>
+    <svg class="cloud" aria-hidden="true" style="top:820px;right:3%;width:150px;height:57px;opacity:0.45"><use href="#cloud"/></svg>
+    <svg class="cloud" aria-hidden="true" style="top:1320px;left:-60px;width:260px;height:104px;opacity:0.6"><use href="#cloud-b"/></svg>
+    <div class="wrap">
+      <h2 id="apis-used-to-read-the-phone">API's om de telefoon uit te lezen</h2>
+      <div class="card sheet">
+<p>Deze lezen alleen en veranderen niets.</p>
+<details><summary>Alle 12 API's<span class="plus" aria-hidden="true"></span></summary><div class="table"><table><thead><tr><th>Wat het doet</th><th>Android-API</th><th>Wanneer</th></tr></thead><tbody><tr><td>Toont de apps op je telefoon</td><td><code>PackageManager.<wbr>getInstalledPackages</code>, <code>PackageManager.<wbr>getPackageInfo</code></td><td>Telkens als Beeswax zijn lijst toont of apps blokkeert of toestaat</td></tr><tr><td>Vindt browsers (apps die zichzelf een browser noemen, en apps die elke weblink kunnen openen) en apps met een pictogram op het startscherm, zodat ook ingebouwde apps in de lijst staan</td><td><code>PackageManager.<wbr>queryIntentActivities</code></td><td>Als Beeswax zijn lijst toont, en als je vergrendelt</td></tr><tr><td>Toont de naam en het pictogram van elke app</td><td><code>ApplicationInfo.<wbr>loadLabel</code>, <code>ApplicationInfo.<wbr>loadIcon</code></td><td>Als Beeswax zijn lijst toont</td></tr><tr><td>Vindt de toetsenborden die je hebt ingeschakeld, zodat ze nooit in de lijst staan of worden geblokkeerd</td><td><code>InputMethodManager.<wbr>getEnabledInputMethodList</code></td><td>Telkens als Beeswax zijn lijst toont of apps blokkeert</td></tr><tr><td>Vindt Instellingen en de ingebouwde apps voor bellen, berichten en startscherm die in gebruik zijn, zodat ze nooit in de lijst staan of worden geblokkeerd</td><td><code>TelecomManager.<wbr>getDefaultDialerPackage</code>, <code>Telephony.<wbr>Sms.getDefaultSmsPackage</code>, <code>PackageManager.<wbr>resolveActivity</code>, <code>PackageManager.<wbr>queryIntentActivities</code></td><td>Telkens als Beeswax zijn lijst toont of apps blokkeert</td></tr><tr><td>Toont welke apps geblokkeerd zijn, en vindt elke geblokkeerde app om die weer toe te staan</td><td><code>DevicePolicyManager.<wbr>isApplicationHidden</code></td><td>Als Beeswax zijn lijst toont terwijl het vergrendeld is, en als je deactiveert</td></tr><tr><td>Toont de schakelaars van ‘More settings’ zoals Android ze heeft staan</td><td><code>DevicePolicyManager.<wbr>getUserRestrictions</code></td><td>Als ‘More settings’ opent</td></tr><tr><td>Leest de privé-DNS die in Instellingen is ingesteld, zodat ‘Lock private DNS’ die kan tonen en kan weigeren als er geen is ingesteld</td><td><code>DevicePolicyManager.<wbr>getGlobalPrivateDnsMode</code>, <code>DevicePolicyManager.<wbr>getGlobalPrivateDnsHost</code></td><td>Als ‘More settings’ opent</td></tr><tr><td>Vindt welke geplande apps gepauzeerd zijn, en elke gepauzeerde app om de pauze op te heffen</td><td><code>DevicePolicyManager.<wbr>isPackageSuspended</code></td><td>Elke minuut zolang het scherm aan staat en Beeswax vergrendeld is, en als je deactiveert</td></tr><tr><td>Vindt elke app waarvan Beeswax het verwijderen heeft geblokkeerd, om dat op te heffen</td><td><code>DevicePolicyManager.<wbr>isUninstallBlocked</code></td><td>Als je deactiveert</td></tr><tr><td>Controleert op andere gebruikers vóór de eerste vergrendeling</td><td><code>DevicePolicyManager.<wbr>getSecondaryUsers</code></td><td>Als je op ‘Lock’ tikt, en opnieuw als je de code bevestigt</td></tr><tr><td>Controleert of Beeswax de apparaateigenaar is, of deze gebruiker beheert</td><td><code>DevicePolicyManager.<wbr>isDeviceOwnerApp</code>, <code>isProfileOwnerApp</code></td><td>Telkens als het scherm van Beeswax opent of verandert</td></tr></tbody></table></div></details>
+      </div>
+    </div>
+  </section>
+</main>
+
+<div class="ground" aria-hidden="true">
+  <svg class="skep"><use href="#skep"/></svg>
+  <svg class="flowers-b"><use href="#flower"/></svg>
+  <svg class="flowers-a"><use href="#flowers"/></svg>
+  <span class="buzz bee-door"><svg><use href="#bee"/></svg><span class="bzz">bzz bzz</span></span>
+  <span class="buzz bee-flower"><svg><use href="#bee"/></svg><span class="bzz">bz</span></span>
+  <svg class="trail-low" viewBox="0 0 220 90"><path d="M216 42C200 50 204 28 150 20C96 12 62 68 86 78C110 88 130 64 100 52C70 40 40 80 4 70" fill="none" stroke="#5E8FBA" stroke-width="2.5" stroke-linecap="round" stroke-dasharray="2 9" stroke-dashoffset="-4" opacity=".7"/></svg>
+  <span class="buzz bee-low"><svg><use href="#bee"/></svg><span class="bzz">bzzzz</span></span>
+  <div class="grass"></div>
+</div>
+
+<footer>
+  <div class="wrap foot">
+    <div>
+      <a class="brand" href="/nl/"><svg aria-hidden="true"><use href="#icon"/></svg>Beeswax</a>
+      <p>Beeswax is in het publieke domein geplaatst onder de <a href="/nl/license/">CC0 1.0</a>.</p>
+    </div>
+    <div>
+      <h3>Meer informatie</h3>
+      <ul>
+        <li><a href="/nl/setup/">Installatiegids</a></li>
+        <li><a href="/nl/faq/">Veelgestelde vragen</a></li>
+        <li><a href="/nl/privacy/">Privacy en beveiliging</a></li>
+        <li><a href="/blog/">Blog van mensen</a></li>
+      </ul>
+    </div>
+    <div>
+      <h3>Contact</h3>
+      <ul>
+        <li><a href="mailto:flourish.today@protonmail.com">flourish.today@protonmail.com</a></li>
+        <li><a href="https://smp17.simplex.im/a#OYNzLgLMY-vsrI69LroxLrhc4xkyLGpT2Q5ygNvoaAc">SimpleX</a></li>
+        <li><a href="https://github.com/flourish-today">GitHub</a></li>
+      </ul>
+    </div>
+    <div>
+      <h3>Steun ons</h3>
+      <ul>
+        <li><a class="xmr-label" href="/nl/monero/"><svg aria-hidden="true"><use href="#xmr-logo"/></svg>Doneer met Monero</a></li>
+        <li class="xmr-box"><button class="copy" type="button" data-copy="xmr" aria-label="Kopiëren" hidden><svg class="idle" aria-hidden="true"><use href="#copy"/></svg><svg class="done" aria-hidden="true"><use href="#tick"/></svg></button><span class="xmr" id="xmr">82omZG3aUU7gqJhR6dZGSReYvKD7kHFuxj5MGKMAGiJdcSYLnMb9Nky9UBxeuadSSzCNYpwfUueQBdQPEaTXmLH4Tkmbv39</span></li>
+      </ul>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>

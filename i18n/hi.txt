@@ -1,0 +1,698 @@
+
+# /
+en: Beeswax – Create a dumbphone on Android
+hi: Beeswax – अपने Android को डंबफ़ोन बनाएं
+en: Beeswax blocks web browsers, newly installed apps and any app you pick until you enter your lock code. Open source, no network access, one permission.
+hi: Beeswax वेब ब्राउज़र, नए इंस्टॉल किए गए ऐप और आपके चुने हुए किसी भी ऐप को तब तक ब्लॉक रखता है, जब तक आप अपना लॉक कोड नहीं डालते। ओपन सोर्स, कोई नेटवर्क एक्सेस नहीं, सिर्फ़ एक अनुमति।
+en: Beeswax: Create a dumbphone on Android
+hi: Beeswax: अपने Android को डंबफ़ोन बनाएं
+en: Skip to content
+hi: सीधे कंटेंट पर जाएं
+en: Beeswax home
+hi: Beeswax होम
+en: <svg aria-hidden="true"><use href="#icon"/></svg>Beeswax
+hi: =
+en: <span class="wide-only">Human </span>Blog
+hi: <span class="wide-only">ह्यूमन </span>ब्लॉग
+en: <svg aria-hidden="true"><use href="#gh"/></svg>Source
+hi: <svg aria-hidden="true"><use href="#gh"/></svg>सोर्स
+en: Create a <span class="stick">dumbphone</span><br>on <span class="stick green">Android</span>
+hi: अपने <span class="stick green">Android</span> को<br><span class="stick">डंबफ़ोन</span> बनाएं
+en: Beeswax blocks web browsers, newly installed apps and any app you pick until you enter your lock code. Give the code to someone you trust, or put it somewhere inconvenient.
+hi: Beeswax वेब ब्राउज़र, नए इंस्टॉल किए गए ऐप और आपके चुने हुए किसी भी ऐप को तब तक ब्लॉक रखता है, जब तक आप अपना लॉक कोड नहीं डालते। कोड किसी भरोसेमंद व्यक्ति को दे दें, या ऐसी जगह रखें जहां से उसे निकालना मुश्किल हो।
+en: <svg aria-hidden="true"><use href="#dl"/></svg>Download
+hi: <svg aria-hidden="true"><use href="#dl"/></svg>डाउनलोड करें
+en: <svg aria-hidden="true"><use href="#list"/></svg>Setup guide
+hi: <svg aria-hidden="true"><use href="#list"/></svg>सेटअप गाइड
+en: App drawer before locking, with Brave, Instagram, Vanadium and YouTube
+hi: लॉक करने से पहले ऐप ड्रॉअर, जिसमें Brave, Instagram, Vanadium और YouTube हैं
+en: Before
+hi: पहले
+en: App drawer after locking, without Brave, Instagram, Vanadium and YouTube
+hi: लॉक करने के बाद ऐप ड्रॉअर, जिसमें Brave, Instagram, Vanadium और YouTube नहीं हैं
+en: After
+hi: बाद में
+en: Screenshots
+hi: स्क्रीनशॉट
+en: Steps
+hi: स्टेप
+en: Beeswax before locking: Brave, Instagram, Vanadium and YouTube under Blocked; Aurora Store, Bitwarden, Obtainium, Organic Maps and Signal under Allowed
+hi: लॉक करने से पहले Beeswax: Brave, Instagram, Vanadium और YouTube "Blocked" में; Aurora Store, Bitwarden, Obtainium, Organic Maps और Signal "Allowed" में
+en: Pick what to block
+hi: चुनें कि क्या ब्लॉक करना है
+en: The new lock code, shown once to save
+hi: नया लॉक कोड, जो सेव करने के लिए सिर्फ़ एक बार दिखता है
+en: Save your lock code
+hi: अपना लॉक कोड सेव करें
+en: Beeswax locked, asking for the lock code
+hi: लॉक किया हुआ Beeswax, जो लॉक कोड मांग रहा है
+en: Lock it
+hi: लॉक करें
+en: Aurora Store downloading Subway Surfers
+hi: Aurora Store में Subway Surfers डाउनलोड हो रहा है
+en: Later, you install a game
+hi: बाद में, आप कोई गेम इंस्टॉल करते हैं
+en: The apps list: Subway Surfers, outlined, is already under Blocked
+hi: ऐप की सूची: बॉर्डर वाला Subway Surfers पहले से ही "Blocked" में है
+en: It's blocked until you enter your code
+hi: कोड डालने तक वह ब्लॉक रहता है
+en: Features
+hi: सुविधाएं
+en: Block any app
+hi: कोई भी ऐप ब्लॉक करें
+en: Pick any app, like Instagram or YouTube, and it disappears from your phone.
+hi: कोई भी ऐप चुनें, जैसे Instagram या YouTube, और वह आपके फ़ोन से गायब हो जाएगा।
+en: Block browsers
+hi: ब्राउज़र ब्लॉक करें
+en: Block any browser, even the built-in one that can't be uninstalled.
+hi: कोई भी ब्राउज़र ब्लॉक करें, फ़ोन में पहले से मौजूद वह ब्राउज़र भी जिसे अनइंस्टॉल नहीं किया जा सकता।
+en: Block new apps
+hi: नए ऐप ब्लॉक करें
+en: Every app you install after locking is blocked to prevent bypassing.
+hi: लॉक करने के बाद इंस्टॉल किया गया हर ऐप ब्लॉक हो जाता है, ताकि रोक से बचने का कोई रास्ता न रहे।
+en: No easy bypass
+hi: बचने का कोई आसान रास्ता नहीं
+en: Access requires the lock code, a factory reset, or a recovery wait you enabled beforehand.
+hi: वापस एक्सेस पाने के लिए लॉक कोड, फ़ैक्ट्री रीसेट, या पहले से चालू किया गया रिकवरी इंतज़ार चाहिए।
+en: More features<svg aria-hidden="true"><use href="#arrow"/></svg>
+hi: और सुविधाएं<svg aria-hidden="true"><use href="#arrow"/></svg>
+en: Privacy and security
+hi: निजता और सुरक्षा
+en: Beeswax collects and shares no personal data.
+hi: Beeswax कोई निजी डेटा इकट्ठा या शेयर नहीं करता।
+en: No
+hi: कोई
+en: network access
+hi: नेटवर्क एक्सेस नहीं
+en: permission
+hi: अनुमति
+en: reproducible builds
+hi: रीप्रोड्यूसिबल बिल्ड
+en: <svg aria-hidden="true"><use href="#doc"/></svg>Privacy and security
+hi: <svg aria-hidden="true"><use href="#doc"/></svg>निजता और सुरक्षा
+en: Setup
+hi: सेटअप
+en: You'll need ADB on a computer or on the phone itself, and no accounts or users on the phone while you set the device owner.
+hi: आपको कंप्यूटर पर या ख़ुद फ़ोन पर ADB चाहिए, और डिवाइस ओनर सेट करते समय फ़ोन पर कोई अकाउंट या दूसरा उपयोगकर्ता नहीं होना चाहिए।
+en: Install Beeswax and make it device owner with one ADB command.
+hi: Beeswax इंस्टॉल करें और एक ADB कमांड से उसे डिवाइस ओनर बनाएं।
+en: Lock Beeswax and keep the lock code somewhere you can't easily reach.
+hi: Beeswax को लॉक करें और लॉक कोड ऐसी जगह रखें जहां आप आसानी से न पहुंच सकें।
+en: Use the code whenever you want to change which apps are blocked.
+hi: जब भी आप बदलना चाहें कि कौन-से ऐप ब्लॉक हों, कोड का इस्तेमाल करें।
+en: <svg aria-hidden="true"><use href="#list"></use></svg>Full Setup guide
+hi: <svg aria-hidden="true"><use href="#list"></use></svg>पूरी सेटअप गाइड
+en: FAQ
+hi: अक्सर पूछे जाने वाले सवाल
+en: Does Beeswax work on my phone?<span class="plus" aria-hidden="true"></span>
+hi: क्या Beeswax मेरे फ़ोन पर काम करता है?<span class="plus" aria-hidden="true"></span>
+en: Beeswax supports Android 13 and newer and uses standard Android APIs.
+hi: Beeswax, Android 13 और उसके बाद के वर्शन पर चलता है और Android के स्टैंडर्ड API इस्तेमाल करता है।
+en: Do I need a computer or a factory reset?<span class="plus" aria-hidden="true"></span>
+hi: क्या मुझे कंप्यूटर या फ़ैक्ट्री रीसेट की ज़रूरत है?<span class="plus" aria-hidden="true"></span>
+en: You need ADB during setup. You can use a computer with wireless debugging, USB debugging, or on your phone directly with Termux. Android only lets Beeswax manage a phone with no accounts, no other user profiles and no Private Spaces, so you remove those first.
+hi: सेटअप के दौरान आपको ADB चाहिए। आप वायरलेस डीबगिंग या यूएसबी डीबगिंग के साथ कंप्यूटर इस्तेमाल कर सकते हैं, या Termux से सीधे अपने फ़ोन पर। Android, Beeswax को सिर्फ़ ऐसा फ़ोन मैनेज करने देता है जिसमें कोई अकाउंट, कोई दूसरी उपयोगकर्ता प्रोफ़ाइल और कोई निजी स्पेस न हो, इसलिए पहले इन्हें हटाएं।
+en: What if I forget my lock code?<span class="plus" aria-hidden="true"></span>
+hi: अगर मैं अपना लॉक कोड भूल जाऊं तो?<span class="plus" aria-hidden="true"></span>
+en: To prevent losing access while preserving a strong lock, Beeswax offers a Lost code recovery feature that you can configure to reset your lock code after requesting to reset and waiting the configured amount of time.
+hi: मज़बूत लॉक बनाए रखते हुए भी आपका एक्सेस न छूटे, इसके लिए Beeswax में खोए कोड की रिकवरी ("Lost code recovery") की सुविधा है। इसे सेट करने पर आप लॉक कोड रीसेट करने का अनुरोध कर सकते हैं, और तय समय तक इंतज़ार करने के बाद उसे रीसेट कर सकते हैं।
+en: Without your lock code, you can't access new apps you install and can't access apps you've blocked. You can still export all your data and access the apps you already have.
+hi: लॉक कोड के बिना आप नए इंस्टॉल किए गए ऐप और अपने ब्लॉक किए हुए ऐप नहीं खोल सकते। फिर भी आप अपना सारा डेटा एक्सपोर्ट कर सकते हैं और जो ऐप पहले से आपके पास हैं उन्हें इस्तेमाल कर सकते हैं।
+en: What doesn't work with Beeswax?<span class="plus" aria-hidden="true"></span>
+hi: Beeswax के साथ क्या काम नहीं करता?<span class="plus" aria-hidden="true"></span>
+en: You can't use Private Spaces.
+hi: आप निजी स्पेस इस्तेमाल नहीं कर सकते।
+en: Links that would open in a browser don't open while Beeswax is locked, unless you've allowed a browser.
+hi: Beeswax लॉक रहने तक, ब्राउज़र में खुलने वाले लिंक नहीं खुलते, जब तक आपने किसी ब्राउज़र को अनुमति न दी हो।
+en: Apps with a built-in browser, like a help link or an in-app browser, may still open websites. Choose the apps you keep with that in mind.
+hi: जिन ऐप में अपना ब्राउज़र होता है, जैसे कोई हेल्प लिंक या ऐप के अंदर का ब्राउज़र, वे फिर भी वेबसाइटें खोल सकते हैं। रखे जाने वाले ऐप चुनते समय यह ध्यान रखें।
+en: How do I remove Beeswax?<span class="plus" aria-hidden="true"></span>
+hi: मैं Beeswax को कैसे हटाऊं?<span class="plus" aria-hidden="true"></span>
+en: Enter your lock code, tap Unlock, then tap Deactivate and confirm.
+hi: अपना लॉक कोड डालें, "Unlock" पर टैप करें, फिर "Deactivate" पर टैप करें और पुष्टि करें।
+en: What if I have an iPhone or iPad?<span class="plus" aria-hidden="true"></span>
+hi: अगर मेरे पास iPhone या iPad हो तो?<span class="plus" aria-hidden="true"></span>
+en: You should use Apple Configurator (<a href="https://reddit.com/r/nosurf/comments/1731ozp/how_to_turn_your_your_iphone_into_dumb_phone/">guide1</a> / <a href="https://stopa.io/post/297">guide2</a>) to manage your devices, remove the browser and prevent new app installs. A macOS device and a factory reset of your iPhone/iPad are required for the initial setup.
+hi: अपने डिवाइस मैनेज करने, ब्राउज़र हटाने और नए ऐप इंस्टॉल होने से रोकने के लिए Apple Configurator (<a href="https://reddit.com/r/nosurf/comments/1731ozp/how_to_turn_your_your_iphone_into_dumb_phone/">गाइड 1</a> / <a href="https://stopa.io/post/297">गाइड 2</a>) इस्तेमाल करें। शुरुआती सेटअप के लिए एक macOS डिवाइस चाहिए और आपके iPhone/iPad को फ़ैक्ट्री रीसेट करना होगा।
+en: <svg aria-hidden="true"><use href="#doc"/></svg>Full FAQ
+hi: <svg aria-hidden="true"><use href="#doc"/></svg>सभी सवाल-जवाब
+en: Download
+hi: डाउनलोड
+en: <svg aria-hidden="true"><use href="#gh"/></svg>Get it on GitHub<svg aria-hidden="true"><use href="#arrow"/></svg>
+hi: <svg aria-hidden="true"><use href="#gh"/></svg>GitHub से डाउनलोड करें<svg aria-hidden="true"><use href="#arrow"/></svg>
+en: <svg aria-hidden="true"><use href="#obtainium"/></svg>Add to Obtainium
+hi: <svg aria-hidden="true"><use href="#obtainium"/></svg>Obtainium में जोड़ें
+en: Verify your download with an app verifier:
+hi: किसी ऐप वेरिफ़ायर से अपना डाउनलोड वेरिफ़ाई करें:
+en: Copy
+hi: कॉपी करें
+en: Beeswax is dedicated to the public domain under the <a href="/license/">CC0 1.0</a>.
+hi: Beeswax को <a href="/license/">CC0 1.0</a> के तहत पब्लिक डोमेन को समर्पित किया गया है।
+en: Learn more
+hi: और जानें
+en: Setup guide
+hi: सेटअप गाइड
+en: Human Blog
+hi: ह्यूमन ब्लॉग
+en: Contact
+hi: संपर्क
+en: flourish.today@protonmail.com
+hi: =
+en: SimpleX
+hi: =
+en: GitHub
+hi: =
+en: Support
+hi: सहयोग करें
+en: <svg aria-hidden="true"><use href="#xmr-logo"/></svg>Donate with Monero
+hi: <svg aria-hidden="true"><use href="#xmr-logo"/></svg>Monero से दान करें
+en: 82omZG3aUU7gqJhR6dZGSReYvKD7kHFuxj5MGKMAGiJdcSYLnMb9Nky9UBxeuadSSzCNYpwfUueQBdQPEaTXmLH4Tkmbv39
+hi: =
+
+# /features/
+en: More features – Beeswax
+hi: और सुविधाएं – Beeswax
+en: Schedules, user profiles, recovery and extra settings in Beeswax.
+hi: Beeswax में शेड्यूल, उपयोगकर्ता प्रोफ़ाइल, रिकवरी और अतिरिक्त सेटिंग।
+en: More features
+hi: और सुविधाएं
+en: Scheduled blocks, recovery, and more restrictions.
+hi: शेड्यूल किए गए ब्लॉक, रिकवरी और कुछ और पाबंदियां।
+en: Scheduled blocks
+hi: शेड्यूल किए गए ब्लॉक
+en: Block chosen apps during a time window. While blocked, they are greyed out and can't be opened. Turn on Lock date and time so changing the clock can't get around a scheduled block.
+hi: चुने हुए ऐप किसी तय समय में ब्लॉक करें। ब्लॉक रहने के दौरान वे धूसर दिखते हैं और खोले नहीं जा सकते। "Lock date and time" चालू करें, ताकि घड़ी बदलकर शेड्यूल किए गए ब्लॉक से बचा न जा सके।
+en: Lost code recovery
+hi: खोए कोड की रिकवरी ("Lost code recovery")
+en: Turn it on in More settings and choose a wait. If you lose your lock code, tap Lost code to start the wait, and when it ends, set a new code. Without it, a factory reset is the way back in.
+hi: इसे "More settings" में चालू करें और इंतज़ार का समय चुनें। अगर आपका लॉक कोड खो जाए, तो इंतज़ार शुरू करने के लिए "Lost code" पर टैप करें, और इंतज़ार ख़त्म होने पर नया कोड सेट करें। इसके बिना वापस अंदर आने का रास्ता सिर्फ़ फ़ैक्ट्री रीसेट है।
+en: Block factory reset
+hi: फ़ैक्ट्री रीसेट ब्लॉक करें ("Block factory reset")
+en: Prevent a factory reset from Android Settings. A factory reset from the phone's recovery screen remains possible as this is impossible for any device owner app to block. The only way to block a factory reset through recovery mode would be a custom operating system.
+hi: Android सेटिंग से फ़ैक्ट्री रीसेट रोकें। फ़ोन की रिकवरी स्क्रीन से फ़ैक्ट्री रीसेट फिर भी हो सकता है, क्योंकि कोई भी डिवाइस ओनर ऐप उसे ब्लॉक नहीं कर सकता। रिकवरी मोड से फ़ैक्ट्री रीसेट रोकने का एकमात्र तरीका कोई कस्टम ऑपरेटिंग सिस्टम होगा।
+en: Lock private DNS
+hi: प्राइवेट DNS बदलने से रोकें ("Lock private DNS")
+en: Keep the private DNS host you chose in Android Settings, such as a filtering service. Set a host before turning this on. An allowed VPN app may replace it.
+hi: Android सेटिंग में आपका चुना हुआ निजी डीएनएस होस्ट, जैसे कोई फ़िल्टरिंग सर्विस, बदला न जा सके। इसे चालू करने से पहले कोई होस्ट सेट करें। अनुमति वाला कोई VPN ऐप उसकी जगह ले सकता है।
+en: User profiles
+hi: उपयोगकर्ता प्रोफ़ाइल
+en: Create another user from More settings in the Owner profile. It starts as a copy of the Owner profile, with the same lock code, blocked apps, scheduled blocks and Lost code recovery.
+hi: ओनर प्रोफ़ाइल में "More settings" से दूसरा उपयोगकर्ता बनाएं। वह ओनर प्रोफ़ाइल की कॉपी के रूप में शुरू होता है, उसी लॉक कोड, ब्लॉक किए गए ऐप, शेड्यूल किए गए ब्लॉक और खोए कोड की रिकवरी के साथ।
+en: Allow developer options
+hi: डेवलपर के लिए सेटिंग और टूल की अनुमति दें ("Allow developer options")
+en: Developer options are blocked by default when you activate Beeswax to prevent added attack surface and users forgetting to turn them off. You may allow them if you want through this switch in More settings.
+hi: Beeswax चालू करने पर डेवलपर के लिए सेटिंग और टूल डिफ़ॉल्ट रूप से ब्लॉक हो जाते हैं, ताकि हमले का दायरा न बढ़े और कोई उन्हें बंद करना न भूले। चाहें तो आप "More settings" में इस स्विच से उनकी अनुमति दे सकते हैं।
+
+# /setup/
+en: Setup – Beeswax
+hi: सेटअप – Beeswax
+en: How to set up Beeswax.
+hi: Beeswax सेट अप करने का तरीका।
+en: You need a phone with Android 13 or newer, and ADB on a computer or on the phone itself.
+hi: आपको Android 13 या उसके बाद के वर्शन वाला फ़ोन चाहिए, और कंप्यूटर पर या ख़ुद फ़ोन पर ADB।
+en: Remove every account, other user profile and Private Space from your phone, or factory reset it.
+hi: अपने फ़ोन से हर अकाउंट, दूसरी उपयोगकर्ता प्रोफ़ाइल और निजी स्पेस हटाएं, या उसे फ़ैक्ट्री रीसेट करें।
+en: Install Beeswax.
+hi: Beeswax इंस्टॉल करें।
+en: Turn on Developer options: in Settings → About phone, tap Build number seven times.
+hi: डेवलपर के लिए सेटिंग और टूल चालू करें: सेटिंग → फ़ोन के बारे में में जाकर, बिल्ड नंबर पर सात बार टैप करें।
+en: Connect ADB, from a computer or from the phone itself. See <a href="#connecting-adb">Connecting ADB</a> below.
+hi: कंप्यूटर से या ख़ुद फ़ोन से ADB कनेक्ट करें। नीचे <a href="#connecting-adb">ADB कनेक्ट करना</a> देखें।
+en: Run this command to activate Beeswax as the device owner:<div class="copyable"><button class="copy" type="button" data-copy="cmd" aria-label="Copy" hidden=""><svg class="idle" aria-hidden="true"><use href="#copy"></use></svg><svg class="done" aria-hidden="true"><use href="#tick"></use></svg></button><pre id="cmd">adb shell dpm set-device-owner org.getflourish.beeswax/.Receiver</pre></div>Beeswax now lists your apps.
+hi: Beeswax को डिवाइस ओनर के रूप में चालू करने के लिए यह कमांड चलाएं:<div class="copyable"><button class="copy" type="button" data-copy="cmd" aria-label="कॉपी करें" hidden=""><svg class="idle" aria-hidden="true"><use href="#copy"></use></svg><svg class="done" aria-hidden="true"><use href="#tick"></use></svg></button><pre id="cmd">adb shell dpm set-device-owner org.getflourish.beeswax/.Receiver</pre></div>अब Beeswax आपके ऐप की सूची दिखाएगा।
+en: Beeswax turns off ADB and blocks Developer options as soon as you activate it, so you don't need to turn them off yourself.
+hi: चालू होते ही Beeswax, ADB बंद कर देता है और डेवलपर के लिए सेटिंग और टूल ब्लॉक कर देता है, इसलिए आपको उन्हें ख़ुद बंद करने की ज़रूरत नहीं।
+en: In Beeswax, switch off every app you want blocked and configure the additional settings you want.
+hi: Beeswax में, हर उस ऐप का स्विच बंद करें जिसे आप ब्लॉक करना चाहते हैं, और अपनी पसंद की अतिरिक्त सेटिंग करें।
+en: Tap Lock, save the lock code, type it back and tap Lock again. Save it somewhere you can't easily get to, or give it to someone you trust.
+hi: "Lock" पर टैप करें, लॉक कोड सेव करें, उसे दोबारा टाइप करें और फिर से "Lock" पर टैप करें। उसे ऐसी जगह सेव करें जहां आप आसानी से न पहुंच सकें, या किसी भरोसेमंद व्यक्ति को दे दें।
+en: Congrats, you're done! The apps you switched off can no longer be opened without your lock code. See the <a href="/faq/">FAQ</a>&nbsp;if you have any questions and don't hesitate to open an issue or contact me if you're having trouble.
+hi: बधाई हो, काम पूरा! आपने जिन ऐप को बंद किया है, वे अब लॉक कोड के बिना नहीं खुल सकते। कोई सवाल हो तो <a href="/faq/">सवाल-जवाब</a>&nbsp;देखें, और कोई दिक्कत आए तो बेझिझक issue खोलें या मुझसे संपर्क करें।
+en: Connecting ADB
+hi: ADB कनेक्ट करना
+en: USB Debugging
+hi: यूएसबी डीबगिंग
+en: Install <a href="https://developer.android.com/tools/releases/platform-tools">ADB</a> on your computer.
+hi: अपने कंप्यूटर पर <a href="https://developer.android.com/tools/releases/platform-tools">ADB</a> इंस्टॉल करें।
+en: On the phone, turn on Settings → System → Developer options → USB debugging.
+hi: फ़ोन पर सेटिंग → सिस्टम → डेवलपर के लिए सेटिंग और टूल → यूएसबी डीबगिंग चालू करें।
+en: Connect the phone with a USB cable, and tap Allow on the phone.
+hi: फ़ोन को यूएसबी केबल से कनेक्ट करें, और फ़ोन पर "अनुमति दें" पर टैप करें।
+en: Open a terminal on the computer (Command Prompt on Windows) and run step 5's command there.
+hi: कंप्यूटर पर टर्मिनल खोलें (Windows पर कमांड प्रॉम्प्ट) और वहां स्टेप 5 की कमांड चलाएं।
+en: Wireless Debugging
+hi: वायरलेस डीबगिंग
+en: No cable. The phone and computer need to be on the same Wi-Fi.&nbsp;
+hi: केबल की ज़रूरत नहीं। फ़ोन और कंप्यूटर एक ही Wi-Fi पर होने चाहिए।&nbsp;
+en: If you use a VPN on your Android, turn off Block Connections without VPN in VPN settings and enable local network access in your VPN app. Alternatively turn it off temporarily.
+hi: अगर आप अपने Android पर VPN इस्तेमाल करते हैं, तो VPN सेटिंग में "VPN के बिना कनेक्शन ब्लॉक करें" बंद करें और अपने VPN ऐप में लोकल नेटवर्क एक्सेस चालू करें। या फिर कुछ देर के लिए VPN बंद कर दें।
+en: Install <a href="https://developer.android.com/tools/releases/platform-tools">ADB</a> on your computer, and open a terminal (Command Prompt on Windows).
+hi: अपने कंप्यूटर पर <a href="https://developer.android.com/tools/releases/platform-tools">ADB</a> इंस्टॉल करें, और टर्मिनल खोलें (Windows पर कमांड प्रॉम्प्ट)।
+en: On the phone, turn on Settings → System → Developer options → Wireless debugging, then tap Pair device with pairing code.
+hi: फ़ोन पर सेटिंग → सिस्टम → डेवलपर के लिए सेटिंग और टूल → वायरलेस डीबगिंग चालू करें, फिर "पेयरिंग कोड की मदद से डिवाइस को पेयर करें" पर टैप करें।
+en: On the computer, run <code>adb pair</code> followed by the IP address and port shown under the code, then type the code.
+hi: कंप्यूटर पर <code>adb pair</code> चलाएं, उसके बाद कोड के नीचे दिखाया गया IP पता और पोर्ट लिखें, फिर कोड टाइप करें।
+en: Run <code>adb connect</code> followed by the IP address and port under "IP address &amp; Port" on the Wireless debugging screen.
+hi: <code>adb connect</code> चलाएं, उसके बाद वायरलेस डीबगिंग स्क्रीन पर "IP पता और पोर्ट" के नीचे दिया IP पता और पोर्ट लिखें।
+en: Run step 5's command.
+hi: स्टेप 5 की कमांड चलाएं।
+en: Without a computer
+hi: कंप्यूटर के बिना
+en: You can use <a href="https://f-droid.org/packages/com.termux/">Termux</a>, a terminal app, and wireless debugging to activate Beeswax without a second device.
+hi: दूसरे डिवाइस के बिना Beeswax चालू करने के लिए आप टर्मिनल ऐप <a href="https://f-droid.org/packages/com.termux/">Termux</a> और वायरलेस डीबगिंग का इस्तेमाल कर सकते हैं।
+en: Install Termux, open it and run <code>pkg install android-tools</code>.
+hi: Termux इंस्टॉल करें, उसे खोलें और <code>pkg install android-tools</code> चलाएं।
+en: Turn on Settings → System → Developer options → Wireless debugging.
+hi: सेटिंग → सिस्टम → डेवलपर के लिए सेटिंग और टूल → वायरलेस डीबगिंग चालू करें।
+en: Put Settings and Termux side by side in split screen. In Wireless debugging, tap Pair device with pairing code. In Termux, run <code>adb pair localhost:</code> followed by the port shown under the code, then type the code.
+hi: स्प्लिट स्क्रीन में सेटिंग और Termux को साथ-साथ रखें। वायरलेस डीबगिंग में "पेयरिंग कोड की मदद से डिवाइस को पेयर करें" पर टैप करें। Termux में <code>adb pair localhost:</code> चलाएं, उसके बाद कोड के नीचे दिखाया गया पोर्ट लिखें, फिर कोड टाइप करें।
+en: Run <code>adb connect localhost:</code> followed by the port under "IP address &amp; Port" on the Wireless debugging screen.
+hi: <code>adb connect localhost:</code> चलाएं, उसके बाद वायरलेस डीबगिंग स्क्रीन पर "IP पता और पोर्ट" के नीचे दिया पोर्ट लिखें।
+en: Run step 5's command in Termux.
+hi: Termux में स्टेप 5 की कमांड चलाएं।
+
+# /faq/
+en: FAQ – Beeswax
+hi: अक्सर पूछे जाने वाले सवाल – Beeswax
+en: Answers to common questions about Beeswax.
+hi: Beeswax के बारे में आम सवालों के जवाब।
+en: You need ADB during setup. You can use a computer with wireless debugging, USB debugging, or on your phone directly with Termux.
+hi: सेटअप के दौरान आपको ADB चाहिए। आप वायरलेस डीबगिंग या यूएसबी डीबगिंग के साथ कंप्यूटर इस्तेमाल कर सकते हैं, या Termux से सीधे अपने फ़ोन पर।
+en: How do I allow or block an app later?<span class="plus" aria-hidden="true"></span>
+hi: बाद में किसी ऐप को अनुमति कैसे दूं या ब्लॉक कैसे करूं?<span class="plus" aria-hidden="true"></span>
+en: Open Beeswax, enter your lock code, tap Unlock and flip the app's switch. New apps are blocked when you install them, and you allow them the same way.
+hi: Beeswax खोलें, अपना लॉक कोड डालें, "Unlock" पर टैप करें और ऐप का स्विच बदलें। नए ऐप इंस्टॉल होते ही ब्लॉक हो जाते हैं, और उन्हें भी इसी तरह अनुमति दी जाती है।
+en: Links that would open in a browser don't open if you've blocked all browsers.
+hi: अगर आपने सारे ब्राउज़र ब्लॉक कर दिए हैं, तो ब्राउज़र में खुलने वाले लिंक नहीं खुलते।
+en: Apps with a built-in browser, like a help link or an in-app browser, may still open websites. The vast majority of websites do not allow this bypass and this practice is recommended against by Android's security guidelines.
+hi: जिन ऐप में अपना ब्राउज़र होता है, जैसे कोई हेल्प लिंक या ऐप के अंदर का ब्राउज़र, वे फिर भी वेबसाइटें खोल सकते हैं। ज़्यादातर वेबसाइटें इस तरह बचने नहीं देतीं, और Android के सुरक्षा दिशानिर्देश भी इस तरीके के ख़िलाफ़ सलाह देते हैं।
+en: Was Beeswax built with AI?<span class="plus" aria-hidden="true"></span>
+hi: क्या Beeswax AI से बनाया गया है?<span class="plus" aria-hidden="true"></span>
+en: Yes. Beeswax was developed with frontier AI like Claude Opus 5.5 and GPT 6.2 Sol. It has been reviewed multiple times and all issues have been fixed or found inconsequential. Every release has its full functionality tested on real phones.
+hi: हां। Beeswax को Claude Opus 5.5 और GPT 6.2 Sol जैसे सबसे उन्नत AI के साथ बनाया गया है। इसकी कई बार समीक्षा हुई है और सभी समस्याएं ठीक कर दी गई हैं या मामूली पाई गई हैं। हर रिलीज़ की पूरी कार्यक्षमता असली फ़ोन पर टेस्ट की जाती है।
+en: Is Beeswax secure?<span class="plus" aria-hidden="true"></span>
+hi: क्या Beeswax सुरक्षित है?<span class="plus" aria-hidden="true"></span>
+en: Yes. Beeswax uses the intended way to restrict devices on Android. It's tiny and only does what it says. See more info in <a href="/privacy/">Privacy and security</a>.
+hi: हां। Beeswax डिवाइस पर पाबंदी लगाने के लिए Android का इसी काम के लिए बना तरीका इस्तेमाल करता है। यह बहुत छोटा है और सिर्फ़ वही करता है जो बताता है। ज़्यादा जानकारी <a href="/privacy/">निजता और सुरक्षा</a> में देखें।
+en: Is Beeswax privacy respecting?<span class="plus" aria-hidden="true"></span>
+hi: क्या Beeswax निजता का सम्मान करता है?<span class="plus" aria-hidden="true"></span>
+en: Yes. There's absolutely no telemetry and no network access.
+hi: हां। इसमें बिल्कुल भी टेलीमेट्री नहीं है और कोई नेटवर्क एक्सेस नहीं है।
+en: What are the risks?<span class="plus" aria-hidden="true"></span>
+hi: इसके जोखिम क्या हैं?<span class="plus" aria-hidden="true"></span>
+en: One risk with Beeswax, and device-owner apps in general, is the amount of trust you have to put in them. Device-owner apps are given a huge number of abilities by Android. Beeswax uses only the few listed in <a href="/privacy/#device-management-apis-used">Privacy and security</a>, and they are undone cleanly if you deactivate it. There's no prompt for them, unlike certain permissions in regular apps.
+hi: Beeswax और आम तौर पर डिवाइस ओनर ऐप का एक जोखिम यह है कि आपको उन पर काफ़ी भरोसा करना पड़ता है। Android, डिवाइस ओनर ऐप को बहुत सारी क्षमताएं देता है। Beeswax उनमें से सिर्फ़ वे कुछ इस्तेमाल करता है जो <a href="/privacy/#device-management-apis-used">निजता और सुरक्षा</a> में लिखी हैं, और Beeswax को "Deactivate" करने पर वे पूरी तरह हट जाती हैं। आम ऐप की कुछ अनुमतियों से अलग, इनके लिए कोई प्रॉम्प्ट नहीं आता।
+en: Will I always need ADB to activate Beeswax?<span class="plus" aria-hidden="true"></span>
+hi: क्या Beeswax चालू करने के लिए मुझे हमेशा ADB की ज़रूरत होगी?<span class="plus" aria-hidden="true"></span>
+en: In the future, depending on GrapheneOS, Beeswax will be updated so you can install it and make it the device owner without ADB, through QR code provisioning during initial device setup (<a href="https://github.com/GrapheneOS/platform_packages_apps_SetupWizard2/issues/35">issue</a> / <a href="https://github.com/GrapheneOS/platform_packages_apps_SetupWizard2/pull/51">pull request</a>). You can add reactions to the issue to show support, but please only comment if you have something meaningful to add.
+hi: आगे चलकर, GrapheneOS पर निर्भर करते हुए, Beeswax को अपडेट किया जाएगा ताकि आप उसे ADB के बिना, डिवाइस के शुरुआती सेटअप के दौरान QR कोड से इंस्टॉल करके डिवाइस ओनर बना सकें (<a href="https://github.com/GrapheneOS/platform_packages_apps_SetupWizard2/issues/35">issue</a> / <a href="https://github.com/GrapheneOS/platform_packages_apps_SetupWizard2/pull/51">pull request</a>)। समर्थन दिखाने के लिए आप issue पर रिएक्शन जोड़ सकते हैं, लेकिन कमेंट तभी करें जब आपके पास जोड़ने को कोई काम की बात हो।
+en: You should use Apple Configurator (<a href="https://redlib.catsarch.com/r/nosurf/comments/1731ozp/how_to_turn_your_your_iphone_into_dumb_phone/">guide1</a> / <a href="https://stopa.io/post/297">guide2</a>) to manage your devices, remove the browser and prevent new app installs. A macOS device and a factory reset of your iPhone/iPad are required for the initial setup.
+hi: अपने डिवाइस मैनेज करने, ब्राउज़र हटाने और नए ऐप इंस्टॉल होने से रोकने के लिए Apple Configurator (<a href="https://redlib.catsarch.com/r/nosurf/comments/1731ozp/how_to_turn_your_your_iphone_into_dumb_phone/">गाइड 1</a> / <a href="https://stopa.io/post/297">गाइड 2</a>) इस्तेमाल करें। शुरुआती सेटअप के लिए एक macOS डिवाइस चाहिए और आपके iPhone/iPad को फ़ैक्ट्री रीसेट करना होगा।
+
+# /privacy/
+en: Privacy and security – Beeswax
+hi: निजता और सुरक्षा – Beeswax
+en: Beeswax collects and shares no personal data. The Android APIs it uses, its risks, and how to verify a release.
+hi: Beeswax कोई निजी डेटा इकट्ठा या शेयर नहीं करता। यह कौन-से Android API इस्तेमाल करता है, इसके जोखिम, और किसी रिलीज़ को वेरिफ़ाई कैसे करें।
+en: Beeswax collects and shares no personal data. It has no telemetry, one permission, and no network access. It has reproducible builds so you can verify the source code is what runs on your device.
+hi: Beeswax कोई निजी डेटा इकट्ठा या शेयर नहीं करता। इसमें कोई टेलीमेट्री नहीं, सिर्फ़ एक अनुमति, और कोई नेटवर्क एक्सेस नहीं है। इसके बिल्ड रीप्रोड्यूसिबल हैं, ताकि आप वेरिफ़ाई कर सकें कि आपके डिवाइस पर चल रहा ऐप इसी पब्लिक सोर्स कोड से बना है।
+en: On this page
+hi: इस पेज पर
+en: <svg aria-hidden="true"><use href="#arrow"></use></svg>Risks to using Beeswax
+hi: <svg aria-hidden="true"><use href="#arrow"></use></svg>Beeswax इस्तेमाल करने के जोखिम
+en: <svg aria-hidden="true"><use href="#arrow"></use></svg>Verifying a release
+hi: <svg aria-hidden="true"><use href="#arrow"></use></svg>रिलीज़ वेरिफ़ाई करना
+en: <svg aria-hidden="true"><use href="#arrow"></use></svg>Reproducible builds
+hi: <svg aria-hidden="true"><use href="#arrow"></use></svg>रीप्रोड्यूसिबल बिल्ड
+en: <svg aria-hidden="true"><use href="#arrow"></use></svg>GrapheneOS's notes
+hi: <svg aria-hidden="true"><use href="#arrow"></use></svg>GrapheneOS के नोट्स
+en: <svg aria-hidden="true"><use href="#arrow"></use></svg>Device management APIs used
+hi: <svg aria-hidden="true"><use href="#arrow"></use></svg>इस्तेमाल किए गए डिवाइस मैनेजमेंट API
+en: <svg aria-hidden="true"><use href="#arrow"></use></svg>APIs used to read the phone
+hi: <svg aria-hidden="true"><use href="#arrow"></use></svg>फ़ोन की जानकारी पढ़ने वाले API
+en: Risks to using Beeswax
+hi: Beeswax इस्तेमाल करने के जोखिम
+en: Beeswax is a device-owner app, which gives it powers far beyond a normal app. Beeswax uses only those listed below, but a future update could, for example, make Beeswax wipe your device. This is a risk with all device owner apps. Beeswax supports reproducible builds and has all device management APIs that are used documented below.
+hi: Beeswax एक डिवाइस ओनर ऐप है, जिससे उसे आम ऐप से कहीं ज़्यादा ताक़त मिलती है। Beeswax सिर्फ़ नीचे लिखी ताक़तें इस्तेमाल करता है, लेकिन भविष्य का कोई अपडेट, उदाहरण के लिए, Beeswax से आपका डिवाइस मिटवा सकता है। यह जोखिम सभी डिवाइस ओनर ऐप के साथ है। Beeswax रीप्रोड्यूसिबल बिल्ड सपोर्ट करता है और इस्तेमाल किए गए सभी डिवाइस मैनेजमेंट API नीचे लिखे गए हैं।
+en: If the lock code is lost while Beeswax is locked, unblocking apps or allowing new apps requires a factory reset, unless Lost code recovery was turned on beforehand.
+hi: अगर Beeswax लॉक रहते लॉक कोड खो जाए, तो ऐप अनब्लॉक करने या नए ऐप को अनुमति देने के लिए फ़ैक्ट्री रीसेट करना पड़ेगा, जब तक कि खोए कोड की रिकवरी पहले से चालू न की गई हो।
+en: By using Beeswax, you're using Android in a non-standard way. Beeswax blocks browsers by default, including the built-in browser. GrapheneOS recognizes device owners as the standard way to manage devices, and ADB is currently the only way to set one up. [1]
+hi: Beeswax इस्तेमाल करके आप Android को गैर-मानक तरीके से इस्तेमाल कर रहे हैं। Beeswax डिफ़ॉल्ट रूप से ब्राउज़र ब्लॉक करता है, फ़ोन में पहले से मौजूद ब्राउज़र भी। GrapheneOS डिवाइस ओनर को डिवाइस मैनेज करने का मानक तरीका मानता है, और फ़िलहाल डिवाइस ओनर सेट करने का एकमात्र तरीका ADB है। [1]
+en: Verifying a release
+hi: रिलीज़ वेरिफ़ाई करना
+en: Use an app verifier&nbsp;with the package name and hash below. Beeswax has been <a href="https://github.com/privacyguides/verified-apps/issues/7308">domain verified</a> and <a href="https://github.com/privacyguides/verified-apps/issues/7307">submitted</a> to Privacy Guides' <a href="https://github.com/privacyguides/verified-apps">verified-apps</a> database.
+hi: नीचे दिए पैकेज नाम और हैश के साथ किसी ऐप वेरिफ़ायर&nbsp;का इस्तेमाल करें। Beeswax का <a href="https://github.com/privacyguides/verified-apps/issues/7308">डोमेन वेरिफ़ाई</a> हो चुका है और उसे Privacy Guides के <a href="https://github.com/privacyguides/verified-apps">verified-apps</a> डेटाबेस में <a href="https://github.com/privacyguides/verified-apps/issues/7307">भेजा गया</a> है।
+en: Reproducible builds
+hi: रीप्रोड्यूसिबल बिल्ड
+en: By reproducing Beeswax you can confirm that the released APK was built from the public source code. Your build will match the release in every file; only the signature differs.
+hi: Beeswax को रीप्रोड्यूस करके आप पुष्टि कर सकते हैं कि रिलीज़ किया गया APK पब्लिक सोर्स कोड से ही बना है। आपका बिल्ड हर फ़ाइल में रिलीज़ से मेल खाएगा; सिर्फ़ सिग्नेचर अलग होगा।
+en: Being open source with reproducible builds doesn't mean a third party has checked that the code is safe or that the builds match.
+hi: ओपन सोर्स होने और रीप्रोड्यूसिबल बिल्ड होने का मतलब यह नहीं कि किसी तीसरे पक्ष ने जांच ली है कि कोड सुरक्षित है या बिल्ड मेल खाते हैं।
+en: You need:
+hi: आपको चाहिए:
+en: JDK 21, for example <a href="https://adoptium.net/temurin/releases/?version=21">Temurin 21</a>. If you have more than one Java installed, set <code>JAVA_HOME</code> to the Java 21 folder. Check that <code>java -version</code> shows 21.
+hi: JDK 21, उदाहरण के लिए <a href="https://adoptium.net/temurin/releases/?version=21">Temurin 21</a>। अगर आपके पास एक से ज़्यादा Java इंस्टॉल हैं, तो <code>JAVA_HOME</code> को Java 21 के फ़ोल्डर पर सेट करें। जांच लें कि <code>java -version</code> 21 दिखाता है।
+en: <a href="https://services.gradle.org/distributions/gradle-9.5.1-bin.zip">Gradle 9.5.1</a>, unzipped, with its <code>bin</code> folder on your <code>PATH</code> so the <code>gradle</code> command works. Package managers usually install a newer version, which won't match.
+hi: <a href="https://services.gradle.org/distributions/gradle-9.5.1-bin.zip">Gradle 9.5.1</a>, अनज़िप किया हुआ, और उसका <code>bin</code> फ़ोल्डर आपके <code>PATH</code> में हो ताकि <code>gradle</code> कमांड काम करे। पैकेज मैनेजर आम तौर पर नया वर्शन इंस्टॉल करते हैं, जो मेल नहीं खाएगा।
+en: The Android SDK with platform 37.0 and build-tools 37.0.0, from Android Studio or Google's <a href="https://developer.android.com/studio#command-line-tools-only">command-line tools</a>. Set <code>ANDROID_HOME</code> to the SDK folder. With the command-line tools, install the parts with <code>sdkmanager --sdk_root=&quot;$ANDROID_HOME&quot; &quot;platforms;android-37.0&quot; &quot;build-tools;37.0.0&quot;</code>.
+hi: Android Studio से या Google के <a href="https://developer.android.com/studio#command-line-tools-only">कमांड-लाइन टूल</a> से, प्लैटफ़ॉर्म 37.0 और build-tools 37.0.0 वाला Android SDK। <code>ANDROID_HOME</code> को SDK फ़ोल्डर पर सेट करें। कमांड-लाइन टूल के साथ, ये हिस्से <code>sdkmanager --sdk_root=&quot;$ANDROID_HOME&quot; &quot;platforms;android-37.0&quot; &quot;build-tools;37.0.0&quot;</code> से इंस्टॉल करें।
+en: Get the source for the release and build it:
+hi: रिलीज़ का सोर्स लें और उसे बिल्ड करें:
+en: Download <code>Beeswax-1.04.apk</code> from the <a href="https://github.com/flourish-today/beeswax/releases/tag/v1.04">v1.04 release</a> into the <code>beeswax</code> folder.
+hi: <a href="https://github.com/flourish-today/beeswax/releases/tag/v1.04">v1.04 रिलीज़</a> से <code>Beeswax-1.04.apk</code> को <code>beeswax</code> फ़ोल्डर में डाउनलोड करें।
+en: Unpack both APKs and compare them:
+hi: दोनों APK अनपैक करें और उनकी तुलना करें:
+en: If it prints <code>MATCH</code>, the release contains exactly what you built.
+hi: अगर यह <code>MATCH</code> दिखाए, तो रिलीज़ में ठीक वही है जो आपने बिल्ड किया।
+en: Please consider sharing the result in an <a href="https://github.com/flourish-today/beeswax/issues">issue</a>.
+hi: कृपया नतीजा किसी <a href="https://github.com/flourish-today/beeswax/issues">issue</a> में शेयर करने के बारे में सोचें।
+en: GrapheneOS on device management
+hi: डिवाइस मैनेजमेंट पर GrapheneOS
+en: [1] Relevant GrapheneOS posts about apps like Beeswax. They are not specific to Beeswax but device management apps in general.
+hi: [1] Beeswax जैसे ऐप के बारे में GrapheneOS की प्रासंगिक पोस्ट। ये ख़ास तौर पर Beeswax के बारे में नहीं, बल्कि आम तौर पर डिवाइस मैनेजमेंट ऐप के बारे में हैं।
+en: Tweet 1 (August 2021)
+hi: ट्वीट 1 (अगस्त 2021)
+en: Device management APIs do work well already. You just need to grant those privileges to a device management app. It's possible Play supports it. We have no setup wizard integrating for setting a device policy manager as a device owner but that isn't an issue for work profiles.
+hi: डिवाइस मैनेजमेंट API पहले से ही अच्छी तरह काम करते हैं। बस आपको वे अधिकार किसी डिवाइस मैनेजमेंट ऐप को देने होते हैं। हो सकता है Play इसे सपोर्ट करता हो। डिवाइस पॉलिसी मैनेजर को डिवाइस ओनर के रूप में सेट करने के लिए हमारे सेटअप विज़ार्ड में कोई इंटीग्रेशन नहीं है, लेकिन वर्क प्रोफ़ाइल के लिए यह कोई समस्या नहीं है।
+en: Tweet 2 (February 2026)
+hi: ट्वीट 2 (फ़रवरी 2026)
+en: MDM apps are still sandboxed and can only do what's allowed by specific device management apps. ADB shell gives far more access than the device policy owner privileges. Just don't install and activate an app using APIs which mainly exist to disallow a bunch of functionality.
+hi: MDM ऐप अब भी सैंडबॉक्स में चलते हैं और सिर्फ़ वही कर सकते हैं जिसकी ख़ास डिवाइस मैनेजमेंट ऐप अनुमति देते हैं। ADB shell, डिवाइस पॉलिसी ओनर के अधिकारों से कहीं ज़्यादा एक्सेस देता है। बस ऐसा कोई ऐप इंस्टॉल और चालू न करें जो ऐसे API इस्तेमाल करता हो जो मुख्य रूप से ढेर सारी सुविधाएं बंद करने के लिए होते हैं।
+en: <svg aria-hidden="true"><use href="#doc"/></svg>Privacy policy
+hi: <svg aria-hidden="true"><use href="#doc"/></svg>प्राइवेसी पॉलिसी
+en: Device management APIs used
+hi: इस्तेमाल किए गए डिवाइस मैनेजमेंट API
+en: Beeswax uses its Device Owner capability responsibly by only using these Device Management APIs it needs to function:
+hi: Beeswax अपनी डिवाइस ओनर क्षमता का ज़िम्मेदारी से इस्तेमाल करता है, और सिर्फ़ ये डिवाइस मैनेजमेंट API इस्तेमाल करता है जो उसे काम करने के लिए चाहिए:
+en: All 14 APIs<span class="plus" aria-hidden="true"></span>
+hi: सभी 14 API<span class="plus" aria-hidden="true"></span>
+en: What it does
+hi: यह क्या करता है
+en: Android API
+hi: Android API
+en: When
+hi: कब
+en: Blocks adding unmanaged users through Settings
+hi: सेटिंग से बिना मैनेज किए गए उपयोगकर्ता जोड़ना ब्लॉक करता है
+en: <code>DevicePolicyManager.<wbr>addUserRestriction</code> with <code>DISALLOW_ADD_USER</code>
+hi: <code>DevicePolicyManager.<wbr>addUserRestriction</code>, <code>DISALLOW_ADD_USER</code> के साथ
+en: When you lock
+hi: जब आप लॉक करते हैं
+en: Blocks debugging features, so ADB can't be used to get around the lock
+hi: डीबगिंग सुविधाएं ब्लॉक करता है, ताकि ADB से लॉक को बायपास न किया जा सके
+en: <code>DevicePolicyManager.<wbr>addUserRestriction</code> and <code>clearUserRestriction</code> with <code>DISALLOW_DEBUGGING_FEATURES</code>
+hi: <code>DevicePolicyManager.<wbr>addUserRestriction</code> और <code>clearUserRestriction</code>, <code>DISALLOW_DEBUGGING_FEATURES</code> के साथ
+en: When Beeswax is activated, when you lock, and when you turn Allow developer options off or on
+hi: Beeswax चालू होने पर, जब आप लॉक करते हैं, और जब आप "Allow developer options" बंद या चालू करते हैं
+en: Blocks factory reset from Settings
+hi: सेटिंग से फ़ैक्ट्री रीसेट ब्लॉक करता है
+en: <code>DevicePolicyManager.<wbr>addUserRestriction</code> and <code>clearUserRestriction</code> with <code>DISALLOW_FACTORY_RESET</code>
+hi: <code>DevicePolicyManager.<wbr>addUserRestriction</code> और <code>clearUserRestriction</code>, <code>DISALLOW_FACTORY_RESET</code> के साथ
+en: When you turn Block factory reset on or off
+hi: जब आप "Block factory reset" चालू या बंद करते हैं
+en: Locks private DNS
+hi: प्राइवेट DNS को बदलने से रोकता है
+en: <code>DevicePolicyManager.<wbr>addUserRestriction</code> and <code>clearUserRestriction</code> with <code>DISALLOW_CONFIG_PRIVATE_DNS</code>
+hi: <code>DevicePolicyManager.<wbr>addUserRestriction</code> और <code>clearUserRestriction</code>, <code>DISALLOW_CONFIG_PRIVATE_DNS</code> के साथ
+en: When you turn Lock private DNS on or off
+hi: जब आप "Lock private DNS" चालू या बंद करते हैं
+en: Turns on automatic time and time zone, and prevents clock changes
+hi: अपने-आप सेट होने वाला समय और टाइम ज़ोन चालू करता है, और घड़ी बदलने से रोकता है
+en: <code>DevicePolicyManager.<wbr>setAutoTimeEnabled</code>, <code>setAutoTimeZoneEnabled</code>, <code>addUserRestriction</code> and <code>clearUserRestriction</code> with <code>DISALLOW_CONFIG_DATE_TIME</code>
+hi: <code>DevicePolicyManager.<wbr>setAutoTimeEnabled</code>, <code>setAutoTimeZoneEnabled</code>, <code>addUserRestriction</code> और <code>clearUserRestriction</code>, <code>DISALLOW_CONFIG_DATE_TIME</code> के साथ
+en: When you turn Lock date and time on or off
+hi: जब आप "Lock date and time" चालू या बंद करते हैं
+en: Creates a user managed by Beeswax, with all built-in apps and a copy of the Owner profile's lock code (its salt and hash), app choices, schedule and Lost code recovery
+hi: Beeswax से मैनेज होने वाला एक उपयोगकर्ता बनाता है, जिसमें फ़ोन के सभी बिल्ट-इन ऐप होते हैं और ओनर प्रोफ़ाइल के लॉक कोड (उसका salt और हैश), ऐप के चुनाव, शेड्यूल और खोए कोड की रिकवरी की कॉपी होती है
+en: When you create a user in More settings
+hi: जब आप "More settings" में उपयोगकर्ता बनाते हैं
+en: Blocks Private Space in a managed user on Android 15 and newer
+hi: Android 15 और उसके बाद के वर्शन पर, मैनेज किए गए उपयोगकर्ता में निजी स्पेस ब्लॉक करता है
+en: <code>DevicePolicyManager.<wbr>addUserRestriction</code> with <code>DISALLOW_ADD_PRIVATE_PROFILE</code>
+hi: <code>DevicePolicyManager.<wbr>addUserRestriction</code>, <code>DISALLOW_ADD_PRIVATE_PROFILE</code> के साथ
+en: When the user first starts
+hi: जब उपयोगकर्ता पहली बार शुरू होता है
+en: Blocks and allows apps
+hi: ऐप ब्लॉक करता है और उन्हें अनुमति देता है
+en: Blocks when you lock, switch an app off, or install an app while locked, and again when Guard starts. Allows when you switch an app on, and every app when you deactivate
+hi: ब्लॉक करता है: जब आप लॉक करते हैं, किसी ऐप का स्विच बंद करते हैं, या लॉक रहते कोई ऐप इंस्टॉल करते हैं, और Guard शुरू होने पर दोबारा। अनुमति देता है: जब आप किसी ऐप का स्विच चालू करते हैं, और Beeswax को "Deactivate" करने पर हर ऐप को
+en: Pauses scheduled apps, which stay on the home screen greyed out and can't be opened
+hi: शेड्यूल किए गए ऐप रोक देता है, जो होम स्क्रीन पर धूसर दिखते रहते हैं और खोले नहीं जा सकते
+en: During the schedule's window, while Use scheduled blocks is on
+hi: शेड्यूल के समय के दौरान, जब "Use scheduled blocks" चालू हो
+en: Stops a blocked or paused built-in app from being uninstalled, so "Uninstall updates" can't bring back an unblocked copy
+hi: ब्लॉक या रोके गए बिल्ट-इन ऐप को अनइंस्टॉल होने से रोकता है, ताकि "अपडेट अनइंस्टॉल करें" से उसकी अनब्लॉक कॉपी वापस न आ सके
+en: While the app is blocked or paused
+hi: जब तक ऐप ब्लॉक या रुका हुआ है
+en: Turns Guard, Beeswax's background service that watches for new apps, on and off
+hi: Guard को चालू और बंद करता है, जो Beeswax की बैकग्राउंड सर्विस है और नए ऐप पर नज़र रखती है
+en: <code>PackageManager.<wbr>setComponentEnabledSetting</code> (Guard only)
+hi: <code>PackageManager.<wbr>setComponentEnabledSetting</code> (सिर्फ़ Guard)
+en: On when you lock, off when you deactivate
+hi: लॉक करने पर चालू, "Deactivate" करने पर बंद
+en: Turns the backup service on, which Android turns off when a device owner is set
+hi: बैकअप सर्विस चालू करता है, जिसे डिवाइस ओनर सेट होने पर Android बंद कर देता है
+en: When Beeswax is activated, and whenever its screen opens or changes
+hi: Beeswax चालू होने पर, और जब भी उसकी स्क्रीन खुलती या बदलती है
+en: Lifts every restriction above that it set
+hi: ऊपर की सभी पाबंदियां हटाता है जो उसने लगाई थीं
+en: When you deactivate
+hi: जब आप Beeswax को "Deactivate" करते हैं
+en: Removes itself as device owner, or from a managed user
+hi: ख़ुद को डिवाइस ओनर के रूप में, या मैनेज किए गए उपयोगकर्ता से, हटाता है
+en: <code>DevicePolicyManager.<wbr>clearDeviceOwnerApp</code>, <code>clearProfileOwner</code>
+hi: <code>DevicePolicyManager.<wbr>clearDeviceOwnerApp</code>, <code>clearProfileOwner</code>
+en: APIs used to read the phone
+hi: फ़ोन की जानकारी पढ़ने वाले API
+en: These only read, and change nothing.
+hi: ये सिर्फ़ पढ़ते हैं, कुछ नहीं बदलते।
+en: All 12 APIs<span class="plus" aria-hidden="true"></span>
+hi: सभी 12 API<span class="plus" aria-hidden="true"></span>
+en: Lists the apps on your phone
+hi: आपके फ़ोन के ऐप की सूची बनाता है
+en: <code>PackageManager.<wbr>getInstalledPackages</code>, <code>PackageManager.<wbr>getPackageInfo</code>
+hi: <code>PackageManager.<wbr>getInstalledPackages</code>, <code>PackageManager.<wbr>getPackageInfo</code>
+en: Whenever Beeswax shows its list or blocks or allows apps
+hi: जब भी Beeswax अपनी सूची दिखाता है या ऐप ब्लॉक करता है या उन्हें अनुमति देता है
+en: Finds browsers (apps that call themselves a browser, and apps that can open any web link) and apps with a home screen icon, so built-in ones are listed too
+hi: ब्राउज़र (ऐसे ऐप जो ख़ुद को ब्राउज़र बताते हैं, और ऐसे ऐप जो कोई भी वेब लिंक खोल सकते हैं) और होम स्क्रीन आइकन वाले ऐप ढूंढता है, ताकि बिल्ट-इन ऐप भी सूची में आएं
+en: When Beeswax shows its list, and when you lock
+hi: जब Beeswax अपनी सूची दिखाता है, और जब आप लॉक करते हैं
+en: Shows each app's name and icon
+hi: हर ऐप का नाम और आइकन दिखाता है
+en: <code>ApplicationInfo.<wbr>loadLabel</code>, <code>ApplicationInfo.<wbr>loadIcon</code>
+hi: <code>ApplicationInfo.<wbr>loadLabel</code>, <code>ApplicationInfo.<wbr>loadIcon</code>
+en: When Beeswax shows its list
+hi: जब Beeswax अपनी सूची दिखाता है
+en: Finds the keyboards you've turned on, so they're never listed or blocked
+hi: आपके चालू किए गए कीबोर्ड ढूंढता है, ताकि वे कभी सूची में न आएं और ब्लॉक न हों
+en: Whenever Beeswax shows its list or blocks apps
+hi: जब भी Beeswax अपनी सूची दिखाता है या ऐप ब्लॉक करता है
+en: Finds Settings and the built-in phone, messaging and home screen apps in use, so they're never listed or blocked
+hi: सेटिंग ऐप, और इस्तेमाल में मौजूद बिल्ट-इन फ़ोन, मैसेज और होम स्क्रीन ऐप ढूंढता है, ताकि वे कभी सूची में न आएं और ब्लॉक न हों
+en: <code>TelecomManager.<wbr>getDefaultDialerPackage</code>, <code>Telephony.<wbr>Sms.getDefaultSmsPackage</code>, <code>PackageManager.<wbr>resolveActivity</code>, <code>PackageManager.<wbr>queryIntentActivities</code>
+hi: <code>TelecomManager.<wbr>getDefaultDialerPackage</code>, <code>Telephony.<wbr>Sms.getDefaultSmsPackage</code>, <code>PackageManager.<wbr>resolveActivity</code>, <code>PackageManager.<wbr>queryIntentActivities</code>
+en: Shows which apps are blocked, and finds every blocked app to allow it again
+hi: दिखाता है कि कौन-से ऐप ब्लॉक हैं, और हर ब्लॉक किए गए ऐप को ढूंढकर फिर से अनुमति देता है
+en: When Beeswax shows its list while locked, and when you deactivate
+hi: जब Beeswax लॉक रहते अपनी सूची दिखाता है, और जब आप Beeswax को "Deactivate" करते हैं
+en: Shows More settings' switches as Android has them
+hi: "More settings" के स्विच वैसे ही दिखाता है जैसे वे Android में हैं
+en: When More settings opens
+hi: जब "More settings" खुलती है
+en: Reads the private DNS set in Settings, so Lock private DNS can show it and refuse when none is set
+hi: सेटिंग में सेट किया गया निजी डीएनएस पढ़ता है, ताकि "Lock private DNS" उसे दिखा सके और कोई DNS सेट न होने पर चालू होने से मना कर दे
+en: <code>DevicePolicyManager.<wbr>getGlobalPrivateDnsMode</code>, <code>DevicePolicyManager.<wbr>getGlobalPrivateDnsHost</code>
+hi: <code>DevicePolicyManager.<wbr>getGlobalPrivateDnsMode</code>, <code>DevicePolicyManager.<wbr>getGlobalPrivateDnsHost</code>
+en: Finds which scheduled apps are paused, and every paused app to lift it
+hi: ढूंढता है कि शेड्यूल किए गए कौन-से ऐप रोके गए हैं, और हर रोके गए ऐप को ढूंढकर रोक हटाता है
+en: Every minute while the screen is on and Beeswax is locked, and when you deactivate
+hi: स्क्रीन चालू रहने और Beeswax लॉक रहने के दौरान हर मिनट, और जब आप Beeswax को "Deactivate" करते हैं
+en: Finds every app whose uninstall Beeswax blocked, to lift it
+hi: हर उस ऐप को ढूंढता है जिसका अनइंस्टॉल Beeswax ने ब्लॉक किया था, ताकि वह रोक हटाई जा सके
+en: Checks for other users before the first Lock
+hi: पहली बार लॉक करने से पहले दूसरे उपयोगकर्ताओं की जांच करता है
+en: When you tap Lock, and again when you confirm the code
+hi: जब आप "Lock" पर टैप करते हैं, और फिर कोड की पुष्टि करते समय
+en: Checks that Beeswax is the device owner, or manages this user
+hi: जांचता है कि Beeswax डिवाइस ओनर है, या इस उपयोगकर्ता को मैनेज करता है
+en: <code>DevicePolicyManager.<wbr>isDeviceOwnerApp</code>, <code>isProfileOwnerApp</code>
+hi: <code>DevicePolicyManager.<wbr>isDeviceOwnerApp</code>, <code>isProfileOwnerApp</code>
+en: Whenever Beeswax's screen opens or changes
+hi: जब भी Beeswax की स्क्रीन खुलती या बदलती है
+
+# /privacy-policy/
+en: Privacy policy – Beeswax
+hi: प्राइवेसी पॉलिसी – Beeswax
+en: What this website records about visits, where it goes and how long it's kept.
+hi: यह वेबसाइट विज़िट के बारे में क्या रिकॉर्ड करती है, वह जानकारी कहां जाती है और कितने समय तक रखी जाती है।
+en: Privacy policy
+hi: प्राइवेसी पॉलिसी
+en: Last updated: December 2, 2026
+hi: आख़िरी अपडेट: 2 दिसंबर 2026
+en: This is about this website. The Beeswax app collects nothing and shares nothing. See <a href="/privacy/">Privacy and security</a> for the app.
+hi: यह इस वेबसाइट के बारे में है। Beeswax ऐप कुछ भी इकट्ठा या शेयर नहीं करता। ऐप के लिए <a href="/privacy/">निजता और सुरक्षा</a> देखें।
+en: If your browser has Global Privacy Control (GPC) or Do Not Track (DNT) turned on, your visit is never replayed and your clicks and scrolling aren't recorded.
+hi: अगर आपके ब्राउज़र में Global Privacy Control (GPC) या Do Not Track (DNT) चालू है, तो आपकी विज़िट कभी रीप्ले नहीं होती और आपके क्लिक और स्क्रॉल रिकॉर्ड नहीं होते।
+en: What's recorded
+hi: क्या रिकॉर्ड होता है
+en: Which pages you visit, which site sent you here, and when.
+hi: आप कौन-से पेज देखते हैं, किस साइट से यहां आए, और कब।
+en: Your browser (like Chrome), system (like Windows), type of device, screen size and language.
+hi: आपका ब्राउज़र (जैसे Chrome), सिस्टम (जैसे Windows), डिवाइस का प्रकार, स्क्रीन का साइज़ और भाषा।
+en: Your rough location (country, region and city), worked out from your IP address.
+hi: आपकी अंदाज़न लोकेशन (देश, इलाका और शहर), जो आपके IP पते से निकाली जाती है।
+en: Where you click and how far you scroll, only shown mixed with everyone else's.
+hi: आप कहां क्लिक करते हैं और कितना स्क्रॉल करते हैं, जो सिर्फ़ बाकी सबके डेटा के साथ मिलाकर दिखाया जाता है।
+en: For about 1 in 5 visits, a replay of your visit: your mouse, scrolling and clicks. Anything you type is hidden.
+hi: लगभग हर 5 में से 1 विज़िट का रीप्ले: आपका माउस, स्क्रॉल और क्लिक। आप जो भी टाइप करते हैं, वह छिपा रहता है।
+en: What isn't recorded
+hi: क्या रिकॉर्ड नहीं होता
+en: Your IP address. It's only used to work out your rough location, to tell which cloud hosting company it belongs to, if any (where most bots run), and to recognise repeat visits for up to a month.
+hi: आपका IP पता। इसका इस्तेमाल सिर्फ़ आपकी अंदाज़न लोकेशन निकालने, यह पता करने कि वह किस क्लाउड होस्टिंग कंपनी का है, अगर किसी का है (जहां ज़्यादातर बॉट चलते हैं), और एक महीने तक दोबारा आने वाली विज़िट पहचानने के लिए होता है।
+en: No cookies.
+hi: कोई कुकी नहीं।
+en: Where it goes
+hi: जानकारी कहां जाती है
+en: To Umami, open source analytics on a private server. No analytics company gets it. Cloudflare, which hosts this site, passes it along.
+hi: Umami को, जो एक प्राइवेट सर्वर पर चलने वाला ओपन सोर्स एनालिटिक्स है। किसी एनालिटिक्स कंपनी को यह जानकारी नहीं मिलती। इस साइट को होस्ट करने वाली Cloudflare इसे आगे भेजती है।
+en: How long it's kept
+hi: कितने समय तक रखी जाती है
+en: Replays and clicks for 30 days. Everything else for 1 year or less.
+hi: रीप्ले और क्लिक 30 दिन तक। बाकी सब कुछ 1 साल या उससे कम।
+
+# /monero/
+en: Donate with Monero – Beeswax
+hi: Monero से दान करें – Beeswax
+en: Support Beeswax with a Monero donation, and why Monero.
+hi: Monero में दान देकर Beeswax का साथ दें, और जानें कि Monero ही क्यों।
+en: Donate with Monero
+hi: Monero से दान करें
+en: QR code for Beeswax's Monero address
+hi: Beeswax के Monero पते का QR कोड
+en: Monero address
+hi: Monero पता
+en: Why Monero?
+hi: Monero ही क्यों?
+en: “Privacy in an open society requires anonymous transaction systems. Until now, cash has been the primary such system.”
+hi: “एक खुले समाज में निजता के लिए गुमनाम लेनदेन वाले सिस्टम ज़रूरी हैं। अब तक नकद ही ऐसा मुख्य सिस्टम रहा है।”
+en: Eric Hughes, <a href="https://www.activism.net/cypherpunk/manifesto.html">A Cypherpunk's Manifesto</a> (1993)
+hi: Eric Hughes, <a href="https://www.activism.net/cypherpunk/manifesto.html">A Cypherpunk's Manifesto</a> (1993)
+en: Monero brings privacy to online payments. It's like cash but for the internet: low fees and super fast. It's mined on regular computers instead of specialized hardware, which keeps it decentralized.
+hi: Monero ऑनलाइन पेमेंट में निजता लाता है। यह इंटरनेट के लिए नकद जैसा है: कम फ़ीस और बहुत तेज़। इसे ख़ास हार्डवेयर के बजाय आम कंप्यूटर पर माइन किया जाता है, जिससे यह विकेंद्रीकृत रहता है।
+en: Most cryptocurrencies, like Bitcoin, are fully transparent. Anyone you pay can see your balance and history. Their communities focus on making their coin more valuable. Monero's community focuses on using it as money.
+hi: ज़्यादातर क्रिप्टोकरेंसी, जैसे Bitcoin, पूरी तरह पारदर्शी होती हैं। आप जिसे भी पेमेंट करते हैं, वह आपका बैलेंस और लेनदेन का इतिहास देख सकता है। उनके समुदाय अपने कॉइन की क़ीमत बढ़ाने पर ध्यान देते हैं। Monero का समुदाय इसे पैसे की तरह इस्तेमाल करने पर ध्यान देता है।
+en: What do I have to hide? Nobody cares about my purchases. Who cares what I buy?
+hi: मुझे क्या छिपाना है? किसी को मेरी ख़रीदारी से क्या मतलब? किसे फ़र्क़ पड़ता है कि मैं क्या ख़रीदता हूं?
+en: Would you let someone follow you around and write down everything you buy?
+hi: क्या आप किसी को अपना पीछा करने देंगे, जो आपकी ख़रीदी हर चीज़ लिखता जाए?
+en: Now what if they started keeping a file on you? And sold it to strangers?
+hi: और अगर वह आपकी एक फ़ाइल बनाने लगे? और उसे अजनबियों को बेच दे?
+en: This is already happening. Your bank, the card network, and advertisers see, store, and share your transactions. Real, fallible, corruptible humans review them. AI analyzes every purchase and predicts who your friends are, where you go, what you like, and who you're dating. It knows you better than your friends do.
+hi: यह पहले से हो रहा है। आपका बैंक, कार्ड नेटवर्क और विज्ञापनदाता आपके लेनदेन देखते हैं, स्टोर करते हैं और शेयर करते हैं। असली इंसान, जो ग़लती कर सकते हैं और भ्रष्ट हो सकते हैं, उनकी समीक्षा करते हैं। AI हर ख़रीदारी का विश्लेषण करता है और अंदाज़ा लगाता है कि आपके दोस्त कौन हैं, आप कहां जाते हैं, आपको क्या पसंद है, और आप किसे डेट कर रहे हैं। वह आपको आपके दोस्तों से बेहतर जानता है।
+en: Do you give your best friend lists of all your purchases and where you made them?&nbsp;
+hi: क्या आप अपने सबसे अच्छे दोस्त को अपनी सारी ख़रीदारी और उनकी जगहों की सूची देते हैं?&nbsp;
+en: Should companies who's only focus is making money off you know more about you than your best friend?
+hi: क्या उन कंपनियों को, जिनका एकमात्र मक़सद आपसे पैसा कमाना है, आपके बारे में आपके सबसे अच्छे दोस्त से ज़्यादा पता होना चाहिए?
+en: Monero is secure, confidential, and decentralized. No data breaches, no censorship. It's just money: always the same (fungible) and always available.
+hi: Monero सुरक्षित, गोपनीय और विकेंद्रीकृत है। कोई डेटा लीक नहीं, कोई सेंसरशिप नहीं। यह बस पैसा है: हमेशा एक जैसा (फ़ंजिबल) और हमेशा उपलब्ध।
+en: Monero means money, as it should have been.
+hi: Monero का मतलब ही "पैसा" है, जैसा पैसा हमेशा से होना चाहिए था।
+en: Official links
+hi: आधिकारिक लिंक
+en: The Monero Project
+hi: Monero प्रोजेक्ट
+en: Source Code
+hi: सोर्स कोड
+en: Third-party reviews
+hi: तीसरे पक्ष की समीक्षाएं
+en: Privacy Guides
+hi: =
+en: Comparison of payment methods
+hi: पेमेंट के तरीकों की तुलना
+en: Indexes
+hi: डायरेक्टरी
+en: donatemonero.org
+hi: =
+en: monero.eco
+hi: =
+en: KYCnot.me
+hi: =
+en: Monerica
+hi: =
+
+# /license/
+en: CC0 1.0 – Beeswax
+hi: =
+en: The public domain dedication Beeswax is released under, the Creative Commons CC0 1.0 Universal legal code.
+hi: वह पब्लिक डोमेन समर्पण जिसके तहत Beeswax रिलीज़ किया गया है: Creative Commons CC0 1.0 Universal का कानूनी टेक्स्ट।
+en: CC0 1.0 Universal
+hi: =
+en: Beeswax is dedicated to the public domain under the CC0 1.0.
+hi: Beeswax को CC0 1.0 के तहत पब्लिक डोमेन को समर्पित किया गया है।
+en: CREATIVE COMMONS CORPORATION IS NOT A LAW FIRM AND DOES NOT PROVIDE LEGAL SERVICES. DISTRIBUTION OF THIS DOCUMENT DOES NOT CREATE AN ATTORNEY-CLIENT RELATIONSHIP. CREATIVE COMMONS PROVIDES THIS INFORMATION ON AN "AS-IS" BASIS. CREATIVE COMMONS MAKES NO WARRANTIES REGARDING THE USE OF THIS DOCUMENT OR THE INFORMATION OR WORKS PROVIDED HEREUNDER, AND DISCLAIMS LIABILITY FOR DAMAGES RESULTING FROM THE USE OF THIS DOCUMENT OR THE INFORMATION OR WORKS PROVIDED HEREUNDER.
+hi: =
+en: Statement of Purpose
+hi: =
+en: The laws of most jurisdictions throughout the world automatically confer exclusive Copyright and Related Rights (defined below) upon the creator and subsequent owner(s) (each and all, an "owner") of an original work of authorship and/or a database (each, a "Work").
+hi: =
+en: Certain owners wish to permanently relinquish those rights to a Work for the purpose of contributing to a commons of creative, cultural and scientific works ("Commons") that the public can reliably and without fear of later claims of infringement build upon, modify, incorporate in other works, reuse and redistribute as freely as possible in any form whatsoever and for any purposes, including without limitation commercial purposes. These owners may contribute to the Commons to promote the ideal of a free culture and the further production of creative, cultural and scientific works, or to gain reputation or greater distribution for their Work in part through the use and efforts of others.
+hi: =
+en: For these and/or other purposes and motivations, and without any expectation of additional consideration or compensation, the person associating CC0 with a Work (the "Affirmer"), to the extent that he or she is an owner of Copyright and Related Rights in the Work, voluntarily elects to apply CC0 to the Work and publicly distribute the Work under its terms, with knowledge of his or her Copyright and Related Rights in the Work and the meaning and intended legal effect of CC0 on those rights.
+hi: =
+en: 1. Copyright and Related Rights
+hi: =
+en: A Work made available under CC0 may be protected by copyright and related or neighboring rights ("Copyright and Related Rights"). Copyright and Related Rights include, but are not limited to, the following:
+hi: =
+en: the right to reproduce, adapt, distribute, perform, display, communicate, and translate a Work;
+hi: =
+en: moral rights retained by the original author(s) and/or performer(s);
+hi: =
+en: publicity and privacy rights pertaining to a person's image or likeness depicted in a Work;
+hi: =
+en: rights protecting against unfair competition in regards to a Work, subject to the limitations in paragraph 4(a), below;
+hi: =
+en: rights protecting the extraction, dissemination, use and reuse of data in a Work;
+hi: =
+en: database rights (such as those arising under Directive 96/9/EC of the European Parliament and of the Council of 11 March 1996 on the legal protection of databases, and under any national implementation thereof, including any amended or successor version of such directive); and
+hi: =
+en: other similar, equivalent or corresponding rights throughout the world based on applicable law or treaty, and any national implementations thereof.
+hi: =
+en: 2. Waiver
+hi: =
+en: To the greatest extent permitted by, but not in contravention of, applicable law, Affirmer hereby overtly, fully, permanently, irrevocably and unconditionally waives, abandons, and surrenders all of Affirmer's Copyright and Related Rights and associated claims and causes of action, whether now known or unknown (including existing as well as future claims and causes of action), in the Work (i) in all territories worldwide, (ii) for the maximum duration provided by applicable law or treaty (including future time extensions), (iii) in any current or future medium and for any number of copies, and (iv) for any purpose whatsoever, including without limitation commercial, advertising or promotional purposes (the "Waiver"). Affirmer makes the Waiver for the benefit of each member of the public at large and to the detriment of Affirmer's heirs and successors, fully intending that such Waiver shall not be subject to revocation, rescission, cancellation, termination, or any other legal or equitable action to disrupt the quiet enjoyment of the Work by the public as contemplated by Affirmer's express Statement of Purpose.
+hi: =
+en: 3. Public License Fallback
+hi: =
+en: Should any part of the Waiver for any reason be judged legally invalid or ineffective under applicable law, then the Waiver shall be preserved to the maximum extent permitted taking into account Affirmer's express Statement of Purpose. In addition, to the extent the Waiver is so judged Affirmer hereby grants to each affected person a royalty-free, non transferable, non sublicensable, non exclusive, irrevocable and unconditional license to exercise Affirmer's Copyright and Related Rights in the Work (i) in all territories worldwide, (ii) for the maximum duration provided by applicable law or treaty (including future time extensions), (iii) in any current or future medium and for any number of copies, and (iv) for any purpose whatsoever, including without limitation commercial, advertising or promotional purposes (the "License"). The License shall be deemed effective as of the date CC0 was applied by Affirmer to the Work. Should any part of the License for any reason be judged legally invalid or ineffective under applicable law, such partial invalidity or ineffectiveness shall not invalidate the remainder of the License, and in such case Affirmer hereby affirms that he or she will not (i) exercise any of his or her remaining Copyright and Related Rights in the Work or (ii) assert any associated claims and causes of action with respect to the Work, in either case contrary to Affirmer's express Statement of Purpose.
+hi: =
+en: 4. Limitations and Disclaimers
+hi: =
+en: No trademark or patent rights held by Affirmer are waived, abandoned, surrendered, licensed or otherwise affected by this document.
+hi: =
+en: Affirmer offers the Work as-is and makes no representations or warranties of any kind concerning the Work, express, implied, statutory or otherwise, including without limitation warranties of title, merchantability, fitness for a particular purpose, non infringement, or the absence of latent or other defects, accuracy, or the present or absence of errors, whether or not discoverable, all to the greatest extent permissible under applicable law.
+hi: =
+en: Affirmer disclaims responsibility for clearing rights of other persons that may apply to the Work or any use thereof, including without limitation any person's Copyright and Related Rights in the Work. Further, Affirmer disclaims responsibility for obtaining any necessary consents, permissions or other rights required for any use of the Work.
+hi: =
+en: Affirmer understands and acknowledges that Creative Commons is not a party to this document and has no duty or obligation with respect to this CC0 or use of the Work.
+hi: =
+
+# 404
+en: Page not found – Beeswax
+hi: पेज नहीं मिला – Beeswax
+en: Page not found
+hi: पेज नहीं मिला
+en: Back to Beeswax
+hi: Beeswax पर वापस जाएं
+
+# (menu)
+en: Language
+hi: भाषा
+en: Human-written
+hi: इंसान का लिखा
+en: Translated by AI
+hi: AI से अनुवादित
+en: Translated by AI from English.
+hi: यह पेज AI से अंग्रेज़ी से अनुवाद किया गया है।
+en: Read the English original
+hi: अंग्रेज़ी में मूल पढ़ें

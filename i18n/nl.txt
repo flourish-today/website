@@ -1,0 +1,698 @@
+
+# /
+en: Beeswax – Create a dumbphone on Android
+nl: Beeswax – Maak van je Android een dumbphone
+en: Beeswax blocks web browsers, newly installed apps and any app you pick until you enter your lock code. Open source, no network access, one permission.
+nl: Beeswax blokkeert webbrowsers, nieuw geïnstalleerde apps en elke app die je kiest, totdat je je vergrendelcode invoert. Open source, geen netwerktoegang, één toestemming.
+en: Beeswax: Create a dumbphone on Android
+nl: Beeswax: maak van je Android een dumbphone
+en: Skip to content
+nl: Naar de inhoud
+en: Beeswax home
+nl: Beeswax-startpagina
+en: <svg aria-hidden="true"><use href="#icon"/></svg>Beeswax
+nl: =
+en: <span class="wide-only">Human </span>Blog
+nl: Blog<span class="wide-only"> van mensen</span>
+en: <svg aria-hidden="true"><use href="#gh"/></svg>Source
+nl: <svg aria-hidden="true"><use href="#gh"/></svg>Broncode
+en: Create a <span class="stick">dumbphone</span><br>on <span class="stick green">Android</span>
+nl: Maak van je <span class="stick green">Android</span><br>een <span class="stick">dumbphone</span>
+en: Beeswax blocks web browsers, newly installed apps and any app you pick until you enter your lock code. Give the code to someone you trust, or put it somewhere inconvenient.
+nl: Beeswax blokkeert webbrowsers, nieuw geïnstalleerde apps en elke app die je kiest, totdat je je vergrendelcode invoert. Geef de code aan iemand die je vertrouwt, of bewaar hem op een onhandige plek.
+en: <svg aria-hidden="true"><use href="#dl"/></svg>Download
+nl: <svg aria-hidden="true"><use href="#dl"/></svg>Downloaden
+en: <svg aria-hidden="true"><use href="#list"/></svg>Setup guide
+nl: <svg aria-hidden="true"><use href="#list"/></svg>Installatiegids
+en: App drawer before locking, with Brave, Instagram, Vanadium and YouTube
+nl: App-overzicht vóór het vergrendelen, met Brave, Instagram, Vanadium en YouTube
+en: Before
+nl: Ervoor
+en: App drawer after locking, without Brave, Instagram, Vanadium and YouTube
+nl: App-overzicht na het vergrendelen, zonder Brave, Instagram, Vanadium en YouTube
+en: After
+nl: Erna
+en: Screenshots
+nl: Schermafbeeldingen
+en: Steps
+nl: Stappen
+en: Beeswax before locking: Brave, Instagram, Vanadium and YouTube under Blocked; Aurora Store, Bitwarden, Obtainium, Organic Maps and Signal under Allowed
+nl: Beeswax vóór het vergrendelen: Brave, Instagram, Vanadium en YouTube onder ‘Blocked’; Aurora Store, Bitwarden, Obtainium, Organic Maps en Signal onder ‘Allowed’
+en: Pick what to block
+nl: Kies wat je wilt blokkeren
+en: The new lock code, shown once to save
+nl: De nieuwe vergrendelcode, één keer getoond zodat je hem kunt bewaren
+en: Save your lock code
+nl: Bewaar je vergrendelcode
+en: Beeswax locked, asking for the lock code
+nl: Beeswax vergrendeld, vraagt om de vergrendelcode
+en: Lock it
+nl: Vergrendel het
+en: Aurora Store downloading Subway Surfers
+nl: Aurora Store downloadt Subway Surfers
+en: Later, you install a game
+nl: Later installeer je een game
+en: The apps list: Subway Surfers, outlined, is already under Blocked
+nl: De lijst met apps: Subway Surfers, omkaderd, staat al onder ‘Blocked’
+en: It's blocked until you enter your code
+nl: Hij blijft geblokkeerd tot je je code invoert
+en: Features
+nl: Functies
+en: Block any app
+nl: Blokkeer elke app
+en: Pick any app, like Instagram or YouTube, and it disappears from your phone.
+nl: Kies een app, zoals Instagram of YouTube, en hij verdwijnt van je telefoon.
+en: Block browsers
+nl: Blokkeer browsers
+en: Block any browser, even the built-in one that can't be uninstalled.
+nl: Blokkeer elke browser, zelfs de ingebouwde die je niet kunt verwijderen.
+en: Block new apps
+nl: Blokkeer nieuwe apps
+en: Every app you install after locking is blocked to prevent bypassing.
+nl: Elke app die je na het vergrendelen installeert, wordt geblokkeerd, zodat je de blokkade niet kunt omzeilen.
+en: No easy bypass
+nl: Niet makkelijk te omzeilen
+en: Access requires the lock code, a factory reset, or a recovery wait you enabled beforehand.
+nl: Toegang vraagt de vergrendelcode, een fabrieksreset of een herstelwachttijd die je vooraf hebt ingeschakeld.
+en: More features<svg aria-hidden="true"><use href="#arrow"/></svg>
+nl: Meer functies<svg aria-hidden="true"><use href="#arrow"/></svg>
+en: Privacy and security
+nl: Privacy en beveiliging
+en: Beeswax collects and shares no personal data.
+nl: Beeswax verzamelt en deelt geen persoonsgegevens.
+en: No
+nl: Geen
+en: network access
+nl: netwerktoegang
+en: permission
+nl: toestemming
+en: reproducible builds
+nl: reproduceerbare builds
+en: <svg aria-hidden="true"><use href="#doc"/></svg>Privacy and security
+nl: <svg aria-hidden="true"><use href="#doc"/></svg>Privacy en beveiliging
+en: Setup
+nl: Installatie
+en: You'll need ADB on a computer or on the phone itself, and no accounts or users on the phone while you set the device owner.
+nl: Je hebt ADB nodig op een computer of op de telefoon zelf, en er mogen geen accounts of andere gebruikers op de telefoon staan terwijl je de apparaateigenaar instelt.
+en: Install Beeswax and make it device owner with one ADB command.
+nl: Installeer Beeswax en maak het apparaateigenaar met één ADB-opdracht.
+en: Lock Beeswax and keep the lock code somewhere you can't easily reach.
+nl: Vergrendel Beeswax en bewaar de vergrendelcode ergens waar je er niet makkelijk bij kunt.
+en: Use the code whenever you want to change which apps are blocked.
+nl: Gebruik de code als je wilt wijzigen welke apps geblokkeerd zijn.
+en: <svg aria-hidden="true"><use href="#list"></use></svg>Full Setup guide
+nl: <svg aria-hidden="true"><use href="#list"></use></svg>Volledige installatiegids
+en: FAQ
+nl: Veelgestelde vragen
+en: Does Beeswax work on my phone?<span class="plus" aria-hidden="true"></span>
+nl: Werkt Beeswax op mijn telefoon?<span class="plus" aria-hidden="true"></span>
+en: Beeswax supports Android 13 and newer and uses standard Android APIs.
+nl: Beeswax ondersteunt Android 13 en nieuwer en gebruikt standaard Android-API's.
+en: Do I need a computer or a factory reset?<span class="plus" aria-hidden="true"></span>
+nl: Heb ik een computer of een fabrieksreset nodig?<span class="plus" aria-hidden="true"></span>
+en: You need ADB during setup. You can use a computer with wireless debugging, USB debugging, or on your phone directly with Termux. Android only lets Beeswax manage a phone with no accounts, no other user profiles and no Private Spaces, so you remove those first.
+nl: Je hebt ADB nodig tijdens de installatie. Je kunt een computer gebruiken met draadloze foutopsporing of USB-foutopsporing, of Termux rechtstreeks op je telefoon. Android laat Beeswax alleen een telefoon beheren zonder accounts, zonder andere gebruikersprofielen en zonder Privéruimte, dus die verwijder je eerst.
+en: What if I forget my lock code?<span class="plus" aria-hidden="true"></span>
+nl: Wat als ik mijn vergrendelcode vergeet?<span class="plus" aria-hidden="true"></span>
+en: To prevent losing access while preserving a strong lock, Beeswax offers a Lost code recovery feature that you can configure to reset your lock code after requesting to reset and waiting the configured amount of time.
+nl: Om te voorkomen dat je de toegang kwijtraakt, terwijl de vergrendeling toch sterk blijft, heeft Beeswax de functie ‘Lost code recovery’. Als je die instelt, kun je vragen om je vergrendelcode te resetten en dat na de ingestelde wachttijd doen.
+en: Without your lock code, you can't access new apps you install and can't access apps you've blocked. You can still export all your data and access the apps you already have.
+nl: Zonder je vergrendelcode kun je geen nieuwe apps openen die je installeert en geen apps die je hebt geblokkeerd. Je kunt nog steeds al je gegevens exporteren en de apps gebruiken die je al hebt.
+en: What doesn't work with Beeswax?<span class="plus" aria-hidden="true"></span>
+nl: Wat werkt er niet met Beeswax?<span class="plus" aria-hidden="true"></span>
+en: You can't use Private Spaces.
+nl: Je kunt Privéruimte niet gebruiken.
+en: Links that would open in a browser don't open while Beeswax is locked, unless you've allowed a browser.
+nl: Links die in een browser zouden openen, openen niet zolang Beeswax vergrendeld is, tenzij je een browser hebt toegestaan.
+en: Apps with a built-in browser, like a help link or an in-app browser, may still open websites. Choose the apps you keep with that in mind.
+nl: Apps met een ingebouwde browser, zoals een helplink of een browser in de app, kunnen nog steeds websites openen. Houd daar rekening mee bij het kiezen van de apps die je houdt.
+en: How do I remove Beeswax?<span class="plus" aria-hidden="true"></span>
+nl: Hoe verwijder ik Beeswax?<span class="plus" aria-hidden="true"></span>
+en: Enter your lock code, tap Unlock, then tap Deactivate and confirm.
+nl: Voer je vergrendelcode in, tik op ‘Unlock’, tik dan op ‘Deactivate’ en bevestig.
+en: What if I have an iPhone or iPad?<span class="plus" aria-hidden="true"></span>
+nl: Wat als ik een iPhone of iPad heb?<span class="plus" aria-hidden="true"></span>
+en: You should use Apple Configurator (<a href="https://reddit.com/r/nosurf/comments/1731ozp/how_to_turn_your_your_iphone_into_dumb_phone/">guide1</a> / <a href="https://stopa.io/post/297">guide2</a>) to manage your devices, remove the browser and prevent new app installs. A macOS device and a factory reset of your iPhone/iPad are required for the initial setup.
+nl: Gebruik Apple Configurator (<a href="https://reddit.com/r/nosurf/comments/1731ozp/how_to_turn_your_your_iphone_into_dumb_phone/">gids 1</a> / <a href="https://stopa.io/post/297">gids 2</a>) om je apparaten te beheren, de browser te verwijderen en nieuwe app-installaties te voorkomen. Voor de eerste installatie heb je een Mac nodig en moet je je iPhone of iPad terugzetten naar de fabrieksinstellingen.
+en: <svg aria-hidden="true"><use href="#doc"/></svg>Full FAQ
+nl: <svg aria-hidden="true"><use href="#doc"/></svg>Alle veelgestelde vragen
+en: Download
+nl: Downloaden
+en: <svg aria-hidden="true"><use href="#gh"/></svg>Get it on GitHub<svg aria-hidden="true"><use href="#arrow"/></svg>
+nl: <svg aria-hidden="true"><use href="#gh"/></svg>Download via GitHub<svg aria-hidden="true"><use href="#arrow"/></svg>
+en: <svg aria-hidden="true"><use href="#obtainium"/></svg>Add to Obtainium
+nl: <svg aria-hidden="true"><use href="#obtainium"/></svg>Toevoegen aan Obtainium
+en: Verify your download with an app verifier:
+nl: Controleer je download met een app-verifier:
+en: Copy
+nl: Kopiëren
+en: Beeswax is dedicated to the public domain under the <a href="/license/">CC0 1.0</a>.
+nl: Beeswax is in het publieke domein geplaatst onder de <a href="/license/">CC0 1.0</a>.
+en: Learn more
+nl: Meer informatie
+en: Setup guide
+nl: Installatiegids
+en: Human Blog
+nl: Blog van mensen
+en: Contact
+nl: Contact
+en: flourish.today@protonmail.com
+nl: =
+en: SimpleX
+nl: =
+en: GitHub
+nl: =
+en: Support
+nl: Steun ons
+en: <svg aria-hidden="true"><use href="#xmr-logo"/></svg>Donate with Monero
+nl: <svg aria-hidden="true"><use href="#xmr-logo"/></svg>Doneer met Monero
+en: 82omZG3aUU7gqJhR6dZGSReYvKD7kHFuxj5MGKMAGiJdcSYLnMb9Nky9UBxeuadSSzCNYpwfUueQBdQPEaTXmLH4Tkmbv39
+nl: =
+
+# /features/
+en: More features – Beeswax
+nl: Meer functies – Beeswax
+en: Schedules, user profiles, recovery and extra settings in Beeswax.
+nl: Schema's, gebruikersprofielen, herstel en extra instellingen in Beeswax.
+en: More features
+nl: Meer functies
+en: Scheduled blocks, recovery, and more restrictions.
+nl: Geplande blokkades, herstel en meer beperkingen.
+en: Scheduled blocks
+nl: Geplande blokkades
+en: Block chosen apps during a time window. While blocked, they are greyed out and can't be opened. Turn on Lock date and time so changing the clock can't get around a scheduled block.
+nl: Blokkeer gekozen apps tijdens een tijdvak. Tijdens de blokkade zijn ze grijs en kunnen ze niet worden geopend. Zet ‘Lock date and time’ aan, zodat je een geplande blokkade niet kunt omzeilen door de klok te verzetten.
+en: Lost code recovery
+nl: Herstel bij verloren code (‘Lost code recovery’)
+en: Turn it on in More settings and choose a wait. If you lose your lock code, tap Lost code to start the wait, and when it ends, set a new code. Without it, a factory reset is the way back in.
+nl: Zet het aan in ‘More settings’ en kies een wachttijd. Ben je je vergrendelcode kwijt, tik dan op ‘Lost code’ om de wachttijd te starten, en stel een nieuwe code in als die voorbij is. Zonder deze functie kom je alleen nog binnen met een fabrieksreset.
+en: Block factory reset
+nl: Fabrieksreset blokkeren (‘Block factory reset’)
+en: Prevent a factory reset from Android Settings. A factory reset from the phone's recovery screen remains possible as this is impossible for any device owner app to block. The only way to block a factory reset through recovery mode would be a custom operating system.
+nl: Voorkom een fabrieksreset via de Android-instellingen. Een fabrieksreset via het herstelscherm van de telefoon blijft mogelijk, want geen enkele apparaateigenaar-app kan die blokkeren. Dat kan alleen met een aangepast besturingssysteem.
+en: Lock private DNS
+nl: Privé-DNS vastzetten (‘Lock private DNS’)
+en: Keep the private DNS host you chose in Android Settings, such as a filtering service. Set a host before turning this on. An allowed VPN app may replace it.
+nl: Houdt de privé-DNS-host die je in de Android-instellingen hebt gekozen, zoals een filterdienst. Stel een host in voordat je dit aanzet. Een toegestane VPN-app kan hem vervangen.
+en: User profiles
+nl: Gebruikersprofielen
+en: Create another user from More settings in the Owner profile. It starts as a copy of the Owner profile, with the same lock code, blocked apps, scheduled blocks and Lost code recovery.
+nl: Maak een andere gebruiker aan via ‘More settings’ in het eigenaarsprofiel. Die begint als kopie van het eigenaarsprofiel, met dezelfde vergrendelcode, geblokkeerde apps, geplande blokkades en ‘Lost code recovery’.
+en: Allow developer options
+nl: Ontwikkelaarsopties toestaan (‘Allow developer options’)
+en: Developer options are blocked by default when you activate Beeswax to prevent added attack surface and users forgetting to turn them off. You may allow them if you want through this switch in More settings.
+nl: Ontwikkelaarsopties worden standaard geblokkeerd als je Beeswax activeert, om het aanvalsoppervlak niet te vergroten en te voorkomen dat gebruikers vergeten ze uit te zetten. Je kunt ze toestaan met deze schakelaar in ‘More settings’.
+
+# /setup/
+en: Setup – Beeswax
+nl: Installatie – Beeswax
+en: How to set up Beeswax.
+nl: Zo stel je Beeswax in.
+en: You need a phone with Android 13 or newer, and ADB on a computer or on the phone itself.
+nl: Je hebt een telefoon met Android 13 of nieuwer nodig, en ADB op een computer of op de telefoon zelf.
+en: Remove every account, other user profile and Private Space from your phone, or factory reset it.
+nl: Verwijder alle accounts, andere gebruikersprofielen en Privéruimte van je telefoon, of zet hem terug naar de fabrieksinstellingen.
+en: Install Beeswax.
+nl: Installeer Beeswax.
+en: Turn on Developer options: in Settings → About phone, tap Build number seven times.
+nl: Zet Ontwikkelaarsopties aan: tik in Instellingen → Over de telefoon zeven keer op Buildnummer.
+en: Connect ADB, from a computer or from the phone itself. See <a href="#connecting-adb">Connecting ADB</a> below.
+nl: Verbind ADB, vanaf een computer of vanaf de telefoon zelf. Zie <a href="#connecting-adb">ADB verbinden</a> hieronder.
+en: Run this command to activate Beeswax as the device owner:<div class="copyable"><button class="copy" type="button" data-copy="cmd" aria-label="Copy" hidden=""><svg class="idle" aria-hidden="true"><use href="#copy"></use></svg><svg class="done" aria-hidden="true"><use href="#tick"></use></svg></button><pre id="cmd">adb shell dpm set-device-owner org.getflourish.beeswax/.Receiver</pre></div>Beeswax now lists your apps.
+nl: Voer deze opdracht uit om Beeswax als apparaateigenaar te activeren:<div class="copyable"><button class="copy" type="button" data-copy="cmd" aria-label="Kopiëren" hidden=""><svg class="idle" aria-hidden="true"><use href="#copy"></use></svg><svg class="done" aria-hidden="true"><use href="#tick"></use></svg></button><pre id="cmd">adb shell dpm set-device-owner org.getflourish.beeswax/.Receiver</pre></div>Beeswax toont nu je apps.
+en: Beeswax turns off ADB and blocks Developer options as soon as you activate it, so you don't need to turn them off yourself.
+nl: Beeswax zet ADB uit en blokkeert Ontwikkelaarsopties zodra je het activeert, dus je hoeft ze niet zelf uit te zetten.
+en: In Beeswax, switch off every app you want blocked and configure the additional settings you want.
+nl: Zet in Beeswax de schakelaar uit van elke app die je wilt blokkeren en stel de extra instellingen in die je wilt.
+en: Tap Lock, save the lock code, type it back and tap Lock again. Save it somewhere you can't easily get to, or give it to someone you trust.
+nl: Tik op ‘Lock’, bewaar de vergrendelcode, typ hem opnieuw in en tik nog een keer op ‘Lock’. Bewaar hem ergens waar je er niet makkelijk bij kunt, of geef hem aan iemand die je vertrouwt.
+en: Congrats, you're done! The apps you switched off can no longer be opened without your lock code. See the <a href="/faq/">FAQ</a>&nbsp;if you have any questions and don't hesitate to open an issue or contact me if you're having trouble.
+nl: Gefeliciteerd, je bent klaar! De apps die je hebt uitgezet, kunnen niet meer worden geopend zonder je vergrendelcode. Bekijk de <a href="/faq/">veelgestelde vragen</a>&nbsp;als je vragen hebt, en open gerust een issue of neem contact met me op als je problemen hebt.
+en: Connecting ADB
+nl: ADB verbinden
+en: USB Debugging
+nl: USB-foutopsporing
+en: Install <a href="https://developer.android.com/tools/releases/platform-tools">ADB</a> on your computer.
+nl: Installeer <a href="https://developer.android.com/tools/releases/platform-tools">ADB</a> op je computer.
+en: On the phone, turn on Settings → System → Developer options → USB debugging.
+nl: Zet op de telefoon Instellingen → Systeem → Ontwikkelaarsopties → USB-foutopsporing aan.
+en: Connect the phone with a USB cable, and tap Allow on the phone.
+nl: Verbind de telefoon met een usb-kabel en tik op de telefoon op Toestaan.
+en: Open a terminal on the computer (Command Prompt on Windows) and run step 5's command there.
+nl: Open een terminal op de computer (Opdrachtprompt op Windows) en voer daar de opdracht uit stap 5 uit.
+en: Wireless Debugging
+nl: Draadloze foutopsporing
+en: No cable. The phone and computer need to be on the same Wi-Fi.&nbsp;
+nl: Geen kabel. De telefoon en de computer moeten op hetzelfde wifi-netwerk zitten.&nbsp;
+en: If you use a VPN on your Android, turn off Block Connections without VPN in VPN settings and enable local network access in your VPN app. Alternatively turn it off temporarily.
+nl: Gebruik je een VPN op je Android, zet dan Verbindingen zonder VPN blokkeren uit in de VPN-instellingen en sta toegang tot het lokale netwerk toe in je VPN-app. Of zet de VPN tijdelijk uit.
+en: Install <a href="https://developer.android.com/tools/releases/platform-tools">ADB</a> on your computer, and open a terminal (Command Prompt on Windows).
+nl: Installeer <a href="https://developer.android.com/tools/releases/platform-tools">ADB</a> op je computer en open een terminal (Opdrachtprompt op Windows).
+en: On the phone, turn on Settings → System → Developer options → Wireless debugging, then tap Pair device with pairing code.
+nl: Zet op de telefoon Instellingen → Systeem → Ontwikkelaarsopties → Draadloze foutopsporing aan en tik op Apparaat koppelen met koppelingscode.
+en: On the computer, run <code>adb pair</code> followed by the IP address and port shown under the code, then type the code.
+nl: Voer op de computer <code>adb pair</code> uit, gevolgd door het IP-adres en de poort onder de code, en typ dan de code.
+en: Run <code>adb connect</code> followed by the IP address and port under "IP address &amp; Port" on the Wireless debugging screen.
+nl: Voer <code>adb connect</code> uit, gevolgd door het IP-adres en de poort onder "IP-adres en poort" op het scherm Draadloze foutopsporing.
+en: Run step 5's command.
+nl: Voer de opdracht uit stap 5 uit.
+en: Without a computer
+nl: Zonder computer
+en: You can use <a href="https://f-droid.org/packages/com.termux/">Termux</a>, a terminal app, and wireless debugging to activate Beeswax without a second device.
+nl: Je kunt <a href="https://f-droid.org/packages/com.termux/">Termux</a>, een terminal-app, en draadloze foutopsporing gebruiken om Beeswax te activeren zonder tweede apparaat.
+en: Install Termux, open it and run <code>pkg install android-tools</code>.
+nl: Installeer Termux, open het en voer <code>pkg install android-tools</code> uit.
+en: Turn on Settings → System → Developer options → Wireless debugging.
+nl: Zet Instellingen → Systeem → Ontwikkelaarsopties → Draadloze foutopsporing aan.
+en: Put Settings and Termux side by side in split screen. In Wireless debugging, tap Pair device with pairing code. In Termux, run <code>adb pair localhost:</code> followed by the port shown under the code, then type the code.
+nl: Zet Instellingen en Termux naast elkaar in gesplitst scherm. Tik in Draadloze foutopsporing op Apparaat koppelen met koppelingscode. Voer in Termux <code>adb pair localhost:</code> uit, gevolgd door de poort onder de code, en typ dan de code.
+en: Run <code>adb connect localhost:</code> followed by the port under "IP address &amp; Port" on the Wireless debugging screen.
+nl: Voer <code>adb connect localhost:</code> uit, gevolgd door de poort onder "IP-adres en poort" op het scherm Draadloze foutopsporing.
+en: Run step 5's command in Termux.
+nl: Voer de opdracht uit stap 5 uit in Termux.
+
+# /faq/
+en: FAQ – Beeswax
+nl: Veelgestelde vragen – Beeswax
+en: Answers to common questions about Beeswax.
+nl: Antwoorden op veelgestelde vragen over Beeswax.
+en: You need ADB during setup. You can use a computer with wireless debugging, USB debugging, or on your phone directly with Termux.
+nl: Je hebt ADB nodig tijdens de installatie. Je kunt een computer gebruiken met draadloze foutopsporing of USB-foutopsporing, of Termux rechtstreeks op je telefoon.
+en: How do I allow or block an app later?<span class="plus" aria-hidden="true"></span>
+nl: Hoe sta ik een app later toe of blokkeer ik hem?<span class="plus" aria-hidden="true"></span>
+en: Open Beeswax, enter your lock code, tap Unlock and flip the app's switch. New apps are blocked when you install them, and you allow them the same way.
+nl: Open Beeswax, voer je vergrendelcode in, tik op ‘Unlock’ en zet de schakelaar van de app om. Nieuwe apps worden geblokkeerd als je ze installeert, en je staat ze op dezelfde manier toe.
+en: Links that would open in a browser don't open if you've blocked all browsers.
+nl: Links die in een browser zouden openen, openen niet als je alle browsers hebt geblokkeerd.
+en: Apps with a built-in browser, like a help link or an in-app browser, may still open websites. The vast majority of websites do not allow this bypass and this practice is recommended against by Android's security guidelines.
+nl: Apps met een ingebouwde browser, zoals een helplink of een browser in de app, kunnen nog steeds websites openen. De overgrote meerderheid van de websites staat deze omweg niet toe, en de beveiligingsrichtlijnen van Android raden deze werkwijze af.
+en: Was Beeswax built with AI?<span class="plus" aria-hidden="true"></span>
+nl: Is Beeswax met AI gemaakt?<span class="plus" aria-hidden="true"></span>
+en: Yes. Beeswax was developed with frontier AI like Claude Opus 5.5 and GPT 6.2 Sol. It has been reviewed multiple times and all issues have been fixed or found inconsequential. Every release has its full functionality tested on real phones.
+nl: Ja. Beeswax is ontwikkeld met geavanceerde AI zoals Claude Opus 5.5 en GPT 6.2 Sol. Het is meerdere keren beoordeeld en alle problemen zijn opgelost of onbelangrijk bevonden. Bij elke release wordt alle functionaliteit getest op echte telefoons.
+en: Is Beeswax secure?<span class="plus" aria-hidden="true"></span>
+nl: Is Beeswax veilig?<span class="plus" aria-hidden="true"></span>
+en: Yes. Beeswax uses the intended way to restrict devices on Android. It's tiny and only does what it says. See more info in <a href="/privacy/">Privacy and security</a>.
+nl: Ja. Beeswax gebruikt de manier die Android bedoeld heeft om apparaten te beperken. Het is klein en doet alleen wat het zegt. Meer informatie in <a href="/privacy/">Privacy en beveiliging</a>.
+en: Is Beeswax privacy respecting?<span class="plus" aria-hidden="true"></span>
+nl: Respecteert Beeswax je privacy?<span class="plus" aria-hidden="true"></span>
+en: Yes. There's absolutely no telemetry and no network access.
+nl: Ja. Er is absoluut geen telemetrie en geen netwerktoegang.
+en: What are the risks?<span class="plus" aria-hidden="true"></span>
+nl: Wat zijn de risico's?<span class="plus" aria-hidden="true"></span>
+en: One risk with Beeswax, and device-owner apps in general, is the amount of trust you have to put in them. Device-owner apps are given a huge number of abilities by Android. Beeswax uses only the few listed in <a href="/privacy/#device-management-apis-used">Privacy and security</a>, and they are undone cleanly if you deactivate it. There's no prompt for them, unlike certain permissions in regular apps.
+nl: Een risico van Beeswax, en van apparaateigenaar-apps in het algemeen, is hoeveel vertrouwen je erin moet stellen. Android geeft apparaateigenaar-apps enorm veel mogelijkheden. Beeswax gebruikt alleen de paar die in <a href="/privacy/#device-management-apis-used">Privacy en beveiliging</a> staan, en die worden netjes ongedaan gemaakt als je het deactiveert. Android vraagt je hier geen toestemming voor, anders dan bij bepaalde toestemmingen van gewone apps.
+en: Will I always need ADB to activate Beeswax?<span class="plus" aria-hidden="true"></span>
+nl: Heb ik altijd ADB nodig om Beeswax te activeren?<span class="plus" aria-hidden="true"></span>
+en: In the future, depending on GrapheneOS, Beeswax will be updated so you can install it and make it the device owner without ADB, through QR code provisioning during initial device setup (<a href="https://github.com/GrapheneOS/platform_packages_apps_SetupWizard2/issues/35">issue</a> / <a href="https://github.com/GrapheneOS/platform_packages_apps_SetupWizard2/pull/51">pull request</a>). You can add reactions to the issue to show support, but please only comment if you have something meaningful to add.
+nl: In de toekomst wordt Beeswax, afhankelijk van GrapheneOS, bijgewerkt zodat je het kunt installeren en apparaateigenaar kunt maken zonder ADB, via QR-code-provisioning tijdens de eerste installatie van het apparaat (<a href="https://github.com/GrapheneOS/platform_packages_apps_SetupWizard2/issues/35">issue</a> / <a href="https://github.com/GrapheneOS/platform_packages_apps_SetupWizard2/pull/51">pull request</a>). Je kunt reacties aan het issue toevoegen om steun te tonen, maar reageer alleen als je iets zinvols toe te voegen hebt.
+en: You should use Apple Configurator (<a href="https://redlib.catsarch.com/r/nosurf/comments/1731ozp/how_to_turn_your_your_iphone_into_dumb_phone/">guide1</a> / <a href="https://stopa.io/post/297">guide2</a>) to manage your devices, remove the browser and prevent new app installs. A macOS device and a factory reset of your iPhone/iPad are required for the initial setup.
+nl: Gebruik Apple Configurator (<a href="https://redlib.catsarch.com/r/nosurf/comments/1731ozp/how_to_turn_your_your_iphone_into_dumb_phone/">gids 1</a> / <a href="https://stopa.io/post/297">gids 2</a>) om je apparaten te beheren, de browser te verwijderen en nieuwe app-installaties te voorkomen. Voor de eerste installatie heb je een Mac nodig en moet je je iPhone of iPad terugzetten naar de fabrieksinstellingen.
+
+# /privacy/
+en: Privacy and security – Beeswax
+nl: Privacy en beveiliging – Beeswax
+en: Beeswax collects and shares no personal data. The Android APIs it uses, its risks, and how to verify a release.
+nl: Beeswax verzamelt en deelt geen persoonsgegevens. De Android-API's die het gebruikt, de risico's en hoe je een release controleert.
+en: Beeswax collects and shares no personal data. It has no telemetry, one permission, and no network access. It has reproducible builds so you can verify the source code is what runs on your device.
+nl: Beeswax verzamelt en deelt geen persoonsgegevens. Het heeft geen telemetrie, één toestemming en geen netwerktoegang. Het heeft reproduceerbare builds, zodat je kunt controleren of de broncode is wat er op je apparaat draait.
+en: On this page
+nl: Op deze pagina
+en: <svg aria-hidden="true"><use href="#arrow"></use></svg>Risks to using Beeswax
+nl: <svg aria-hidden="true"><use href="#arrow"></use></svg>Risico's van Beeswax
+en: <svg aria-hidden="true"><use href="#arrow"></use></svg>Verifying a release
+nl: <svg aria-hidden="true"><use href="#arrow"></use></svg>Een release controleren
+en: <svg aria-hidden="true"><use href="#arrow"></use></svg>Reproducible builds
+nl: <svg aria-hidden="true"><use href="#arrow"></use></svg>Reproduceerbare builds
+en: <svg aria-hidden="true"><use href="#arrow"></use></svg>GrapheneOS's notes
+nl: <svg aria-hidden="true"><use href="#arrow"></use></svg>Wat GrapheneOS zegt
+en: <svg aria-hidden="true"><use href="#arrow"></use></svg>Device management APIs used
+nl: <svg aria-hidden="true"><use href="#arrow"></use></svg>Gebruikte apparaatbeheer-API's
+en: <svg aria-hidden="true"><use href="#arrow"></use></svg>APIs used to read the phone
+nl: <svg aria-hidden="true"><use href="#arrow"></use></svg>API's om de telefoon uit te lezen
+en: Risks to using Beeswax
+nl: Risico's van Beeswax
+en: Beeswax is a device-owner app, which gives it powers far beyond a normal app. Beeswax uses only those listed below, but a future update could, for example, make Beeswax wipe your device. This is a risk with all device owner apps. Beeswax supports reproducible builds and has all device management APIs that are used documented below.
+nl: Beeswax is een apparaateigenaar-app, wat het veel meer macht geeft dan een gewone app. Beeswax gebruikt alleen wat hieronder staat, maar een toekomstige update zou Beeswax bijvoorbeeld je apparaat kunnen laten wissen. Dat risico geldt voor alle apparaateigenaar-apps. Beeswax ondersteunt reproduceerbare builds en documenteert hieronder alle apparaatbeheer-API's die het gebruikt.
+en: If the lock code is lost while Beeswax is locked, unblocking apps or allowing new apps requires a factory reset, unless Lost code recovery was turned on beforehand.
+nl: Raak je de vergrendelcode kwijt terwijl Beeswax vergrendeld is, dan is voor het deblokkeren van apps of het toestaan van nieuwe apps een fabrieksreset nodig, tenzij ‘Lost code recovery’ vooraf was ingeschakeld.
+en: By using Beeswax, you're using Android in a non-standard way. Beeswax blocks browsers by default, including the built-in browser. GrapheneOS recognizes device owners as the standard way to manage devices, and ADB is currently the only way to set one up. [1]
+nl: Met Beeswax gebruik je Android op een niet-standaard manier. Beeswax blokkeert standaard browsers, ook de ingebouwde browser. GrapheneOS erkent apparaateigenaren als de standaardmanier om apparaten te beheren, en ADB is op dit moment de enige manier om er een in te stellen. [1]
+en: Verifying a release
+nl: Een release controleren
+en: Use an app verifier&nbsp;with the package name and hash below. Beeswax has been <a href="https://github.com/privacyguides/verified-apps/issues/7308">domain verified</a> and <a href="https://github.com/privacyguides/verified-apps/issues/7307">submitted</a> to Privacy Guides' <a href="https://github.com/privacyguides/verified-apps">verified-apps</a> database.
+nl: Gebruik een app-verifier&nbsp;met de pakketnaam en hash hieronder. Beeswax is <a href="https://github.com/privacyguides/verified-apps/issues/7308">domeingeverifieerd</a> en <a href="https://github.com/privacyguides/verified-apps/issues/7307">ingediend</a> bij de <a href="https://github.com/privacyguides/verified-apps">verified-apps</a>-database van Privacy Guides.
+en: Reproducible builds
+nl: Reproduceerbare builds
+en: By reproducing Beeswax you can confirm that the released APK was built from the public source code. Your build will match the release in every file; only the signature differs.
+nl: Door Beeswax te reproduceren kun je bevestigen dat de uitgebrachte APK is gebouwd uit de openbare broncode. Jouw build komt in elk bestand overeen met de release; alleen de handtekening verschilt.
+en: Being open source with reproducible builds doesn't mean a third party has checked that the code is safe or that the builds match.
+nl: Open source met reproduceerbare builds betekent niet dat een derde partij heeft gecontroleerd dat de code veilig is of dat de builds overeenkomen.
+en: You need:
+nl: Je hebt nodig:
+en: JDK 21, for example <a href="https://adoptium.net/temurin/releases/?version=21">Temurin 21</a>. If you have more than one Java installed, set <code>JAVA_HOME</code> to the Java 21 folder. Check that <code>java -version</code> shows 21.
+nl: JDK 21, bijvoorbeeld <a href="https://adoptium.net/temurin/releases/?version=21">Temurin 21</a>. Heb je meer dan één Java geïnstalleerd, zet <code>JAVA_HOME</code> dan op de map van Java 21. Controleer of <code>java -version</code> 21 toont.
+en: <a href="https://services.gradle.org/distributions/gradle-9.5.1-bin.zip">Gradle 9.5.1</a>, unzipped, with its <code>bin</code> folder on your <code>PATH</code> so the <code>gradle</code> command works. Package managers usually install a newer version, which won't match.
+nl: <a href="https://services.gradle.org/distributions/gradle-9.5.1-bin.zip">Gradle 9.5.1</a>, uitgepakt, met de map <code>bin</code> in je <code>PATH</code> zodat de opdracht <code>gradle</code> werkt. Pakketbeheerders installeren meestal een nieuwere versie, en die komt niet overeen.
+en: The Android SDK with platform 37.0 and build-tools 37.0.0, from Android Studio or Google's <a href="https://developer.android.com/studio#command-line-tools-only">command-line tools</a>. Set <code>ANDROID_HOME</code> to the SDK folder. With the command-line tools, install the parts with <code>sdkmanager --sdk_root=&quot;$ANDROID_HOME&quot; &quot;platforms;android-37.0&quot; &quot;build-tools;37.0.0&quot;</code>.
+nl: De Android SDK met platform 37.0 en build-tools 37.0.0, uit Android Studio of de <a href="https://developer.android.com/studio#command-line-tools-only">opdrachtregeltools</a> van Google. Zet <code>ANDROID_HOME</code> op de SDK-map. Installeer met de opdrachtregeltools de onderdelen met <code>sdkmanager --sdk_root=&quot;$ANDROID_HOME&quot; &quot;platforms;android-37.0&quot; &quot;build-tools;37.0.0&quot;</code>.
+en: Get the source for the release and build it:
+nl: Haal de broncode van de release op en bouw hem:
+en: Download <code>Beeswax-1.04.apk</code> from the <a href="https://github.com/flourish-today/beeswax/releases/tag/v1.04">v1.04 release</a> into the <code>beeswax</code> folder.
+nl: Download <code>Beeswax-1.04.apk</code> van de <a href="https://github.com/flourish-today/beeswax/releases/tag/v1.04">release v1.04</a> naar de map <code>beeswax</code>.
+en: Unpack both APKs and compare them:
+nl: Pak beide APK's uit en vergelijk ze:
+en: If it prints <code>MATCH</code>, the release contains exactly what you built.
+nl: Als er <code>MATCH</code> verschijnt, bevat de release precies wat jij hebt gebouwd.
+en: Please consider sharing the result in an <a href="https://github.com/flourish-today/beeswax/issues">issue</a>.
+nl: Deel het resultaat gerust in een <a href="https://github.com/flourish-today/beeswax/issues">issue</a>.
+en: GrapheneOS on device management
+nl: GrapheneOS over apparaatbeheer
+en: [1] Relevant GrapheneOS posts about apps like Beeswax. They are not specific to Beeswax but device management apps in general.
+nl: [1] Relevante berichten van GrapheneOS over apps zoals Beeswax. Ze gaan niet specifiek over Beeswax, maar over apparaatbeheer-apps in het algemeen.
+en: Tweet 1 (August 2021)
+nl: Tweet 1 (augustus 2021)
+en: Device management APIs do work well already. You just need to grant those privileges to a device management app. It's possible Play supports it. We have no setup wizard integrating for setting a device policy manager as a device owner but that isn't an issue for work profiles.
+nl: Apparaatbeheer-API's werken al goed. Je moet die rechten alleen toekennen aan een apparaatbeheer-app. Het is mogelijk dat Play het ondersteunt. We hebben in de installatiewizard geen integratie om een apparaatbeleidsbeheerder als apparaateigenaar in te stellen, maar dat is geen probleem voor werkprofielen.
+en: Tweet 2 (February 2026)
+nl: Tweet 2 (februari 2026)
+en: MDM apps are still sandboxed and can only do what's allowed by specific device management apps. ADB shell gives far more access than the device policy owner privileges. Just don't install and activate an app using APIs which mainly exist to disallow a bunch of functionality.
+nl: MDM-apps zijn nog steeds gesandboxt en kunnen alleen doen wat specifieke apparaatbeheer-apps toestaan. Een ADB-shell geeft veel meer toegang dan de rechten van een apparaatbeleidseigenaar. Installeer en activeer gewoon geen app die API's gebruikt die vooral bestaan om een hoop functionaliteit uit te schakelen.
+en: <svg aria-hidden="true"><use href="#doc"/></svg>Privacy policy
+nl: <svg aria-hidden="true"><use href="#doc"/></svg>Privacybeleid
+en: Device management APIs used
+nl: Gebruikte apparaatbeheer-API's
+en: Beeswax uses its Device Owner capability responsibly by only using these Device Management APIs it needs to function:
+nl: Beeswax gaat verantwoord om met zijn rol als apparaateigenaar en gebruikt alleen deze apparaatbeheer-API's die het nodig heeft om te werken:
+en: All 14 APIs<span class="plus" aria-hidden="true"></span>
+nl: Alle 14 API's<span class="plus" aria-hidden="true"></span>
+en: What it does
+nl: Wat het doet
+en: Android API
+nl: Android-API
+en: When
+nl: Wanneer
+en: Blocks adding unmanaged users through Settings
+nl: Blokkeert het toevoegen van onbeheerde gebruikers via Instellingen
+en: <code>DevicePolicyManager.<wbr>addUserRestriction</code> with <code>DISALLOW_ADD_USER</code>
+nl: <code>DevicePolicyManager.<wbr>addUserRestriction</code> met <code>DISALLOW_ADD_USER</code>
+en: When you lock
+nl: Als je vergrendelt
+en: Blocks debugging features, so ADB can't be used to get around the lock
+nl: Blokkeert foutopsporingsfuncties, zodat ADB niet kan worden gebruikt om de vergrendeling te omzeilen
+en: <code>DevicePolicyManager.<wbr>addUserRestriction</code> and <code>clearUserRestriction</code> with <code>DISALLOW_DEBUGGING_FEATURES</code>
+nl: <code>DevicePolicyManager.<wbr>addUserRestriction</code> en <code>clearUserRestriction</code> met <code>DISALLOW_DEBUGGING_FEATURES</code>
+en: When Beeswax is activated, when you lock, and when you turn Allow developer options off or on
+nl: Als Beeswax wordt geactiveerd, als je vergrendelt, en als je ‘Allow developer options’ uit- of aanzet
+en: Blocks factory reset from Settings
+nl: Blokkeert fabrieksreset via Instellingen
+en: <code>DevicePolicyManager.<wbr>addUserRestriction</code> and <code>clearUserRestriction</code> with <code>DISALLOW_FACTORY_RESET</code>
+nl: <code>DevicePolicyManager.<wbr>addUserRestriction</code> en <code>clearUserRestriction</code> met <code>DISALLOW_FACTORY_RESET</code>
+en: When you turn Block factory reset on or off
+nl: Als je ‘Block factory reset’ aan- of uitzet
+en: Locks private DNS
+nl: Zet privé-DNS vast
+en: <code>DevicePolicyManager.<wbr>addUserRestriction</code> and <code>clearUserRestriction</code> with <code>DISALLOW_CONFIG_PRIVATE_DNS</code>
+nl: <code>DevicePolicyManager.<wbr>addUserRestriction</code> en <code>clearUserRestriction</code> met <code>DISALLOW_CONFIG_PRIVATE_DNS</code>
+en: When you turn Lock private DNS on or off
+nl: Als je ‘Lock private DNS’ aan- of uitzet
+en: Turns on automatic time and time zone, and prevents clock changes
+nl: Zet automatische tijd en tijdzone aan en voorkomt dat de klok wordt verzet
+en: <code>DevicePolicyManager.<wbr>setAutoTimeEnabled</code>, <code>setAutoTimeZoneEnabled</code>, <code>addUserRestriction</code> and <code>clearUserRestriction</code> with <code>DISALLOW_CONFIG_DATE_TIME</code>
+nl: <code>DevicePolicyManager.<wbr>setAutoTimeEnabled</code>, <code>setAutoTimeZoneEnabled</code>, <code>addUserRestriction</code> en <code>clearUserRestriction</code> met <code>DISALLOW_CONFIG_DATE_TIME</code>
+en: When you turn Lock date and time on or off
+nl: Als je ‘Lock date and time’ aan- of uitzet
+en: Creates a user managed by Beeswax, with all built-in apps and a copy of the Owner profile's lock code (its salt and hash), app choices, schedule and Lost code recovery
+nl: Maakt een gebruiker aan die door Beeswax wordt beheerd, met alle ingebouwde apps en een kopie van de vergrendelcode van het eigenaarsprofiel (de salt en hash), de app-keuzes, het schema en ‘Lost code recovery’
+en: When you create a user in More settings
+nl: Als je een gebruiker aanmaakt in ‘More settings’
+en: Blocks Private Space in a managed user on Android 15 and newer
+nl: Blokkeert Privéruimte bij een beheerde gebruiker op Android 15 en nieuwer
+en: <code>DevicePolicyManager.<wbr>addUserRestriction</code> with <code>DISALLOW_ADD_PRIVATE_PROFILE</code>
+nl: <code>DevicePolicyManager.<wbr>addUserRestriction</code> met <code>DISALLOW_ADD_PRIVATE_PROFILE</code>
+en: When the user first starts
+nl: Als de gebruiker voor het eerst start
+en: Blocks and allows apps
+nl: Blokkeert en staat apps toe
+en: Blocks when you lock, switch an app off, or install an app while locked, and again when Guard starts. Allows when you switch an app on, and every app when you deactivate
+nl: Blokkeert als je vergrendelt, een app uitzet of een app installeert terwijl Beeswax vergrendeld is, en opnieuw als Guard start. Staat toe als je een app aanzet, en alle apps als je deactiveert
+en: Pauses scheduled apps, which stay on the home screen greyed out and can't be opened
+nl: Pauzeert geplande apps, die grijs op het startscherm blijven staan en niet kunnen worden geopend
+en: During the schedule's window, while Use scheduled blocks is on
+nl: Tijdens het tijdvak van het schema, zolang ‘Use scheduled blocks’ aan staat
+en: Stops a blocked or paused built-in app from being uninstalled, so "Uninstall updates" can't bring back an unblocked copy
+nl: Voorkomt dat een geblokkeerde of gepauzeerde ingebouwde app wordt verwijderd, zodat ‘Updates verwijderen’ geen ongeblokkeerde kopie kan terugbrengen
+en: While the app is blocked or paused
+nl: Zolang de app geblokkeerd of gepauzeerd is
+en: Turns Guard, Beeswax's background service that watches for new apps, on and off
+nl: Zet Guard aan en uit, de achtergrondservice van Beeswax die op nieuwe apps let
+en: <code>PackageManager.<wbr>setComponentEnabledSetting</code> (Guard only)
+nl: <code>PackageManager.<wbr>setComponentEnabledSetting</code> (alleen Guard)
+en: On when you lock, off when you deactivate
+nl: Aan als je vergrendelt, uit als je deactiveert
+en: Turns the backup service on, which Android turns off when a device owner is set
+nl: Zet de back-upservice aan, die Android uitzet als er een apparaateigenaar wordt ingesteld
+en: When Beeswax is activated, and whenever its screen opens or changes
+nl: Als Beeswax wordt geactiveerd, en telkens als het scherm ervan opent of verandert
+en: Lifts every restriction above that it set
+nl: Heft alle bovenstaande beperkingen op die het heeft ingesteld
+en: When you deactivate
+nl: Als je deactiveert
+en: Removes itself as device owner, or from a managed user
+nl: Verwijdert zichzelf als apparaateigenaar, of uit een beheerde gebruiker
+en: <code>DevicePolicyManager.<wbr>clearDeviceOwnerApp</code>, <code>clearProfileOwner</code>
+nl: <code>DevicePolicyManager.<wbr>clearDeviceOwnerApp</code>, <code>clearProfileOwner</code>
+en: APIs used to read the phone
+nl: API's om de telefoon uit te lezen
+en: These only read, and change nothing.
+nl: Deze lezen alleen en veranderen niets.
+en: All 12 APIs<span class="plus" aria-hidden="true"></span>
+nl: Alle 12 API's<span class="plus" aria-hidden="true"></span>
+en: Lists the apps on your phone
+nl: Toont de apps op je telefoon
+en: <code>PackageManager.<wbr>getInstalledPackages</code>, <code>PackageManager.<wbr>getPackageInfo</code>
+nl: <code>PackageManager.<wbr>getInstalledPackages</code>, <code>PackageManager.<wbr>getPackageInfo</code>
+en: Whenever Beeswax shows its list or blocks or allows apps
+nl: Telkens als Beeswax zijn lijst toont of apps blokkeert of toestaat
+en: Finds browsers (apps that call themselves a browser, and apps that can open any web link) and apps with a home screen icon, so built-in ones are listed too
+nl: Vindt browsers (apps die zichzelf een browser noemen, en apps die elke weblink kunnen openen) en apps met een pictogram op het startscherm, zodat ook ingebouwde apps in de lijst staan
+en: When Beeswax shows its list, and when you lock
+nl: Als Beeswax zijn lijst toont, en als je vergrendelt
+en: Shows each app's name and icon
+nl: Toont de naam en het pictogram van elke app
+en: <code>ApplicationInfo.<wbr>loadLabel</code>, <code>ApplicationInfo.<wbr>loadIcon</code>
+nl: <code>ApplicationInfo.<wbr>loadLabel</code>, <code>ApplicationInfo.<wbr>loadIcon</code>
+en: When Beeswax shows its list
+nl: Als Beeswax zijn lijst toont
+en: Finds the keyboards you've turned on, so they're never listed or blocked
+nl: Vindt de toetsenborden die je hebt ingeschakeld, zodat ze nooit in de lijst staan of worden geblokkeerd
+en: Whenever Beeswax shows its list or blocks apps
+nl: Telkens als Beeswax zijn lijst toont of apps blokkeert
+en: Finds Settings and the built-in phone, messaging and home screen apps in use, so they're never listed or blocked
+nl: Vindt Instellingen en de ingebouwde apps voor bellen, berichten en startscherm die in gebruik zijn, zodat ze nooit in de lijst staan of worden geblokkeerd
+en: <code>TelecomManager.<wbr>getDefaultDialerPackage</code>, <code>Telephony.<wbr>Sms.getDefaultSmsPackage</code>, <code>PackageManager.<wbr>resolveActivity</code>, <code>PackageManager.<wbr>queryIntentActivities</code>
+nl: <code>TelecomManager.<wbr>getDefaultDialerPackage</code>, <code>Telephony.<wbr>Sms.getDefaultSmsPackage</code>, <code>PackageManager.<wbr>resolveActivity</code>, <code>PackageManager.<wbr>queryIntentActivities</code>
+en: Shows which apps are blocked, and finds every blocked app to allow it again
+nl: Toont welke apps geblokkeerd zijn, en vindt elke geblokkeerde app om die weer toe te staan
+en: When Beeswax shows its list while locked, and when you deactivate
+nl: Als Beeswax zijn lijst toont terwijl het vergrendeld is, en als je deactiveert
+en: Shows More settings' switches as Android has them
+nl: Toont de schakelaars van ‘More settings’ zoals Android ze heeft staan
+en: When More settings opens
+nl: Als ‘More settings’ opent
+en: Reads the private DNS set in Settings, so Lock private DNS can show it and refuse when none is set
+nl: Leest de privé-DNS die in Instellingen is ingesteld, zodat ‘Lock private DNS’ die kan tonen en kan weigeren als er geen is ingesteld
+en: <code>DevicePolicyManager.<wbr>getGlobalPrivateDnsMode</code>, <code>DevicePolicyManager.<wbr>getGlobalPrivateDnsHost</code>
+nl: <code>DevicePolicyManager.<wbr>getGlobalPrivateDnsMode</code>, <code>DevicePolicyManager.<wbr>getGlobalPrivateDnsHost</code>
+en: Finds which scheduled apps are paused, and every paused app to lift it
+nl: Vindt welke geplande apps gepauzeerd zijn, en elke gepauzeerde app om de pauze op te heffen
+en: Every minute while the screen is on and Beeswax is locked, and when you deactivate
+nl: Elke minuut zolang het scherm aan staat en Beeswax vergrendeld is, en als je deactiveert
+en: Finds every app whose uninstall Beeswax blocked, to lift it
+nl: Vindt elke app waarvan Beeswax het verwijderen heeft geblokkeerd, om dat op te heffen
+en: Checks for other users before the first Lock
+nl: Controleert op andere gebruikers vóór de eerste vergrendeling
+en: When you tap Lock, and again when you confirm the code
+nl: Als je op ‘Lock’ tikt, en opnieuw als je de code bevestigt
+en: Checks that Beeswax is the device owner, or manages this user
+nl: Controleert of Beeswax de apparaateigenaar is, of deze gebruiker beheert
+en: <code>DevicePolicyManager.<wbr>isDeviceOwnerApp</code>, <code>isProfileOwnerApp</code>
+nl: <code>DevicePolicyManager.<wbr>isDeviceOwnerApp</code>, <code>isProfileOwnerApp</code>
+en: Whenever Beeswax's screen opens or changes
+nl: Telkens als het scherm van Beeswax opent of verandert
+
+# /privacy-policy/
+en: Privacy policy – Beeswax
+nl: Privacybeleid – Beeswax
+en: What this website records about visits, where it goes and how long it's kept.
+nl: Wat deze website over bezoeken vastlegt, waar dat naartoe gaat en hoe lang het wordt bewaard.
+en: Privacy policy
+nl: Privacybeleid
+en: Last updated: December 2, 2026
+nl: Laatst bijgewerkt: 2 december 2026
+en: This is about this website. The Beeswax app collects nothing and shares nothing. See <a href="/privacy/">Privacy and security</a> for the app.
+nl: Dit gaat over deze website. De Beeswax-app verzamelt niets en deelt niets. Zie <a href="/privacy/">Privacy en beveiliging</a> voor de app.
+en: If your browser has Global Privacy Control (GPC) or Do Not Track (DNT) turned on, your visit is never replayed and your clicks and scrolling aren't recorded.
+nl: Als Global Privacy Control (GPC) of Do Not Track (DNT) aan staat in je browser, wordt je bezoek nooit opnieuw afgespeeld en worden je klikken en scrollen niet vastgelegd.
+en: What's recorded
+nl: Wat wordt vastgelegd
+en: Which pages you visit, which site sent you here, and when.
+nl: Welke pagina's je bezoekt, welke site je hierheen stuurde, en wanneer.
+en: Your browser (like Chrome), system (like Windows), type of device, screen size and language.
+nl: Je browser (zoals Chrome), systeem (zoals Windows), type apparaat, schermgrootte en taal.
+en: Your rough location (country, region and city), worked out from your IP address.
+nl: Je globale locatie (land, regio en stad), afgeleid van je IP-adres.
+en: Where you click and how far you scroll, only shown mixed with everyone else's.
+nl: Waar je klikt en hoe ver je scrolt, alleen getoond samen met die van alle anderen.
+en: For about 1 in 5 visits, a replay of your visit: your mouse, scrolling and clicks. Anything you type is hidden.
+nl: Bij ongeveer 1 op de 5 bezoeken een opname van je bezoek: je muis, scrollen en klikken. Alles wat je typt, wordt verborgen.
+en: What isn't recorded
+nl: Wat niet wordt vastgelegd
+en: Your IP address. It's only used to work out your rough location, to tell which cloud hosting company it belongs to, if any (where most bots run), and to recognise repeat visits for up to a month.
+nl: Je IP-adres. Dat wordt alleen gebruikt om je globale locatie af te leiden, om te zien bij welk cloudhostingbedrijf het hoort, als dat zo is (daar draaien de meeste bots), en om herhaalde bezoeken tot een maand lang te herkennen.
+en: No cookies.
+nl: Geen cookies.
+en: Where it goes
+nl: Waar het naartoe gaat
+en: To Umami, open source analytics on a private server. No analytics company gets it. Cloudflare, which hosts this site, passes it along.
+nl: Naar Umami, open source analytics op een privéserver. Geen enkel analyticsbedrijf krijgt deze gegevens. Cloudflare, dat deze site host, geeft ze door.
+en: How long it's kept
+nl: Hoe lang het wordt bewaard
+en: Replays and clicks for 30 days. Everything else for 1 year or less.
+nl: Opnames en klikken 30 dagen. Al het andere 1 jaar of korter.
+
+# /monero/
+en: Donate with Monero – Beeswax
+nl: Doneer met Monero – Beeswax
+en: Support Beeswax with a Monero donation, and why Monero.
+nl: Steun Beeswax met een donatie in Monero, en waarom Monero.
+en: Donate with Monero
+nl: Doneer met Monero
+en: QR code for Beeswax's Monero address
+nl: QR-code voor het Monero-adres van Beeswax
+en: Monero address
+nl: Monero-adres
+en: Why Monero?
+nl: Waarom Monero?
+en: “Privacy in an open society requires anonymous transaction systems. Until now, cash has been the primary such system.”
+nl: "Privacy in een open samenleving vereist anonieme transactiesystemen. Tot nu toe is contant geld het belangrijkste systeem van dat soort geweest."
+en: Eric Hughes, <a href="https://www.activism.net/cypherpunk/manifesto.html">A Cypherpunk's Manifesto</a> (1993)
+nl: Eric Hughes, <a href="https://www.activism.net/cypherpunk/manifesto.html">A Cypherpunk's Manifesto</a> (1993)
+en: Monero brings privacy to online payments. It's like cash but for the internet: low fees and super fast. It's mined on regular computers instead of specialized hardware, which keeps it decentralized.
+nl: Monero brengt privacy naar online betalingen. Het is als contant geld, maar dan voor internet: lage kosten en supersnel. Het wordt gemined op gewone computers in plaats van gespecialiseerde hardware, wat het gedecentraliseerd houdt.
+en: Most cryptocurrencies, like Bitcoin, are fully transparent. Anyone you pay can see your balance and history. Their communities focus on making their coin more valuable. Monero's community focuses on using it as money.
+nl: De meeste cryptovaluta, zoals Bitcoin, zijn volledig transparant. Iedereen die jij betaalt, kan je saldo en geschiedenis zien. Hun gemeenschappen richten zich op het waardevoller maken van hun munt. De gemeenschap van Monero richt zich op het gebruik ervan als geld.
+en: What do I have to hide? Nobody cares about my purchases. Who cares what I buy?
+nl: Wat heb ik te verbergen? Niemand geeft om mijn aankopen. Wat maakt het uit wat ik koop?
+en: Would you let someone follow you around and write down everything you buy?
+nl: Zou je iemand je overal laten volgen en alles laten opschrijven wat je koopt?
+en: Now what if they started keeping a file on you? And sold it to strangers?
+nl: En wat als die een dossier over je ging bijhouden? En dat aan vreemden verkocht?
+en: This is already happening. Your bank, the card network, and advertisers see, store, and share your transactions. Real, fallible, corruptible humans review them. AI analyzes every purchase and predicts who your friends are, where you go, what you like, and who you're dating. It knows you better than your friends do.
+nl: Dat gebeurt al. Je bank, het kaartnetwerk en adverteerders zien, bewaren en delen je transacties. Echte, feilbare, omkoopbare mensen bekijken ze. AI analyseert elke aankoop en voorspelt wie je vrienden zijn, waar je heen gaat, wat je leuk vindt en met wie je date. Het kent je beter dan je vrienden.
+en: Do you give your best friend lists of all your purchases and where you made them?&nbsp;
+nl: Geef jij je beste vriend lijsten van al je aankopen en waar je ze deed?&nbsp;
+en: Should companies who's only focus is making money off you know more about you than your best friend?
+nl: Moeten bedrijven die alleen maar aan je willen verdienen meer over je weten dan je beste vriend?
+en: Monero is secure, confidential, and decentralized. No data breaches, no censorship. It's just money: always the same (fungible) and always available.
+nl: Monero is veilig, vertrouwelijk en gedecentraliseerd. Geen datalekken, geen censuur. Het is gewoon geld: altijd hetzelfde (fungibel) en altijd beschikbaar.
+en: Monero means money, as it should have been.
+nl: Monero betekent geld, zoals het had moeten zijn.
+en: Official links
+nl: Officiële links
+en: The Monero Project
+nl: Het Monero-project
+en: Source Code
+nl: Broncode
+en: Third-party reviews
+nl: Beoordelingen door derden
+en: Privacy Guides
+nl: =
+en: Comparison of payment methods
+nl: Vergelijking van betaalmethoden
+en: Indexes
+nl: Overzichten
+en: donatemonero.org
+nl: =
+en: monero.eco
+nl: =
+en: KYCnot.me
+nl: =
+en: Monerica
+nl: =
+
+# /license/
+en: CC0 1.0 – Beeswax
+nl: =
+en: The public domain dedication Beeswax is released under, the Creative Commons CC0 1.0 Universal legal code.
+nl: De verklaring waarmee Beeswax in het publieke domein is geplaatst: de juridische tekst van Creative Commons CC0 1.0 Universeel.
+en: CC0 1.0 Universal
+nl: CC0 1.0 Universeel
+en: Beeswax is dedicated to the public domain under the CC0 1.0.
+nl: Beeswax is in het publieke domein geplaatst onder de CC0 1.0.
+en: CREATIVE COMMONS CORPORATION IS NOT A LAW FIRM AND DOES NOT PROVIDE LEGAL SERVICES. DISTRIBUTION OF THIS DOCUMENT DOES NOT CREATE AN ATTORNEY-CLIENT RELATIONSHIP. CREATIVE COMMONS PROVIDES THIS INFORMATION ON AN "AS-IS" BASIS. CREATIVE COMMONS MAKES NO WARRANTIES REGARDING THE USE OF THIS DOCUMENT OR THE INFORMATION OR WORKS PROVIDED HEREUNDER, AND DISCLAIMS LIABILITY FOR DAMAGES RESULTING FROM THE USE OF THIS DOCUMENT OR THE INFORMATION OR WORKS PROVIDED HEREUNDER.
+nl: CREATIVE COMMONS CORPORATION IS GEEN ADVOCATENPRAKTIJK EN VERLEENT GEEN JURIDISCHE DIENSTEN. DE VERSPREIDING VAN DEZE LICENTIE ROEPT GEEN JURIDISCHE RELATIE MET CREATIVE COMMONS IN HET LEVEN. CREATIVE COMMONS VERSPREIDT DEZE INFORMATIE 'AS-IS'. CREATIVE COMMONS STAAT NIET IN VOOR DE INHOUD VAN DE VERSTREKTE INFORMATIE EN SLUIT ALLE AANSPRAKELIJKHEID UIT VOOR ENIGERLEI SCHADE VOORTVLOEIEND UIT HET GEBRUIK VAN DEZE INFORMATIE INDIEN EN VOORZOVER DE WET NIET ANDERS BEPAALT.
+en: Statement of Purpose
+nl: Doelverklaring
+en: The laws of most jurisdictions throughout the world automatically confer exclusive Copyright and Related Rights (defined below) upon the creator and subsequent owner(s) (each and all, an "owner") of an original work of authorship and/or a database (each, a "Work").
+nl: In het recht van de meeste landen wordt het exclusieve Auteursrecht en Aanverwante Rechten (zoals hieronder omschreven) automatisch toegekend aan de maker en de opeenvolgende rechthebbende(n) (hierna gezamenlijk en afzonderlijk aangeduid als "rechthebbende") op een oorspronkelijk auteursrechtelijk beschermd werk en/of databank (hierna aangeduid als een "Werk").
+en: Certain owners wish to permanently relinquish those rights to a Work for the purpose of contributing to a commons of creative, cultural and scientific works ("Commons") that the public can reliably and without fear of later claims of infringement build upon, modify, incorporate in other works, reuse and redistribute as freely as possible in any form whatsoever and for any purposes, including without limitation commercial purposes. These owners may contribute to the Commons to promote the ideal of a free culture and the further production of creative, cultural and scientific works, or to gain reputation or greater distribution for their Work in part through the use and efforts of others.
+nl: Sommige rechthebbenden wensen afstand te doen van hun rechten op een Werk om zo een bijdrage te leveren aan een gemeenschap van vrij toegankelijke creatieve, culturele en wetenschappelijke werken ("Commons"), dat iedereen kan bewerken, aanpassen, opnemen in andere werken, hergebruiken of herdistribueren, ongeacht het doel, inclusief (maar niet beperkt tot) voor commerciële doeleinden, zonder bang te hoeven zijn dat deze rechten worden geschonden. De rechthebbenden kunnen bijvoorbeeld hun Werk beschikbaar stellen aan de Commons om het idee van een vrije cultuur en de productie van creatieve, culturele en wetenschappelijke werken te promoten, of om grotere bekendheid te geven aan hun Werk of de verspreiding ervan bevorderen, deels door het gebruik en de inspanningen van anderen.
+en: For these and/or other purposes and motivations, and without any expectation of additional consideration or compensation, the person associating CC0 with a Work (the "Affirmer"), to the extent that he or she is an owner of Copyright and Related Rights in the Work, voluntarily elects to apply CC0 to the Work and publicly distribute the Work under its terms, with knowledge of his or her Copyright and Related Rights in the Work and the meaning and intended legal effect of CC0 on those rights.
+nl: Voor deze en/of andere doeleinden en redenen, en zonder aanspraak te maken op een aanvullende tegenprestatie of vergoeding, kiest degene die CC0 in verband brengt met een Werk (de "Bekrachtiger") er vrijwillig voor, voor zover hij of zij houder is van het Auteursrecht en Aanverwante Rechten op het Werk, om CC0 op het Werk van toepassing te verklaren en het Werk in het publieke domein te brengen, onder de voorwaarden van CC0, en met inachtneming van zijn of haar Auteursrecht en Aanverwante Rechten op het Werk en van de betekenis en desbetreffende juridische gevolgen van CC0 voor die rechten.
+en: 1. Copyright and Related Rights
+nl: 1. Auteursrecht en Aanverwante Rechten.
+en: A Work made available under CC0 may be protected by copyright and related or neighboring rights ("Copyright and Related Rights"). Copyright and Related Rights include, but are not limited to, the following:
+nl: Op een Werk dat op grond van CC0 beschikbaar is gesteld, kunnen auteursrecht en aanverwante of naburige rechten rusten ("Auteursrecht en Aanverwante Rechten"). Auteursrecht en Aanverwante Rechten omvatten maar zijn niet beperkt tot:
+en: the right to reproduce, adapt, distribute, perform, display, communicate, and translate a Work;
+nl: het recht om een Werk te verveelvoudigen, bewerken, distribueren, uit te voeren, tentoon te spreiden, communiceren en vertalen;
+en: moral rights retained by the original author(s) and/or performer(s);
+nl: de door de oorspronkelijke auteur(s) en/of uitvoerder(s) behouden morele rechten;
+en: publicity and privacy rights pertaining to a person's image or likeness depicted in a Work;
+nl: portretrecht en privacy rechten die verband houden met een in een Werk opgenomen beeltenis of gelijkenis van een persoon;
+en: rights protecting against unfair competition in regards to a Work, subject to the limitations in paragraph 4(a), below;
+nl: rechten die bescherming bieden tegen oneerlijke concurrentie ten aanzien van een Werk, met inachtneming van de in onderstaand artikel 4, lid a, opgenomen beperkingen;
+en: rights protecting the extraction, dissemination, use and reuse of data in a Work;
+nl: rechten die bescherming bieden tegen het opvragen, verspreiden, gebruiken en hergebruiken van in een Werk opgenomen gegevens;
+en: database rights (such as those arising under Directive 96/9/EC of the European Parliament and of the Council of 11 March 1996 on the legal protection of databases, and under any national implementation thereof, including any amended or successor version of such directive); and
+nl: databankrechten (zoals die welke voortvloeien uit Richtlijn 96/9/EG van het Europees Parlement en de Raad van 11 maart 1996 betreffende de rechtsbescherming van databanken en uit nationaal recht krachtens de implementatie van de richtlijn daarin, inclusief de gewijzigde of opeenvolgende versie van die richtlijn); en
+en: other similar, equivalent or corresponding rights throughout the world based on applicable law or treaty, and any national implementations thereof.
+nl: overige vergelijkbare, gelijkwaardige, of overeenkomende rechten waar ook ter wereld, op basis van het toepasselijke recht of verdrag en de implementatie daarvan in nationaal recht.
+en: 2. Waiver
+nl: 2. Afstandsverklaring.
+en: To the greatest extent permitted by, but not in contravention of, applicable law, Affirmer hereby overtly, fully, permanently, irrevocably and unconditionally waives, abandons, and surrenders all of Affirmer's Copyright and Related Rights and associated claims and causes of action, whether now known or unknown (including existing as well as future claims and causes of action), in the Work (i) in all territories worldwide, (ii) for the maximum duration provided by applicable law or treaty (including future time extensions), (iii) in any current or future medium and for any number of copies, and (iv) for any purpose whatsoever, including without limitation commercial, advertising or promotional purposes (the "Waiver"). Affirmer makes the Waiver for the benefit of each member of the public at large and to the detriment of Affirmer's heirs and successors, fully intending that such Waiver shall not be subject to revocation, rescission, cancellation, termination, or any other legal or equitable action to disrupt the quiet enjoyment of the Work by the public as contemplated by Affirmer's express Statement of Purpose.
+nl: Voor zover dit is toegestaan onder en niet in strijd is met het toepasselijke recht, doet Bekrachtiger hierbij uitdrukkelijk, volledig, permanent, onherroepelijk en onvoorwaardelijk afstand van al zijn/haar Auteursrechten en Aanverwante Rechten en van alle daarmee verband houdende vorderingen en gerechtelijke procedures, hetzij bekend of onbekend (en zowel bestaande als toekomstige vorderingen en gerechtelijke procedures), op het Werk en geeft deze op (i) in alle rechtsgebieden ter wereld, (ii) voor de maximale duur toegestaan krachtens het toepasselijke recht of verdrag (inclusief toekomstige verlengingen daarvan), (iii) in elk bestaand of in de toekomst te ontwikkelen medium en ongeacht het aantal kopieën, en (iv) ongeacht het doeleinde, daaronder begrepen maar niet beperkt tot commerciële, reclame of promotionele doeleinden (de "Afstandsverklaring"). Bekrachtiger doet deze Afstandsverklaring ten behoeve van het publieke domein en ten nadele van zijn/haar erfgenamen en rechtsopvolgers, met de volledige intentie deze Afstandsverklaring niet te herroepen, ontbinden, annuleren of beëindigen, en verklaart dat met betrekking daartoe geen rechtsvordering of andere gerechtelijke actie zal worden ingesteld die het ongestoord genot van het Werk door het publiek, zoals overwogen in de expliciete Doelverklaring van Bekrachtiger, zou kunnen verstoren.
+en: 3. Public License Fallback
+nl: 3. Publieke Licentie.
+en: Should any part of the Waiver for any reason be judged legally invalid or ineffective under applicable law, then the Waiver shall be preserved to the maximum extent permitted taking into account Affirmer's express Statement of Purpose. In addition, to the extent the Waiver is so judged Affirmer hereby grants to each affected person a royalty-free, non transferable, non sublicensable, non exclusive, irrevocable and unconditional license to exercise Affirmer's Copyright and Related Rights in the Work (i) in all territories worldwide, (ii) for the maximum duration provided by applicable law or treaty (including future time extensions), (iii) in any current or future medium and for any number of copies, and (iv) for any purpose whatsoever, including without limitation commercial, advertising or promotional purposes (the "License"). The License shall be deemed effective as of the date CC0 was applied by Affirmer to the Work. Should any part of the License for any reason be judged legally invalid or ineffective under applicable law, such partial invalidity or ineffectiveness shall not invalidate the remainder of the License, and in such case Affirmer hereby affirms that he or she will not (i) exercise any of his or her remaining Copyright and Related Rights in the Work or (ii) assert any associated claims and causes of action with respect to the Work, in either case contrary to Affirmer's express Statement of Purpose.
+nl: Als enig deel van de Afstandsverklaring onder het toepasselijke recht, om wat voor reden ook nietig of niet rechtsgeldig worden verklaard, dan blijft de Afstandsverklaring overigens zoveel mogelijk van kracht, met inachtneming van de expliciete Doelverklaring van Bekrachtiger. Daarnaast verleent Bekrachtiger, indien het bovenstaande met betrekking tot de Afstandsverklaring wordt verklaard, elke getroffen persoon een royaltyvrije, niet-overdraagbare, niet-sublicensieerbare, niet-exclusieve, onherroepelijke en onvoorwaardelijke licentie om het Auteursrecht en de Aanverwante Rechten van Bekrachtiger op het Werk uit te oefenen (i) in alle rechtsgebieden ter wereld, (ii) voor de maximale duur toegestaan krachtens het toepasselijke recht of verdrag (inclusief toekomstige verlengingen daarvan), (iii) in elk bestaand of in de toekomst te ontwikkelen medium en ongeacht het aantal kopieën, en (iv) ongeacht het doeleinde, daaronder begrepen maar niet beperkt tot commerciële, reclame of promotionele doeleinden (de "Licentie"). De Licentie wordt geacht van kracht te zijn met ingang van de datum waarop Bekrachtiger CC0 van toepassing heeft verklaard op het Werk. Als enig deel van de Licentie onder het toepasselijke recht om wat voor reden ook nietig of niet rechtsgeldig wordt verklaard, dan tast deze gedeeltelijke nietigheid of niet-rechtsgeldigheid de rest van de Licentie niet aan en in dat geval bevestigt Bekrachtiger hierbij dat hij/zij (i) zijn/haar rechten op het resterende Auteursrecht en Aanverwante Rechten op het Werk niet zal uitoefenen, of (ii) geen verwante rechtsvorderingen en gerechtelijke procedures met betrekking tot het Werk zal instellen, in beide gevallen in afwijking van de uitdrukkelijke Doelverklaring van Bekrachtiger.
+en: 4. Limitations and Disclaimers
+nl: 4. Beperkingen en Verklaringen.
+en: No trademark or patent rights held by Affirmer are waived, abandoned, surrendered, licensed or otherwise affected by this document.
+nl: Van geen enkel handelsmerk of octrooi van Bekrachtiger wordt afstand gedaan als gevolg van dit document, noch worden deze opgegeven, in licentie gegeven of anderszins aangetast.
+en: Affirmer offers the Work as-is and makes no representations or warranties of any kind concerning the Work, express, implied, statutory or otherwise, including without limitation warranties of title, merchantability, fitness for a particular purpose, non infringement, or the absence of latent or other defects, accuracy, or the present or absence of errors, whether or not discoverable, all to the greatest extent permissible under applicable law.
+nl: Bekrachtiger biedt het Werk aan op “as-is” basis en doet geen enkele uitspraak en verstrekt geen enkele garantie met betrekking tot het Werk, expliciet, impliciet, wettelijk of anderszins, waaronder begrepen maar niet beperkt tot garantie van eigendom, verkoopbaarheid, geschiktheid voor een bepaald doel, niet-schending, of de afwezigheid van verborgen of andere gebreken, juistheid, of de aan- of afwezigheid van fouten, ongeacht of deze ontdekt kunnen worden, een en ander voor zover onder het toepasselijke recht is toegestaan.
+en: Affirmer disclaims responsibility for clearing rights of other persons that may apply to the Work or any use thereof, including without limitation any person's Copyright and Related Rights in the Work. Further, Affirmer disclaims responsibility for obtaining any necessary consents, permissions or other rights required for any use of the Work.
+nl: Bekrachtiger is niet verantwoordelijk voor het vrijmaken van rechten van derden die op het Werk of het gebruik daarvan kunnen berusten, zoals maar niet beperkt tot het Auteursrecht en Aanverwante Rechten van derden op het Werk. Bekrachtiger is evenmin verantwoordelijk voor het verkrijgen van de voorgeschreven toestemmingen, vergunningen of andere rechten die vereist zijn voor het gebruik van het Werk.
+en: Affirmer understands and acknowledges that Creative Commons is not a party to this document and has no duty or obligation with respect to this CC0 or use of the Work.
+nl: Bekrachtiger erkent en verklaart dat Creative Commons geen partij is bij dit document en dat op haar geen enkele verplichting of plicht rust met betrekking tot deze CC0 of het gebruik van het Werk.
+
+# 404
+en: Page not found – Beeswax
+nl: Pagina niet gevonden – Beeswax
+en: Page not found
+nl: Pagina niet gevonden
+en: Back to Beeswax
+nl: Terug naar Beeswax
+
+# (menu)
+en: Language
+nl: Taal
+en: Human-written
+nl: Door een mens geschreven
+en: Translated by AI
+nl: Vertaald door AI
+en: Translated by AI from English.
+nl: Vertaald door AI uit het Engels.
+en: Read the English original
+nl: Lees het Engelse origineel
