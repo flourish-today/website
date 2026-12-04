@@ -28,8 +28,8 @@
 html { -webkit-text-size-adjust: 100%; -webkit-tap-highlight-color: transparent; overscroll-behavior: none; background: linear-gradient(#FFFFFF 50%, #84C46B 50%); }
 body { margin: 0; background: var(--sky-pale); color: var(--text); font: 400 17.5px/1.65 var(--body); overflow-x: hidden; }
 a { color: var(--ink); font-weight: 700; text-decoration: underline; text-decoration-color: var(--honey); text-decoration-thickness: 3px; text-underline-offset: 3px; }
-/* Links in text get a pale honey patch on hover, a little wider than the word; menus and link lists keep their own hover */
-a:not([class]):not(footer a, .lang-menu a, .minor a, .more a, .contents a):hover { background-color: var(--honey-pale); border-radius: 4px; box-shadow: 0 0 0 2px var(--honey-pale); -webkit-box-decoration-break: clone; box-decoration-break: clone; }
+/* Every link gets a pale honey patch on hover, a little wider than its words (the language menu keeps its own) */
+a:not([class]):not(.lang-menu a, .minor a, .more a, .contents a, footer ul a):hover { background-color: var(--honey-pale); border-radius: 4px; box-shadow: 0 0 0 2px var(--honey-pale); -webkit-box-decoration-break: clone; box-decoration-break: clone; }
 a:focus-visible, summary:focus-visible, button:focus-visible { outline: 3px solid var(--focus); outline-offset: 3px; }
 a:not(.btn):focus-visible, summary:focus-visible { border-radius: 8px; }
 h1, h2, h3 { font-family: var(--display); color: var(--ink); font-weight: 600; margin: 0; letter-spacing: -0.01em; }
@@ -75,6 +75,9 @@ section { padding: 84px 0; scroll-margin-top: 76px; }
 .minor { display: flex; justify-content: center; flex-wrap: wrap; gap: 14px 34px; margin-top: 30px; }
 .minor a, .more a { display: inline-flex; align-items: center; min-height: 44px; gap: 8px; font-weight: 700; color: var(--text); text-decoration-color: transparent; }
 .minor a:hover, .more a:hover { color: var(--ink); text-decoration-color: var(--honey); }
+/* Links that fill a 44px row: the patch is one line high, the same size as a link in text */
+.minor a, .more a, .contents a, footer ul a { position: relative; isolation: isolate; }
+.minor a:hover::before, .more a:hover::before, .contents a:hover::before, footer ul a:hover::before { content: ""; position: absolute; z-index: -1; inset: calc(50% - 0.68em - 2px) -2px; background: var(--honey-pale); border-radius: 4px; }
 .more a { padding: 8.5px 0; margin: -8.5px 0; }
 .minor svg { width: 21px; height: 21px; }
 
@@ -248,13 +251,13 @@ footer { background: #84C46B; color: var(--ink); padding: 40px 0 64px; margin-to
 .foot { display: grid; grid-template-columns: 1.4fr 1fr 1fr 1fr; gap: 44px; }
 footer .brand { min-height: 44px; margin-bottom: 12px; }
 footer p a { font-weight: 600; text-decoration: none; }
-footer p a:hover { text-decoration: underline; text-decoration-color: var(--ink); text-decoration-thickness: 3px; }
+footer p a:hover { text-decoration: underline; text-decoration-color: var(--honey); text-decoration-thickness: 3px; }
 footer h3 { font: 600 1.05rem/1 var(--display); margin-bottom: 6px; }
 footer ul { list-style: none; margin: 0; padding: 0; display: grid; }
 footer li, footer p { color: #1E3517; font-size: 0.97rem; }
 footer ul a { display: inline-flex; align-items: center; min-height: 44px; font-weight: 600; color: #1E3517; text-decoration: none; }
-footer ul a:hover { color: var(--ink); text-decoration: underline; text-decoration-color: var(--ink); text-decoration-thickness: 3px; }
-footer .xmr-label { display: flex; align-items: center; min-height: 44px; gap: 8px; font-weight: 600; }
+footer ul a:hover { color: var(--ink); text-decoration: underline; text-decoration-color: var(--honey); text-decoration-thickness: 3px; }
+footer .xmr-label { display: inline-flex; align-items: center; min-height: 44px; gap: 8px; font-weight: 600; }
 footer .xmr-label svg { width: 22px; height: 22px; flex: none; }
 footer .xmr-box { margin-top: 6px; background: #1D2229; border-radius: 12px; padding: 10px 12px; font: 500 0.78rem/1.6 var(--mono); }
 footer .xmr-box .copy { position: relative; inset: auto; float: right; width: 28px; height: 28px; border-radius: 8px; margin: 0 0 4px 8px; }
@@ -329,7 +332,7 @@ footer .xmr { user-select: all; -webkit-user-select: all; cursor: text; color: #
 }
 
 footer a.xmr-label { color: #1E3517; text-decoration: none; }
-footer a.xmr-label:hover { color: var(--ink); text-decoration: underline; text-decoration-color: var(--ink); text-decoration-thickness: 3px; }
+footer a.xmr-label:hover { color: var(--ink); text-decoration: underline; text-decoration-color: var(--honey); text-decoration-thickness: 3px; }
 .hero-btns { display: flex; flex-wrap: wrap; gap: 14px; }
 .faq details { scroll-margin-top: 92px; }
 
