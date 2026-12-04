@@ -1,7 +1,8 @@
 // Serves the site's visitor analytics (self-hosted Umami) from the site's own address.
 // _routes.json sends only /-/ here; everything else is a static file.
 const ANALYTICS = "https://forgejo.sungrazing-parrotfish.ts.net";
-const PASSED_ON = ["content-type", "user-agent", "accept-language", "x-umami-cache"];
+// sec-ch-ua is the brand Chromium browsers send, so Brave, Edge and Opera aren't all counted as Chrome.
+const PASSED_ON = ["content-type", "user-agent", "accept-language", "sec-ch-ua", "x-umami-cache"];
 // Big cloud providers, where most bots that run a real browser live, by network number. VPN and Nym
 // servers rent from some of them too, so the tag names the company and says nothing about being a bot.
 const CLOUD_NETWORKS = new Map([
@@ -29,8 +30,10 @@ export default {
       const value = request.headers.get(name);
       if (value) headers.set(name, value);
     }
-    // Umami would otherwise see Cloudflare's address instead of the visitor's.
+    // Umami would otherwise see Cloudflare's address instead of the visitor's. The key (a secret in the
+    // Pages project's settings) tells the server the address comes from here, not from anyone claiming it.
     headers.set("x-visitor-ip", request.headers.get("cf-connecting-ip") ?? "");
+    if (env.VISITOR_KEY) headers.set("x-visitor-key", env.VISITOR_KEY);
 
     // Tags show in Umami's filters; "contains" finds a tag even when a visit has both.
     const tags = [];
