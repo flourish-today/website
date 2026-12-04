@@ -28,7 +28,8 @@
 html { -webkit-text-size-adjust: 100%; -webkit-tap-highlight-color: transparent; overscroll-behavior: none; background: linear-gradient(#FFFFFF 50%, #84C46B 50%); }
 body { margin: 0; background: var(--sky-pale); color: var(--text); font: 400 17.5px/1.65 var(--body); overflow-x: hidden; }
 a { color: var(--ink); font-weight: 700; text-decoration: underline; text-decoration-color: var(--honey); text-decoration-thickness: 3px; text-underline-offset: 3px; }
-a:hover { text-decoration-color: var(--ink); }
+/* Links in text get a pale honey patch on hover, a little wider than the word; menus and link lists keep their own hover */
+a:not([class]):not(footer a, .lang-menu a, .minor a, .more a, .contents a):hover { background-color: var(--honey-pale); border-radius: 4px; box-shadow: 0 0 0 2px var(--honey-pale); -webkit-box-decoration-break: clone; box-decoration-break: clone; }
 a:focus-visible, summary:focus-visible, button:focus-visible { outline: 3px solid var(--focus); outline-offset: 3px; }
 a:not(.btn):focus-visible, summary:focus-visible { border-radius: 8px; }
 h1, h2, h3 { font-family: var(--display); color: var(--ink); font-weight: 600; margin: 0; letter-spacing: -0.01em; }
@@ -408,7 +409,9 @@ footer a.xmr-label:hover { color: var(--ink); text-decoration: underline; text-d
 .cols { display: grid; grid-template-columns: repeat(3, 1fr); gap: 28px; }
 .cols h3 { margin-bottom: 8px; }
 .cols ul { list-style: none; margin: 0; padding: 0; gap: 0; }
-.cols a { display: inline-flex; align-items: center; min-height: 44px; }
+.cols li { position: relative; min-height: 44px; padding-block: 7.5px; }
+/* The link stays the size of its words so its hover patch matches links in text; this makes the whole row tappable */
+.cols a::after { content: ""; position: absolute; inset: 0; }
 
 /* Bees and clouds: placed by hand like the main page's. A bee sits beside a heading,
    --dx from the page's centre (b-l to the left, b-r to the right), --y from the top of its part.
