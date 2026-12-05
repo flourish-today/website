@@ -124,7 +124,11 @@ section { padding: 84px 0; scroll-margin-top: 76px; }
 .phone-pick label:hover span { background: var(--honey-pale); }
 .phone-pick input:checked + span { background: var(--honey); }
 .phone-pick input:focus-visible + span { outline: 3px solid var(--focus); outline-offset: 3px; }
-.hero h1 { font-weight: 700; font-size: clamp(3rem, 8.8vw, 6.6rem); line-height: 0.98; letter-spacing: -0.025em; }
+.hero h1 { font-weight: 700; font-size: calc(clamp(3rem, 8.8vw, 6.6rem) * var(--fit, 1)); line-height: 0.98; letter-spacing: -0.025em; }
+/* Headlines longer than the English shrink so they take no more height than its three lines (measured Dec 4 at
+   400, 1000 and 1280 pixels wide); measure again when a headline's translation changes */
+.hero h1:lang(de), .hero h1:lang(es), .hero h1:lang(it), .hero h1:lang(pt), .hero h1:lang(nl), .hero h1:lang(pl) { --fit: .75; }
+.hero h1:lang(fr) { --fit: .8; }
 /* The outline is a ring of shadows, not a text stroke: browsers paint a stroke over the letters when they're selected,
    which turned the words black on Android; shadows stay behind the fill. */
 .hero h1 .stick, .hero h1 .stick::selection { text-shadow: 0.0375em 0em 0 var(--ink), 0.0346em 0.0144em 0 var(--ink), 0.0265em 0.0265em 0 var(--ink), 0.0144em 0.0346em 0 var(--ink), 0em 0.0375em 0 var(--ink), -0.0144em 0.0346em 0 var(--ink), -0.0265em 0.0265em 0 var(--ink), -0.0346em 0.0144em 0 var(--ink), -0.0375em 0em 0 var(--ink), -0.0346em -0.0144em 0 var(--ink), -0.0265em -0.0265em 0 var(--ink), -0.0144em -0.0346em 0 var(--ink), 0em -0.0375em 0 var(--ink), 0.0144em -0.0346em 0 var(--ink), 0.0265em -0.0265em 0 var(--ink), 0.0346em -0.0144em 0 var(--ink); }
@@ -319,7 +323,7 @@ footer .xmr { user-select: all; -webkit-user-select: all; cursor: text; color: #
   .why .grid { grid-template-columns: 1fr; }
   .cloud { transform: scale(.6); transform-origin: center; }
   .three { grid-template-columns: 1fr; }
-  .hero h1 { font-size: min(16vw, 4.4rem); }
+  .hero h1 { font-size: calc(min(16vw, 4.4rem) * var(--fit, 1)); }
   .stats { grid-template-columns: 1fr; gap: 12px; }
   .stats li { flex-direction: row; justify-content: flex-start; gap: 16px; padding: 14px 18px 14px 12px; }
   .stats b { font-size: 2.6rem; height: 48px; width: 88px; justify-content: center; flex: none; }
