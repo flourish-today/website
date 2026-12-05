@@ -267,8 +267,8 @@ def localize_links(page, path, code):
         bare = re.split(r"[?#]", value)[0]
         if bare in PAGE_PATHS:
             value = f"/{code}{value}"
-        # Each language has its own screenshots, made by Beeswax's screenshots.py
-        elif value.startswith("/screenshots/") and (SITE / "screenshots" / code).is_dir():
+        # Each language has its own screenshots, made by Beeswax's screenshots.py; a picture it lacks stays English
+        elif value.startswith("/screenshots/") and (SITE / "screenshots" / code / value.removeprefix("/screenshots/")).is_file():
             value = f"/screenshots/{code}/" + value.removeprefix("/screenshots/")
         return f'{attr}="{value}"'
 

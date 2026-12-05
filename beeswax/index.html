@@ -39,7 +39,7 @@
 <link rel="preload" href="/fonts/fredoka-700.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/fonts/nunito-400.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/fonts/nunito-700.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/style.css?v=6f627315">
+<link rel="stylesheet" href="/style.css?v=34ed3c57">
 <script src="/site.js?v=047407a9" defer></script>
 <script src="/-/ux.js" data-website-id="3a959d0f-0abb-4981-85f1-0064a8232124" defer></script>
 <script src="/-/uxr.js" data-website-id="3a959d0f-0abb-4981-85f1-0064a8232124" defer></script>
@@ -160,11 +160,14 @@
       <p class="lede">Beeswax blocks web browsers, newly installed apps and any app you pick until you enter your lock code. Give the code to someone you trust, or put it somewhere inconvenient.</p>
       <div class="hero-btns"><a class="btn" href="#download"><svg aria-hidden="true"><use href="#dl"/></svg>Download</a><a class="btn btn-light" href="/setup/"><svg aria-hidden="true"><use href="#list"/></svg>Setup guide</a></div>
     </div>
+    <div class="hero-shots">
     <div class="hero-pair">
-      <figure><div class="crop"><img src="screenshots/before.webp" width="720" height="1480" alt="App drawer before locking, with Brave, Instagram, Vanadium and YouTube"></div><figcaption>Before</figcaption></figure>
+      <figure><div class="crop"><img class="pixel" src="screenshots/before.webp" width="720" height="1480" alt="App drawer before locking, with Chrome, Instagram, TikTok and YouTube"><img class="gos" src="screenshots/grapheneos/before.webp" width="720" height="1480" loading="lazy" alt="App drawer before locking, with Brave, Instagram, Vanadium and YouTube"></div><figcaption>Before</figcaption></figure>
       <svg class="hero-to" aria-hidden="true"><use href="#arrow"/></svg>
-      <figure><div class="crop"><img src="screenshots/after.webp" width="720" height="1480" alt="App drawer after locking, without Brave, Instagram, Vanadium and YouTube"></div><figcaption>After</figcaption></figure>
+      <figure><div class="crop"><img class="pixel" src="screenshots/after.webp" width="720" height="1480" alt="App drawer after locking, without Chrome, Instagram, TikTok and YouTube"><img class="gos" src="screenshots/grapheneos/after.webp" width="720" height="1480" loading="lazy" alt="App drawer after locking, without Brave, Instagram, Vanadium and YouTube"></div><figcaption>After</figcaption></figure>
       <div class="flight fa" style="--w:200px;--tilt:-10deg" aria-hidden="true"><svg class="path" viewBox="0 0 200 90"><path d="M196 38C160 38 140 50 100 60C60 70 40 0 4 20" fill="none" stroke="#5E8FBA" stroke-width="2.5" stroke-linecap="round" stroke-dasharray="2 9" stroke-dashoffset="-4" opacity=".7" vector-effect="non-scaling-stroke"/></svg><span class="buzz"><svg><use href="#bee"/></svg><span class="bzz">bzz</span></span></div>
+    </div>
+      <fieldset class="phone-pick" aria-label="Phone"><label><input type="radio" name="phone" checked><span>Pixel</span></label><label><input type="radio" name="phone" id="phone-gos"><span>GrapheneOS</span></label></fieldset>
       <div class="flight fb to-left flip" style="--w:150px;--tilt:8deg" aria-hidden="true"><svg class="path" viewBox="0 0 200 90"><path d="M196 38C160 38 126 66 88 68C50 70 32 38 48 30C64 22 76 38 64 56C52 74 26 84 4 70" fill="none" stroke="#5E8FBA" stroke-width="2.5" stroke-linecap="round" stroke-dasharray="2 9" stroke-dashoffset="-4" opacity=".7" vector-effect="non-scaling-stroke"/></svg><span class="buzz"><svg><use href="#bee"/></svg><span class="bzz">bz</span></span></div>
     </div>
     </div>
@@ -182,7 +185,7 @@
     <div class="wrap">
       <h2 id="shots-h">Screenshots</h2>
       <ol class="steps" tabindex="0" aria-label="Steps">
-        <li><img src="screenshots/1-pick.webp" width="720" height="1480" alt="Beeswax before locking: Brave, Instagram, Vanadium and YouTube under Blocked; Aurora Store, Bitwarden, Obtainium, Organic Maps and Signal under Allowed"><span class="num" aria-hidden="true">1</span><p>Pick what to block</p></li>
+        <li><img src="screenshots/1-pick.webp" width="720" height="1480" alt="Beeswax before locking: Chrome, Instagram, TikTok and YouTube under Blocked; Calendar, Camera, Clock, Gmail, Google Play Store, Maps and Photos under Allowed"><span class="num" aria-hidden="true">1</span><p>Pick what to block</p></li>
         <li><img src="screenshots/2-code.webp" width="720" height="1480" alt="The new lock code, shown once to save"><span class="num" aria-hidden="true">2</span><p>Save your lock code</p></li>
         <li><img src="screenshots/3-locked.webp" width="720" height="1480" alt="Beeswax locked, asking for the lock code"><span class="num" aria-hidden="true">3</span><p>Lock it</p></li>
         <li><img src="screenshots/4-install.webp" width="720" height="1480" alt="Aurora Store downloading Subway Surfers"><span class="num" aria-hidden="true">4</span><p>Later, you install a game</p></li>

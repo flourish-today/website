@@ -36,8 +36,6 @@ en: Screenshots
 zh-hant: 螢幕截圖
 en: Steps
 zh-hant: 步驟
-en: Beeswax before locking: Brave, Instagram, Vanadium and YouTube under Blocked; Aurora Store, Bitwarden, Obtainium, Organic Maps and Signal under Allowed
-zh-hant: 鎖定前的 Beeswax：Brave、Instagram、Vanadium 和 YouTube 在「Blocked」下；Aurora Store、Bitwarden、Obtainium、Organic Maps 和 Signal 在「Allowed」下
 en: Pick what to block
 zh-hant: 選擇要封鎖的應用程式
 en: The new lock code, shown once to save
@@ -732,3 +730,17 @@ zh-hant: 這個瀏覽器已關閉分析。
 # /
 en: 1
 zh-hant: =
+
+# /
+en: App drawer before locking, with Chrome, Instagram, TikTok and YouTube
+zh-hant: 鎖定前的應用程式清單，有 Chrome、Instagram、TikTok 和 YouTube
+en: App drawer after locking, without Chrome, Instagram, TikTok and YouTube
+zh-hant: 鎖定後的應用程式清單，沒有 Chrome、Instagram、TikTok 和 YouTube
+en: Phone
+zh-hant: 手機
+en: Pixel
+zh-hant: =
+en: GrapheneOS
+zh-hant: =
+en: Beeswax before locking: Chrome, Instagram, TikTok and YouTube under Blocked; Calendar, Camera, Clock, Gmail, Google Play Store, Maps and Photos under Allowed
+zh-hant: 鎖定前的 Beeswax：Chrome、Instagram、TikTok 和 YouTube 在「已封鎖」下；日曆、相機、時鐘、Gmail、Google Play 商店、地圖和相簿在「已允許」下

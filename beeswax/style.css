@@ -113,6 +113,17 @@ section { padding: 84px 0; scroll-margin-top: 76px; }
 .hero-pair img { width: 100%; height: auto; display: block; margin-top: -21.5%; }
 .hero-pair figcaption { font: 600 1.1rem/1.25 var(--display); color: var(--ink); }
 .hero-to { width: 32px; height: 32px; flex: none; color: var(--ink); margin-bottom: 36px; }
+/* Pixel or GrapheneOS in the before and after pictures; radio buttons, so it works without JavaScript */
+.hero-pair .gos { display: none; }
+.hero-shots:has(#phone-gos:checked) .hero-pair .gos { display: block; }
+.hero-shots:has(#phone-gos:checked) .hero-pair .pixel { display: none; }
+.phone-pick { display: flex; width: max-content; margin: 22px auto 0; padding: 0; border: 2px solid var(--ink); border-radius: 14px; background: var(--white); }
+.phone-pick label { display: flex; cursor: pointer; }
+.phone-pick input { position: absolute; opacity: 0; width: 1px; height: 1px; margin: 0; }
+.phone-pick span { display: flex; align-items: center; min-height: 40px; padding: 0 16px; border-radius: 12px; font: 600 1rem/1 var(--display); color: var(--ink); }
+.phone-pick label:hover span { background: var(--honey-pale); }
+.phone-pick input:checked + span { background: var(--honey); }
+.phone-pick input:focus-visible + span { outline: 3px solid var(--focus); outline-offset: 3px; }
 .hero h1 { font-weight: 700; font-size: clamp(3rem, 8.8vw, 6.6rem); line-height: 0.98; letter-spacing: -0.025em; }
 /* The outline is a ring of shadows, not a text stroke: browsers paint a stroke over the letters when they're selected,
    which turned the words black on Android; shadows stay behind the fill. */
@@ -124,8 +135,8 @@ section { padding: 84px 0; scroll-margin-top: 76px; }
 .hero .lede { font-size: clamp(1.12rem, 2.2vw, 1.32rem); line-height: 1.55; max-width: 27em; margin: 28px 0 36px; }
 .deco { position: absolute; pointer-events: none; overflow: visible; }
 .hero .wrap { position: relative; z-index: 1; }
-/* The two bees sit on the corners of the before and after pictures */
-.hero-pair { position: relative; }
+/* One bee sits above the before and after pictures, one below the phone picker */
+.hero-pair, .hero-shots { position: relative; }
 /* Bees with their dotted flight paths ("tails"); each bee sits at the end of its path.
    Two path shapes, flipped and tilted per bee (--w size, --tilt angle), so no two look alike. */
 .flight { position: absolute; --k: 1; width: calc(var(--w, 190px) * var(--k)); aspect-ratio: 200 / 90; transform: rotate(var(--tilt, 0deg)); pointer-events: none; }
@@ -139,7 +150,7 @@ section { padding: 84px 0; scroll-margin-top: 76px; }
 .flight.to-left .bzz { left: auto; right: 78%; transform: rotate(8deg); }
 .flight.flip { --sy: -1; --ey: 58%; }
 .hero-pair .fa { right: 40px; top: -104px; }
-.hero-pair .fb { left: calc(50% + 10px); bottom: -78px; }
+.hero-shots .fb { left: calc(50% + 10px); bottom: -78px; }
 .hero-text { position: relative; }
 .fl-hero { left: 0; top: -48px; }
 /* The bee above the headline shows only on phones */
@@ -288,14 +299,14 @@ footer .xmr { user-select: all; -webkit-user-select: all; cursor: text; color: #
   .why { padding-top: 64px; }
   .hero { padding: 80px 0 24px; }
   .hero-grid { grid-template-columns: 1fr; }
-  .hero-pair { max-width: 420px; }
+  .hero-shots { max-width: 420px; }
   .steps { grid-auto-columns: 62%; }
   .flight { --k: .6; }
   .fl-shots, .fl-setup, .fl-why, .fl-faq { top: 4px; }
   .fl-privacy { bottom: 40px; right: 4%; }
   .hero-pair { margin-top: 90px; }
   .hero-pair .fa { right: 24px; top: -78px; }
-  .hero-pair .fb { bottom: -60px; }
+  .hero-shots .fb { bottom: -60px; }
   .hero { padding-bottom: 64px; }
   .ground { height: 150px; margin-top: 28px; }
   .skep { left: 6%; width: 116px; height: 105px; bottom: 33px; }

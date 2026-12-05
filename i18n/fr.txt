@@ -36,8 +36,6 @@ en: Screenshots
 fr: Captures d'écran
 en: Steps
 fr: Étapes
-en: Beeswax before locking: Brave, Instagram, Vanadium and YouTube under Blocked; Aurora Store, Bitwarden, Obtainium, Organic Maps and Signal under Allowed
-fr: Beeswax avant le verrouillage : Brave, Instagram, Vanadium et YouTube sous « Blocked » ; Aurora Store, Bitwarden, Obtainium, Organic Maps et Signal sous « Allowed »
 en: Pick what to block
 fr: Choisissez quoi bloquer
 en: The new lock code, shown once to save
@@ -732,3 +730,17 @@ fr: Les statistiques sont désactivées dans ce navigateur.
 # /
 en: 1
 fr: =
+
+# /
+en: App drawer before locking, with Chrome, Instagram, TikTok and YouTube
+fr: Liste des applis avant le verrouillage, avec Chrome, Instagram, TikTok et YouTube
+en: App drawer after locking, without Chrome, Instagram, TikTok and YouTube
+fr: Liste des applis après le verrouillage, sans Chrome, Instagram, TikTok ni YouTube
+en: Phone
+fr: Téléphone
+en: Pixel
+fr: =
+en: GrapheneOS
+fr: =
+en: Beeswax before locking: Chrome, Instagram, TikTok and YouTube under Blocked; Calendar, Camera, Clock, Gmail, Google Play Store, Maps and Photos under Allowed
+fr: Beeswax avant le verrouillage : Chrome, Instagram, TikTok et YouTube sous « Bloquées » ; Agenda, Appareil photo, Horloge, Gmail, Google Play Store, Maps et Photos sous « Autorisées »

@@ -36,8 +36,6 @@ en: Screenshots
 nl: Schermafbeeldingen
 en: Steps
 nl: Stappen
-en: Beeswax before locking: Brave, Instagram, Vanadium and YouTube under Blocked; Aurora Store, Bitwarden, Obtainium, Organic Maps and Signal under Allowed
-nl: Beeswax vóór het vergrendelen: Brave, Instagram, Vanadium en YouTube onder ‘Blocked’; Aurora Store, Bitwarden, Obtainium, Organic Maps en Signal onder ‘Allowed’
 en: Pick what to block
 nl: Kies wat je wilt blokkeren
 en: The new lock code, shown once to save
@@ -732,3 +730,17 @@ nl: Analytics staat uit in deze browser.
 # /
 en: 1
 nl: =
+
+# /
+en: App drawer before locking, with Chrome, Instagram, TikTok and YouTube
+nl: App-overzicht vóór het vergrendelen, met Chrome, Instagram, TikTok en YouTube
+en: App drawer after locking, without Chrome, Instagram, TikTok and YouTube
+nl: App-overzicht na het vergrendelen, zonder Chrome, Instagram, TikTok en YouTube
+en: Phone
+nl: Telefoon
+en: Pixel
+nl: =
+en: GrapheneOS
+nl: =
+en: Beeswax before locking: Chrome, Instagram, TikTok and YouTube under Blocked; Calendar, Camera, Clock, Gmail, Google Play Store, Maps and Photos under Allowed
+nl: Beeswax vóór het vergrendelen: Chrome, Instagram, TikTok en YouTube onder ‘Geblokkeerd’; Agenda, Camera, Klok, Gmail, Google Play Store, Maps en Foto's onder ‘Toegestaan’

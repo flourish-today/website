@@ -36,8 +36,6 @@ en: Screenshots
 ja: スクリーンショット
 en: Steps
 ja: 手順
-en: Beeswax before locking: Brave, Instagram, Vanadium and YouTube under Blocked; Aurora Store, Bitwarden, Obtainium, Organic Maps and Signal under Allowed
-ja: ロック前の Beeswax：Brave、Instagram、Vanadium、YouTube は「Blocked」に、Aurora Store、Bitwarden、Obtainium、Organic Maps、Signal は「Allowed」にあります
 en: Pick what to block
 ja: ブロックするものを選ぶ
 en: The new lock code, shown once to save
@@ -732,3 +730,17 @@ ja: このブラウザではアクセス解析がオフです。
 # /
 en: 1
 ja: =
+
+# /
+en: App drawer before locking, with Chrome, Instagram, TikTok and YouTube
+ja: ロック前のアプリ一覧。Chrome、Instagram、TikTok、YouTube があります
+en: App drawer after locking, without Chrome, Instagram, TikTok and YouTube
+ja: ロック後のアプリ一覧。Chrome、Instagram、TikTok、YouTube がありません
+en: Phone
+ja: 端末
+en: Pixel
+ja: =
+en: GrapheneOS
+ja: =
+en: Beeswax before locking: Chrome, Instagram, TikTok and YouTube under Blocked; Calendar, Camera, Clock, Gmail, Google Play Store, Maps and Photos under Allowed
+ja: ロック前の Beeswax：Chrome、Instagram、TikTok、YouTube は「ブロック中」に、カレンダー、カメラ、時計、Gmail、Google Play ストア、マップ、フォトは「許可」にあります
