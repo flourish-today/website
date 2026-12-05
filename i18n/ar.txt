@@ -51,7 +51,7 @@ ar: Aurora Store ينزّل لعبة Subway Surfers
 en: Later, you install a game
 ar: لاحقًا، تثبّت لعبة
 en: The apps list: Subway Surfers, outlined, is already under Blocked
-ar: قائمة التطبيقات: Subway Surfers، المحاطة بإطار، موجودة بالفعل تحت «Blocked»
+ar: قائمة التطبيقات: Subway Surfers، المحاطة بإطار، موجودة بالفعل تحت «محظورة»
 en: It's blocked until you enter your code
 ar: تبقى محظورة حتى تُدخل الرمز
 en: Features
@@ -113,7 +113,7 @@ ar: تحتاج إلى ADB أثناء الإعداد. يمكنك استخدام �
 en: What if I forget my lock code?<span class="plus" aria-hidden="true"></span>
 ar: ماذا لو نسيت رمز القفل؟<span class="plus" aria-hidden="true"></span>
 en: To prevent losing access while preserving a strong lock, Beeswax offers a Lost code recovery feature that you can configure to reset your lock code after requesting to reset and waiting the configured amount of time.
-ar: لكي لا تفقد الوصول مع الحفاظ على قفل قوي، يوفّر Beeswax ميزة استرداد الرمز المفقود («Lost code recovery»)، ويمكنك ضبطها لتعيد تعيين رمز القفل بعد أن تطلب ذلك وتنتظر المدة التي حددتها.
+ar: لكي لا تفقد الوصول مع الحفاظ على قفل قوي، يوفّر Beeswax ميزة استرداد الرمز المفقود، ويمكنك ضبطها لتعيد تعيين رمز القفل بعد أن تطلب ذلك وتنتظر المدة التي حددتها.
 en: Without your lock code, you can't access new apps you install and can't access apps you've blocked. You can still export all your data and access the apps you already have.
 ar: من دون رمز القفل، لا يمكنك فتح التطبيقات الجديدة التي تثبّتها ولا التطبيقات التي حظرتها. لكن يظل بإمكانك تصدير كل بياناتك واستخدام التطبيقات المتاحة لديك أصلًا.
 en: What doesn't work with Beeswax?<span class="plus" aria-hidden="true"></span>
@@ -127,7 +127,7 @@ ar: التطبيقات التي تحتوي على متصفح مدمج، مثل �
 en: How do I remove Beeswax?<span class="plus" aria-hidden="true"></span>
 ar: كيف أزيل Beeswax؟<span class="plus" aria-hidden="true"></span>
 en: Enter your lock code, tap Unlock, then tap Deactivate and confirm.
-ar: أدخل رمز القفل، ثم اضغط «Unlock»، ثم «Deactivate» وأكّد.
+ar: أدخل رمز القفل، ثم اضغط «فتح القفل»، ثم «إلغاء التفعيل» وأكّد.
 en: What if I have an iPhone or iPad?<span class="plus" aria-hidden="true"></span>
 ar: ماذا لو كان لديّ iPhone أو iPad؟<span class="plus" aria-hidden="true"></span>
 en: You should use Apple Configurator (<a href="https://reddit.com/r/nosurf/comments/1731ozp/how_to_turn_your_your_iphone_into_dumb_phone/">guide1</a> / <a href="https://stopa.io/post/297">guide2</a>) to manage your devices, remove the browser and prevent new app installs. A macOS device and a factory reset of your iPhone/iPad are required for the initial setup.
@@ -179,27 +179,27 @@ ar: حظر مجدول، واسترداد، ومزيد من القيود.
 en: Scheduled blocks
 ar: الحظر المجدول
 en: Block chosen apps during a time window. While blocked, they are greyed out and can't be opened. Turn on Lock date and time so changing the clock can't get around a scheduled block.
-ar: احظر تطبيقات تختارها خلال فترة زمنية محددة. أثناء الحظر تظهر باللون الرمادي ولا يمكن فتحها. فعّل «Lock date and time» كي لا يكون تغيير الساعة وسيلة للالتفاف على الحظر المجدول.
+ar: احظر تطبيقات تختارها خلال فترة زمنية محددة. أثناء الحظر تظهر باللون الرمادي ولا يمكن فتحها. فعّل «قفل التاريخ والوقت على الوضع التلقائي» كي لا يكون تغيير الساعة وسيلة للالتفاف على الحظر المجدول.
 en: Lost code recovery
 ar: استرداد الرمز المفقود
 en: Turn it on in More settings and choose a wait. If you lose your lock code, tap Lost code to start the wait, and when it ends, set a new code. Without it, a factory reset is the way back in.
-ar: فعّلها من «More settings» واختر مدة الانتظار. إذا فقدت رمز القفل، اضغط «Lost code» لبدء الانتظار، وعند انتهائه عيّن رمزًا جديدًا. من دونها، تكون إعادة ضبط المصنع هي الطريقة الوحيدة للعودة.
+ar: فعّلها من «إعدادات إضافية» واختر مدة الانتظار. إذا فقدت رمز القفل، اضغط «فقدت الرمز» لبدء الانتظار، وعند انتهائه عيّن رمزًا جديدًا. من دونها، تكون إعادة ضبط المصنع هي الطريقة الوحيدة للعودة.
 en: Block factory reset
 ar: حظر إعادة ضبط المصنع
 en: Prevent a factory reset from Android Settings. A factory reset from the phone's recovery screen remains possible as this is impossible for any device owner app to block. The only way to block a factory reset through recovery mode would be a custom operating system.
 ar: يمنع إعادة ضبط المصنع من إعدادات Android. تظل إعادة ضبط المصنع من شاشة الاسترداد في الهاتف ممكنة، لأنه لا يمكن لأي تطبيق مالك للجهاز حظرها. الطريقة الوحيدة لحظر إعادة الضبط عبر وضع الاسترداد هي نظام تشغيل مخصص.
 en: Lock private DNS
-ar: قفل نظام أسماء النطاقات (DNS) الخاص
+ar: قفل DNS الخاص
 en: Keep the private DNS host you chose in Android Settings, such as a filtering service. Set a host before turning this on. An allowed VPN app may replace it.
 ar: يحافظ على مضيف DNS الخاص الذي اخترته في إعدادات Android، مثل خدمة تصفية. عيّن مضيفًا قبل تفعيل هذه الميزة. قد يستبدله تطبيق VPN مسموح به.
 en: User profiles
 ar: ملفات المستخدمين
 en: Create another user from More settings in the Owner profile. It starts as a copy of the Owner profile, with the same lock code, blocked apps, scheduled blocks and Lost code recovery.
-ar: أنشئ مستخدمًا آخر من «More settings» في ملف المالك. يبدأ نسخةً من ملف المالك، بنفس رمز القفل والتطبيقات المحظورة والحظر المجدول واسترداد الرمز المفقود.
+ar: أنشئ مستخدمًا آخر من «إعدادات إضافية» في ملف المالك. يبدأ نسخةً من ملف المالك، بنفس رمز القفل والتطبيقات المحظورة والحظر المجدول واسترداد الرمز المفقود.
 en: Allow developer options
 ar: السماح بخيارات المطوّرين
 en: Developer options are blocked by default when you activate Beeswax to prevent added attack surface and users forgetting to turn them off. You may allow them if you want through this switch in More settings.
-ar: تُحظر خيارات المطوّرين افتراضيًا عند تفعيل Beeswax، لتجنّب توسيع سطح الهجوم ولكي لا ينسى المستخدمون إيقافها. يمكنك السماح بها إن أردت من هذا المفتاح في «More settings».
+ar: تُحظر خيارات المطوّرين افتراضيًا عند تفعيل Beeswax، لتجنّب توسيع سطح الهجوم ولكي لا ينسى المستخدمون إيقافها. يمكنك السماح بها إن أردت من هذا المفتاح في «إعدادات إضافية».
 
 # /setup/
 en: Setup – Beeswax
@@ -223,7 +223,7 @@ ar: يوقف Beeswax ‏ADB ويحظر خيارات المطوّرين بمجر�
 en: In Beeswax, switch off every app you want blocked and configure the additional settings you want.
 ar: في Beeswax، أوقف كل تطبيق تريد حظره واضبط الإعدادات الإضافية التي تريدها.
 en: Tap Lock, save the lock code, type it back and tap Lock again. Save it somewhere you can't easily get to, or give it to someone you trust.
-ar: اضغط «Lock»، واحفظ رمز القفل، ثم اكتبه مرة أخرى واضغط «Lock» مجددًا. احفظه في مكان يصعب عليك الوصول إليه، أو أعطه لشخص تثق به.
+ar: اضغط «قفل»، واحفظ رمز القفل، ثم اكتبه مرة أخرى واضغط «قفل» مجددًا. احفظه في مكان يصعب عليك الوصول إليه، أو أعطه لشخص تثق به.
 en: Congrats, you're done! The apps you switched off can no longer be opened without your lock code. See the <a href="/faq/">FAQ</a>&nbsp;if you have any questions and don't hesitate to open an issue or contact me if you're having trouble.
 ar: تهانينا، انتهيت! لم يعد بالإمكان فتح التطبيقات التي أوقفتها من دون رمز القفل. راجع <a href="/faq/">الأسئلة الشائعة</a> إن كانت لديك أي أسئلة، ولا تتردد في فتح بلاغ (issue) أو التواصل معي إن واجهت مشكلة.
 en: Connecting ADB
@@ -279,7 +279,7 @@ ar: تحتاج إلى ADB أثناء الإعداد. يمكنك استخدام �
 en: How do I allow or block an app later?<span class="plus" aria-hidden="true"></span>
 ar: كيف أسمح بتطبيق أو أحظره لاحقًا؟<span class="plus" aria-hidden="true"></span>
 en: Open Beeswax, enter your lock code, tap Unlock and flip the app's switch. New apps are blocked when you install them, and you allow them the same way.
-ar: افتح Beeswax، وأدخل رمز القفل، واضغط «Unlock» ثم بدّل مفتاح التطبيق. التطبيقات الجديدة تُحظر عند تثبيتها، وتسمح بها بالطريقة نفسها.
+ar: افتح Beeswax، وأدخل رمز القفل، واضغط «فتح القفل» ثم بدّل مفتاح التطبيق. التطبيقات الجديدة تُحظر عند تثبيتها، وتسمح بها بالطريقة نفسها.
 en: Links that would open in a browser don't open if you've blocked all browsers.
 ar: الروابط التي كانت ستُفتح في متصفح لا تُفتح إذا حظرت كل المتصفحات.
 en: Apps with a built-in browser, like a help link or an in-app browser, may still open websites. The vast majority of websites do not allow this bypass and this practice is recommended against by Android's security guidelines.
@@ -399,29 +399,29 @@ ar: يحظر ميزات تصحيح الأخطاء، كي لا يمكن استخ�
 en: <code>DevicePolicyManager.<wbr>addUserRestriction</code> and <code>clearUserRestriction</code> with <code>DISALLOW_DEBUGGING_FEATURES</code>
 ar: <code>DevicePolicyManager.<wbr>addUserRestriction</code> و<code>clearUserRestriction</code> مع <code>DISALLOW_DEBUGGING_FEATURES</code>
 en: When Beeswax is activated, when you lock, and when you turn Allow developer options off or on
-ar: عند تفعيل Beeswax، وعند القفل، وعند إيقاف «Allow developer options» أو تشغيله
+ar: عند تفعيل Beeswax، وعند القفل، وعند إيقاف «السماح بخيارات المطوّرين» أو تشغيله
 en: Blocks factory reset from Settings
 ar: يحظر إعادة ضبط المصنع من الإعدادات
 en: <code>DevicePolicyManager.<wbr>addUserRestriction</code> and <code>clearUserRestriction</code> with <code>DISALLOW_FACTORY_RESET</code>
 ar: <code>DevicePolicyManager.<wbr>addUserRestriction</code> و<code>clearUserRestriction</code> مع <code>DISALLOW_FACTORY_RESET</code>
 en: When you turn Block factory reset on or off
-ar: عند تشغيل «Block factory reset» أو إيقافه
+ar: عند تشغيل «حظر إعادة ضبط المصنع» أو إيقافه
 en: Locks private DNS
 ar: يقفل DNS الخاص
 en: <code>DevicePolicyManager.<wbr>addUserRestriction</code> and <code>clearUserRestriction</code> with <code>DISALLOW_CONFIG_PRIVATE_DNS</code>
 ar: <code>DevicePolicyManager.<wbr>addUserRestriction</code> و<code>clearUserRestriction</code> مع <code>DISALLOW_CONFIG_PRIVATE_DNS</code>
 en: When you turn Lock private DNS on or off
-ar: عند تشغيل «Lock private DNS» أو إيقافه
+ar: عند تشغيل «قفل DNS الخاص» أو إيقافه
 en: Turns on automatic time and time zone, and prevents clock changes
 ar: يشغّل الضبط التلقائي للوقت والمنطقة الزمنية، ويمنع تغيير الساعة
 en: <code>DevicePolicyManager.<wbr>setAutoTimeEnabled</code>, <code>setAutoTimeZoneEnabled</code>, <code>addUserRestriction</code> and <code>clearUserRestriction</code> with <code>DISALLOW_CONFIG_DATE_TIME</code>
 ar: <code>DevicePolicyManager.<wbr>setAutoTimeEnabled</code> و<code>setAutoTimeZoneEnabled</code> و<code>addUserRestriction</code> و<code>clearUserRestriction</code> مع <code>DISALLOW_CONFIG_DATE_TIME</code>
 en: When you turn Lock date and time on or off
-ar: عند تشغيل «Lock date and time» أو إيقافه
+ar: عند تشغيل «قفل التاريخ والوقت على الوضع التلقائي» أو إيقافه
 en: Creates a user managed by Beeswax, with all built-in apps and a copy of the Owner profile's lock code (its salt and hash), app choices, schedule and Lost code recovery
 ar: ينشئ مستخدمًا يديره Beeswax، فيه كل التطبيقات المدمجة ونسخة من رمز القفل لملف المالك (الملح والبصمة الخاصة به)، واختيارات التطبيقات، والجدول الزمني، واسترداد الرمز المفقود
 en: When you create a user in More settings
-ar: عند إنشاء مستخدم من «More settings»
+ar: عند إنشاء مستخدم من «إعدادات إضافية»
 en: Blocks Private Space in a managed user on Android 15 and newer
 ar: يحظر المساحة الخاصة لدى المستخدم المُدار في Android 15 والإصدارات الأحدث
 en: <code>DevicePolicyManager.<wbr>addUserRestriction</code> with <code>DISALLOW_ADD_PRIVATE_PROFILE</code>
@@ -435,7 +435,7 @@ ar: يحظر عند القفل، أو عند إيقاف تطبيق، أو عند
 en: Pauses scheduled apps, which stay on the home screen greyed out and can't be opened
 ar: يوقف التطبيقات المجدولة مؤقتًا، فتبقى على الشاشة الرئيسية باللون الرمادي ولا يمكن فتحها
 en: During the schedule's window, while Use scheduled blocks is on
-ar: خلال الفترة المجدولة، ما دام «Use scheduled blocks» مفعّلًا
+ar: خلال الفترة المجدولة، ما دام «استخدام الحظر المجدول» مفعّلًا
 en: Stops a blocked or paused built-in app from being uninstalled, so "Uninstall updates" can't bring back an unblocked copy
 ar: يمنع إلغاء تثبيت تطبيق مدمج محظور أو موقوف مؤقتًا، كي لا يُرجع «إلغاء تثبيت التحديثات» نسخة غير محظورة
 en: While the app is blocked or paused
@@ -493,11 +493,11 @@ ar: يعرض التطبيقات المحظورة، ويعثر على كل تطب
 en: When Beeswax shows its list while locked, and when you deactivate
 ar: عندما يعرض Beeswax قائمته وهو مقفل، وعند إلغاء التفعيل
 en: Shows More settings' switches as Android has them
-ar: يعرض مفاتيح «More settings» كما هي في Android
+ar: يعرض مفاتيح «إعدادات إضافية» كما هي في Android
 en: When More settings opens
-ar: عند فتح «More settings»
+ar: عند فتح «إعدادات إضافية»
 en: Reads the private DNS set in Settings, so Lock private DNS can show it and refuse when none is set
-ar: يقرأ DNS الخاص المعيّن في الإعدادات، كي يتمكن «Lock private DNS» من عرضه ورفض التفعيل إذا لم يكن معيّنًا
+ar: يقرأ DNS الخاص المعيّن في الإعدادات، كي يتمكن «قفل DNS الخاص» من عرضه ورفض التفعيل إذا لم يكن معيّنًا
 en: <code>DevicePolicyManager.<wbr>getGlobalPrivateDnsMode</code>, <code>DevicePolicyManager.<wbr>getGlobalPrivateDnsHost</code>
 ar: <code>DevicePolicyManager.<wbr>getGlobalPrivateDnsMode</code>، <code>DevicePolicyManager.<wbr>getGlobalPrivateDnsHost</code>
 en: Finds which scheduled apps are paused, and every paused app to lift it
@@ -509,7 +509,7 @@ ar: يعثر على كل تطبيق منع Beeswax إلغاء تثبيته، ل�
 en: Checks for other users before the first Lock
 ar: يتحقق من وجود مستخدمين آخرين قبل أول قفل
 en: When you tap Lock, and again when you confirm the code
-ar: عند الضغط على «Lock»، ومرة أخرى عند تأكيد الرمز
+ar: عند الضغط على «قفل»، ومرة أخرى عند تأكيد الرمز
 en: Checks that Beeswax is the device owner, or manages this user
 ar: يتحقق من أن Beeswax هو مالك الجهاز، أو أنه يدير هذا المستخدم
 en: <code>DevicePolicyManager.<wbr>isDeviceOwnerApp</code>, <code>isProfileOwnerApp</code>

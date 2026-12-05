@@ -51,7 +51,7 @@ hi: Aurora Store में Subway Surfers डाउनलोड हो रहा
 en: Later, you install a game
 hi: बाद में, आप कोई गेम इंस्टॉल करते हैं
 en: The apps list: Subway Surfers, outlined, is already under Blocked
-hi: ऐप की सूची: बॉर्डर वाला Subway Surfers पहले से ही "Blocked" में है
+hi: ऐप की सूची: बॉर्डर वाला Subway Surfers पहले से ही "ब्लॉक किए गए" में है
 en: It's blocked until you enter your code
 hi: कोड डालने तक वह ब्लॉक रहता है
 en: Features
@@ -113,7 +113,7 @@ hi: सेटअप के दौरान आपको ADB चाहिए। �
 en: What if I forget my lock code?<span class="plus" aria-hidden="true"></span>
 hi: अगर मैं अपना लॉक कोड भूल जाऊं तो?<span class="plus" aria-hidden="true"></span>
 en: To prevent losing access while preserving a strong lock, Beeswax offers a Lost code recovery feature that you can configure to reset your lock code after requesting to reset and waiting the configured amount of time.
-hi: मज़बूत लॉक बनाए रखते हुए भी आपका एक्सेस न छूटे, इसके लिए Beeswax में खोए कोड की रिकवरी ("Lost code recovery") की सुविधा है। इसे सेट करने पर आप लॉक कोड रीसेट करने का अनुरोध कर सकते हैं, और तय समय तक इंतज़ार करने के बाद उसे रीसेट कर सकते हैं।
+hi: मज़बूत लॉक बनाए रखते हुए भी आपका एक्सेस न छूटे, इसके लिए Beeswax में खोए कोड की रिकवरी की सुविधा है। इसे सेट करने पर आप लॉक कोड रीसेट करने का अनुरोध कर सकते हैं, और तय समय तक इंतज़ार करने के बाद उसे रीसेट कर सकते हैं।
 en: Without your lock code, you can't access new apps you install and can't access apps you've blocked. You can still export all your data and access the apps you already have.
 hi: लॉक कोड के बिना आप नए इंस्टॉल किए गए ऐप और अपने ब्लॉक किए हुए ऐप नहीं खोल सकते। फिर भी आप अपना सारा डेटा एक्सपोर्ट कर सकते हैं और जो ऐप पहले से आपके पास हैं उन्हें इस्तेमाल कर सकते हैं।
 en: What doesn't work with Beeswax?<span class="plus" aria-hidden="true"></span>
@@ -127,7 +127,7 @@ hi: जिन ऐप में अपना ब्राउज़र होत�
 en: How do I remove Beeswax?<span class="plus" aria-hidden="true"></span>
 hi: मैं Beeswax को कैसे हटाऊं?<span class="plus" aria-hidden="true"></span>
 en: Enter your lock code, tap Unlock, then tap Deactivate and confirm.
-hi: अपना लॉक कोड डालें, "Unlock" पर टैप करें, फिर "Deactivate" पर टैप करें और पुष्टि करें।
+hi: अपना लॉक कोड डालें, "अनलॉक करें" पर टैप करें, फिर "बंद करें" पर टैप करें और पुष्टि करें।
 en: What if I have an iPhone or iPad?<span class="plus" aria-hidden="true"></span>
 hi: अगर मेरे पास iPhone या iPad हो तो?<span class="plus" aria-hidden="true"></span>
 en: You should use Apple Configurator (<a href="https://reddit.com/r/nosurf/comments/1731ozp/how_to_turn_your_your_iphone_into_dumb_phone/">guide1</a> / <a href="https://stopa.io/post/297">guide2</a>) to manage your devices, remove the browser and prevent new app installs. A macOS device and a factory reset of your iPhone/iPad are required for the initial setup.
@@ -179,27 +179,27 @@ hi: शेड्यूल किए गए ब्लॉक, रिकवरी �
 en: Scheduled blocks
 hi: शेड्यूल किए गए ब्लॉक
 en: Block chosen apps during a time window. While blocked, they are greyed out and can't be opened. Turn on Lock date and time so changing the clock can't get around a scheduled block.
-hi: चुने हुए ऐप किसी तय समय में ब्लॉक करें। ब्लॉक रहने के दौरान वे धूसर दिखते हैं और खोले नहीं जा सकते। "Lock date and time" चालू करें, ताकि घड़ी बदलकर शेड्यूल किए गए ब्लॉक से बचा न जा सके।
+hi: चुने हुए ऐप किसी तय समय में ब्लॉक करें। ब्लॉक रहने के दौरान वे धूसर दिखते हैं और खोले नहीं जा सकते। "तारीख और समय को अपने-आप सेट होने पर लॉक करें" चालू करें, ताकि घड़ी बदलकर शेड्यूल किए गए ब्लॉक से बचा न जा सके।
 en: Lost code recovery
-hi: खोए कोड की रिकवरी ("Lost code recovery")
+hi: खोए कोड की रिकवरी
 en: Turn it on in More settings and choose a wait. If you lose your lock code, tap Lost code to start the wait, and when it ends, set a new code. Without it, a factory reset is the way back in.
-hi: इसे "More settings" में चालू करें और इंतज़ार का समय चुनें। अगर आपका लॉक कोड खो जाए, तो इंतज़ार शुरू करने के लिए "Lost code" पर टैप करें, और इंतज़ार ख़त्म होने पर नया कोड सेट करें। इसके बिना वापस अंदर आने का रास्ता सिर्फ़ फ़ैक्ट्री रीसेट है।
+hi: इसे "और सेटिंग" में चालू करें और इंतज़ार का समय चुनें। अगर आपका लॉक कोड खो जाए, तो इंतज़ार शुरू करने के लिए "कोड खो गया" पर टैप करें, और इंतज़ार ख़त्म होने पर नया कोड सेट करें। इसके बिना वापस अंदर आने का रास्ता सिर्फ़ फ़ैक्ट्री रीसेट है।
 en: Block factory reset
-hi: फ़ैक्ट्री रीसेट ब्लॉक करें ("Block factory reset")
+hi: फ़ैक्ट्री रीसेट ब्लॉक करें
 en: Prevent a factory reset from Android Settings. A factory reset from the phone's recovery screen remains possible as this is impossible for any device owner app to block. The only way to block a factory reset through recovery mode would be a custom operating system.
 hi: Android सेटिंग से फ़ैक्ट्री रीसेट रोकें। फ़ोन की रिकवरी स्क्रीन से फ़ैक्ट्री रीसेट फिर भी हो सकता है, क्योंकि कोई भी डिवाइस ओनर ऐप उसे ब्लॉक नहीं कर सकता। रिकवरी मोड से फ़ैक्ट्री रीसेट रोकने का एकमात्र तरीका कोई कस्टम ऑपरेटिंग सिस्टम होगा।
 en: Lock private DNS
-hi: प्राइवेट DNS बदलने से रोकें ("Lock private DNS")
+hi: निजी डीएनएस बदलने से रोकें
 en: Keep the private DNS host you chose in Android Settings, such as a filtering service. Set a host before turning this on. An allowed VPN app may replace it.
 hi: Android सेटिंग में आपका चुना हुआ निजी डीएनएस होस्ट, जैसे कोई फ़िल्टरिंग सर्विस, बदला न जा सके। इसे चालू करने से पहले कोई होस्ट सेट करें। अनुमति वाला कोई VPN ऐप उसकी जगह ले सकता है।
 en: User profiles
 hi: उपयोगकर्ता प्रोफ़ाइल
 en: Create another user from More settings in the Owner profile. It starts as a copy of the Owner profile, with the same lock code, blocked apps, scheduled blocks and Lost code recovery.
-hi: ओनर प्रोफ़ाइल में "More settings" से दूसरा उपयोगकर्ता बनाएं। वह ओनर प्रोफ़ाइल की कॉपी के रूप में शुरू होता है, उसी लॉक कोड, ब्लॉक किए गए ऐप, शेड्यूल किए गए ब्लॉक और खोए कोड की रिकवरी के साथ।
+hi: ओनर प्रोफ़ाइल में "और सेटिंग" से दूसरा उपयोगकर्ता बनाएं। वह ओनर प्रोफ़ाइल की कॉपी के रूप में शुरू होता है, उसी लॉक कोड, ब्लॉक किए गए ऐप, शेड्यूल किए गए ब्लॉक और खोए कोड की रिकवरी के साथ।
 en: Allow developer options
-hi: डेवलपर के लिए सेटिंग और टूल की अनुमति दें ("Allow developer options")
+hi: डेवलपर के लिए सेटिंग और टूल की अनुमति दें
 en: Developer options are blocked by default when you activate Beeswax to prevent added attack surface and users forgetting to turn them off. You may allow them if you want through this switch in More settings.
-hi: Beeswax चालू करने पर डेवलपर के लिए सेटिंग और टूल डिफ़ॉल्ट रूप से ब्लॉक हो जाते हैं, ताकि हमले का दायरा न बढ़े और कोई उन्हें बंद करना न भूले। चाहें तो आप "More settings" में इस स्विच से उनकी अनुमति दे सकते हैं।
+hi: Beeswax चालू करने पर डेवलपर के लिए सेटिंग और टूल डिफ़ॉल्ट रूप से ब्लॉक हो जाते हैं, ताकि हमले का दायरा न बढ़े और कोई उन्हें बंद करना न भूले। चाहें तो आप "और सेटिंग" में इस स्विच से उनकी अनुमति दे सकते हैं।
 
 # /setup/
 en: Setup – Beeswax
@@ -223,7 +223,7 @@ hi: चालू होते ही Beeswax, ADB बंद कर देता 
 en: In Beeswax, switch off every app you want blocked and configure the additional settings you want.
 hi: Beeswax में, हर उस ऐप का स्विच बंद करें जिसे आप ब्लॉक करना चाहते हैं, और अपनी पसंद की अतिरिक्त सेटिंग करें।
 en: Tap Lock, save the lock code, type it back and tap Lock again. Save it somewhere you can't easily get to, or give it to someone you trust.
-hi: "Lock" पर टैप करें, लॉक कोड सेव करें, उसे दोबारा टाइप करें और फिर से "Lock" पर टैप करें। उसे ऐसी जगह सेव करें जहां आप आसानी से न पहुंच सकें, या किसी भरोसेमंद व्यक्ति को दे दें।
+hi: "लॉक करें" पर टैप करें, लॉक कोड सेव करें, उसे दोबारा टाइप करें और फिर से "लॉक करें" पर टैप करें। उसे ऐसी जगह सेव करें जहां आप आसानी से न पहुंच सकें, या किसी भरोसेमंद व्यक्ति को दे दें।
 en: Congrats, you're done! The apps you switched off can no longer be opened without your lock code. See the <a href="/faq/">FAQ</a>&nbsp;if you have any questions and don't hesitate to open an issue or contact me if you're having trouble.
 hi: बधाई हो, काम पूरा! आपने जिन ऐप को बंद किया है, वे अब लॉक कोड के बिना नहीं खुल सकते। कोई सवाल हो तो <a href="/faq/">सवाल-जवाब</a>&nbsp;देखें, और कोई दिक्कत आए तो बेझिझक issue खोलें या मुझसे संपर्क करें।
 en: Connecting ADB
@@ -279,7 +279,7 @@ hi: सेटअप के दौरान आपको ADB चाहिए। �
 en: How do I allow or block an app later?<span class="plus" aria-hidden="true"></span>
 hi: बाद में किसी ऐप को अनुमति कैसे दूं या ब्लॉक कैसे करूं?<span class="plus" aria-hidden="true"></span>
 en: Open Beeswax, enter your lock code, tap Unlock and flip the app's switch. New apps are blocked when you install them, and you allow them the same way.
-hi: Beeswax खोलें, अपना लॉक कोड डालें, "Unlock" पर टैप करें और ऐप का स्विच बदलें। नए ऐप इंस्टॉल होते ही ब्लॉक हो जाते हैं, और उन्हें भी इसी तरह अनुमति दी जाती है।
+hi: Beeswax खोलें, अपना लॉक कोड डालें, "अनलॉक करें" पर टैप करें और ऐप का स्विच बदलें। नए ऐप इंस्टॉल होते ही ब्लॉक हो जाते हैं, और उन्हें भी इसी तरह अनुमति दी जाती है।
 en: Links that would open in a browser don't open if you've blocked all browsers.
 hi: अगर आपने सारे ब्राउज़र ब्लॉक कर दिए हैं, तो ब्राउज़र में खुलने वाले लिंक नहीं खुलते।
 en: Apps with a built-in browser, like a help link or an in-app browser, may still open websites. The vast majority of websites do not allow this bypass and this practice is recommended against by Android's security guidelines.
@@ -299,7 +299,7 @@ hi: हां। इसमें बिल्कुल भी टेलीमे
 en: What are the risks?<span class="plus" aria-hidden="true"></span>
 hi: इसके जोखिम क्या हैं?<span class="plus" aria-hidden="true"></span>
 en: One risk with Beeswax, and device-owner apps in general, is the amount of trust you have to put in them. Device-owner apps are given a huge number of abilities by Android. Beeswax uses only the few listed in <a href="/privacy/#device-management-apis-used">Privacy and security</a>, and they are undone cleanly if you deactivate it. There's no prompt for them, unlike certain permissions in regular apps.
-hi: Beeswax और आम तौर पर डिवाइस ओनर ऐप का एक जोखिम यह है कि आपको उन पर काफ़ी भरोसा करना पड़ता है। Android, डिवाइस ओनर ऐप को बहुत सारी क्षमताएं देता है। Beeswax उनमें से सिर्फ़ वे कुछ इस्तेमाल करता है जो <a href="/privacy/#device-management-apis-used">निजता और सुरक्षा</a> में लिखी हैं, और Beeswax को "Deactivate" करने पर वे पूरी तरह हट जाती हैं। आम ऐप की कुछ अनुमतियों से अलग, इनके लिए कोई प्रॉम्प्ट नहीं आता।
+hi: Beeswax और आम तौर पर डिवाइस ओनर ऐप का एक जोखिम यह है कि आपको उन पर काफ़ी भरोसा करना पड़ता है। Android, डिवाइस ओनर ऐप को बहुत सारी क्षमताएं देता है। Beeswax उनमें से सिर्फ़ वे कुछ इस्तेमाल करता है जो <a href="/privacy/#device-management-apis-used">निजता और सुरक्षा</a> में लिखी हैं, और Beeswax को "बंद करें" करने पर वे पूरी तरह हट जाती हैं। आम ऐप की कुछ अनुमतियों से अलग, इनके लिए कोई प्रॉम्प्ट नहीं आता।
 en: Will I always need ADB to activate Beeswax?<span class="plus" aria-hidden="true"></span>
 hi: क्या Beeswax चालू करने के लिए मुझे हमेशा ADB की ज़रूरत होगी?<span class="plus" aria-hidden="true"></span>
 en: In the future, depending on GrapheneOS, Beeswax will be updated so you can install it and make it the device owner without ADB, through QR code provisioning during initial device setup (<a href="https://github.com/GrapheneOS/platform_packages_apps_SetupWizard2/issues/35">issue</a> / <a href="https://github.com/GrapheneOS/platform_packages_apps_SetupWizard2/pull/51">pull request</a>). You can add reactions to the issue to show support, but please only comment if you have something meaningful to add.
@@ -399,29 +399,29 @@ hi: डीबगिंग सुविधाएं ब्लॉक करता 
 en: <code>DevicePolicyManager.<wbr>addUserRestriction</code> and <code>clearUserRestriction</code> with <code>DISALLOW_DEBUGGING_FEATURES</code>
 hi: <code>DevicePolicyManager.<wbr>addUserRestriction</code> और <code>clearUserRestriction</code>, <code>DISALLOW_DEBUGGING_FEATURES</code> के साथ
 en: When Beeswax is activated, when you lock, and when you turn Allow developer options off or on
-hi: Beeswax चालू होने पर, जब आप लॉक करते हैं, और जब आप "Allow developer options" बंद या चालू करते हैं
+hi: Beeswax चालू होने पर, जब आप लॉक करते हैं, और जब आप "डेवलपर के लिए सेटिंग और टूल की अनुमति दें" बंद या चालू करते हैं
 en: Blocks factory reset from Settings
 hi: सेटिंग से फ़ैक्ट्री रीसेट ब्लॉक करता है
 en: <code>DevicePolicyManager.<wbr>addUserRestriction</code> and <code>clearUserRestriction</code> with <code>DISALLOW_FACTORY_RESET</code>
 hi: <code>DevicePolicyManager.<wbr>addUserRestriction</code> और <code>clearUserRestriction</code>, <code>DISALLOW_FACTORY_RESET</code> के साथ
 en: When you turn Block factory reset on or off
-hi: जब आप "Block factory reset" चालू या बंद करते हैं
+hi: जब आप "फ़ैक्ट्री रीसेट ब्लॉक करें" चालू या बंद करते हैं
 en: Locks private DNS
 hi: प्राइवेट DNS को बदलने से रोकता है
 en: <code>DevicePolicyManager.<wbr>addUserRestriction</code> and <code>clearUserRestriction</code> with <code>DISALLOW_CONFIG_PRIVATE_DNS</code>
 hi: <code>DevicePolicyManager.<wbr>addUserRestriction</code> और <code>clearUserRestriction</code>, <code>DISALLOW_CONFIG_PRIVATE_DNS</code> के साथ
 en: When you turn Lock private DNS on or off
-hi: जब आप "Lock private DNS" चालू या बंद करते हैं
+hi: जब आप "निजी डीएनएस बदलने से रोकें" चालू या बंद करते हैं
 en: Turns on automatic time and time zone, and prevents clock changes
 hi: अपने-आप सेट होने वाला समय और टाइम ज़ोन चालू करता है, और घड़ी बदलने से रोकता है
 en: <code>DevicePolicyManager.<wbr>setAutoTimeEnabled</code>, <code>setAutoTimeZoneEnabled</code>, <code>addUserRestriction</code> and <code>clearUserRestriction</code> with <code>DISALLOW_CONFIG_DATE_TIME</code>
 hi: <code>DevicePolicyManager.<wbr>setAutoTimeEnabled</code>, <code>setAutoTimeZoneEnabled</code>, <code>addUserRestriction</code> और <code>clearUserRestriction</code>, <code>DISALLOW_CONFIG_DATE_TIME</code> के साथ
 en: When you turn Lock date and time on or off
-hi: जब आप "Lock date and time" चालू या बंद करते हैं
+hi: जब आप "तारीख और समय को अपने-आप सेट होने पर लॉक करें" चालू या बंद करते हैं
 en: Creates a user managed by Beeswax, with all built-in apps and a copy of the Owner profile's lock code (its salt and hash), app choices, schedule and Lost code recovery
 hi: Beeswax से मैनेज होने वाला एक उपयोगकर्ता बनाता है, जिसमें फ़ोन के सभी बिल्ट-इन ऐप होते हैं और ओनर प्रोफ़ाइल के लॉक कोड (उसका salt और हैश), ऐप के चुनाव, शेड्यूल और खोए कोड की रिकवरी की कॉपी होती है
 en: When you create a user in More settings
-hi: जब आप "More settings" में उपयोगकर्ता बनाते हैं
+hi: जब आप "और सेटिंग" में उपयोगकर्ता बनाते हैं
 en: Blocks Private Space in a managed user on Android 15 and newer
 hi: Android 15 और उसके बाद के वर्शन पर, मैनेज किए गए उपयोगकर्ता में निजी स्पेस ब्लॉक करता है
 en: <code>DevicePolicyManager.<wbr>addUserRestriction</code> with <code>DISALLOW_ADD_PRIVATE_PROFILE</code>
@@ -431,11 +431,11 @@ hi: जब उपयोगकर्ता पहली बार शुरू �
 en: Blocks and allows apps
 hi: ऐप ब्लॉक करता है और उन्हें अनुमति देता है
 en: Blocks when you lock, switch an app off, or install an app while locked, and again when Guard starts. Allows when you switch an app on, and every app when you deactivate
-hi: ब्लॉक करता है: जब आप लॉक करते हैं, किसी ऐप का स्विच बंद करते हैं, या लॉक रहते कोई ऐप इंस्टॉल करते हैं, और Guard शुरू होने पर दोबारा। अनुमति देता है: जब आप किसी ऐप का स्विच चालू करते हैं, और Beeswax को "Deactivate" करने पर हर ऐप को
+hi: ब्लॉक करता है: जब आप लॉक करते हैं, किसी ऐप का स्विच बंद करते हैं, या लॉक रहते कोई ऐप इंस्टॉल करते हैं, और Guard शुरू होने पर दोबारा। अनुमति देता है: जब आप किसी ऐप का स्विच चालू करते हैं, और Beeswax को "बंद करें" करने पर हर ऐप को
 en: Pauses scheduled apps, which stay on the home screen greyed out and can't be opened
 hi: शेड्यूल किए गए ऐप रोक देता है, जो होम स्क्रीन पर धूसर दिखते रहते हैं और खोले नहीं जा सकते
 en: During the schedule's window, while Use scheduled blocks is on
-hi: शेड्यूल के समय के दौरान, जब "Use scheduled blocks" चालू हो
+hi: शेड्यूल के समय के दौरान, जब "शेड्यूल किए गए ब्लॉक इस्तेमाल करें" चालू हो
 en: Stops a blocked or paused built-in app from being uninstalled, so "Uninstall updates" can't bring back an unblocked copy
 hi: ब्लॉक या रोके गए बिल्ट-इन ऐप को अनइंस्टॉल होने से रोकता है, ताकि "अपडेट अनइंस्टॉल करें" से उसकी अनब्लॉक कॉपी वापस न आ सके
 en: While the app is blocked or paused
@@ -445,7 +445,7 @@ hi: Guard को चालू और बंद करता है, जो Beesw
 en: <code>PackageManager.<wbr>setComponentEnabledSetting</code> (Guard only)
 hi: <code>PackageManager.<wbr>setComponentEnabledSetting</code> (सिर्फ़ Guard)
 en: On when you lock, off when you deactivate
-hi: लॉक करने पर चालू, "Deactivate" करने पर बंद
+hi: लॉक करने पर चालू, "बंद करें" करने पर बंद
 en: Turns the backup service on, which Android turns off when a device owner is set
 hi: बैकअप सर्विस चालू करता है, जिसे डिवाइस ओनर सेट होने पर Android बंद कर देता है
 en: When Beeswax is activated, and whenever its screen opens or changes
@@ -453,7 +453,7 @@ hi: Beeswax चालू होने पर, और जब भी उसकी 
 en: Lifts every restriction above that it set
 hi: ऊपर की सभी पाबंदियां हटाता है जो उसने लगाई थीं
 en: When you deactivate
-hi: जब आप Beeswax को "Deactivate" करते हैं
+hi: जब आप Beeswax को "बंद करें" करते हैं
 en: Removes itself as device owner, or from a managed user
 hi: ख़ुद को डिवाइस ओनर के रूप में, या मैनेज किए गए उपयोगकर्ता से, हटाता है
 en: <code>DevicePolicyManager.<wbr>clearDeviceOwnerApp</code>, <code>clearProfileOwner</code>
@@ -491,25 +491,25 @@ hi: <code>TelecomManager.<wbr>getDefaultDialerPackage</code>, <code>Telephony.<w
 en: Shows which apps are blocked, and finds every blocked app to allow it again
 hi: दिखाता है कि कौन-से ऐप ब्लॉक हैं, और हर ब्लॉक किए गए ऐप को ढूंढकर फिर से अनुमति देता है
 en: When Beeswax shows its list while locked, and when you deactivate
-hi: जब Beeswax लॉक रहते अपनी सूची दिखाता है, और जब आप Beeswax को "Deactivate" करते हैं
+hi: जब Beeswax लॉक रहते अपनी सूची दिखाता है, और जब आप Beeswax को "बंद करें" करते हैं
 en: Shows More settings' switches as Android has them
-hi: "More settings" के स्विच वैसे ही दिखाता है जैसे वे Android में हैं
+hi: "और सेटिंग" के स्विच वैसे ही दिखाता है जैसे वे Android में हैं
 en: When More settings opens
-hi: जब "More settings" खुलती है
+hi: जब "और सेटिंग" खुलती है
 en: Reads the private DNS set in Settings, so Lock private DNS can show it and refuse when none is set
-hi: सेटिंग में सेट किया गया निजी डीएनएस पढ़ता है, ताकि "Lock private DNS" उसे दिखा सके और कोई DNS सेट न होने पर चालू होने से मना कर दे
+hi: सेटिंग में सेट किया गया निजी डीएनएस पढ़ता है, ताकि "निजी डीएनएस बदलने से रोकें" उसे दिखा सके और कोई DNS सेट न होने पर चालू होने से मना कर दे
 en: <code>DevicePolicyManager.<wbr>getGlobalPrivateDnsMode</code>, <code>DevicePolicyManager.<wbr>getGlobalPrivateDnsHost</code>
 hi: <code>DevicePolicyManager.<wbr>getGlobalPrivateDnsMode</code>, <code>DevicePolicyManager.<wbr>getGlobalPrivateDnsHost</code>
 en: Finds which scheduled apps are paused, and every paused app to lift it
 hi: ढूंढता है कि शेड्यूल किए गए कौन-से ऐप रोके गए हैं, और हर रोके गए ऐप को ढूंढकर रोक हटाता है
 en: Every minute while the screen is on and Beeswax is locked, and when you deactivate
-hi: स्क्रीन चालू रहने और Beeswax लॉक रहने के दौरान हर मिनट, और जब आप Beeswax को "Deactivate" करते हैं
+hi: स्क्रीन चालू रहने और Beeswax लॉक रहने के दौरान हर मिनट, और जब आप Beeswax को "बंद करें" करते हैं
 en: Finds every app whose uninstall Beeswax blocked, to lift it
 hi: हर उस ऐप को ढूंढता है जिसका अनइंस्टॉल Beeswax ने ब्लॉक किया था, ताकि वह रोक हटाई जा सके
 en: Checks for other users before the first Lock
 hi: पहली बार लॉक करने से पहले दूसरे उपयोगकर्ताओं की जांच करता है
 en: When you tap Lock, and again when you confirm the code
-hi: जब आप "Lock" पर टैप करते हैं, और फिर कोड की पुष्टि करते समय
+hi: जब आप "लॉक करें" पर टैप करते हैं, और फिर कोड की पुष्टि करते समय
 en: Checks that Beeswax is the device owner, or manages this user
 hi: जांचता है कि Beeswax डिवाइस ओनर है, या इस उपयोगकर्ता को मैनेज करता है
 en: <code>DevicePolicyManager.<wbr>isDeviceOwnerApp</code>, <code>isProfileOwnerApp</code>

@@ -51,7 +51,7 @@ ja: Aurora Store で Subway Surfers をダウンロード中
 en: Later, you install a game
 ja: あとでゲームをインストールすると
 en: The apps list: Subway Surfers, outlined, is already under Blocked
-ja: Beeswax のアプリ一覧：枠で囲まれた Subway Surfers は、すでに「Blocked」にあります
+ja: Beeswax のアプリ一覧：枠で囲まれた Subway Surfers は、すでに「ブロック中」にあります
 en: It's blocked until you enter your code
 ja: コードを入力するまでブロックされたまま
 en: Features
@@ -113,7 +113,7 @@ ja: 設定の際に ADB が必要です。ワイヤレス デバッグか USB �
 en: What if I forget my lock code?<span class="plus" aria-hidden="true"></span>
 ja: ロックコードを忘れたら？<span class="plus" aria-hidden="true"></span>
 en: To prevent losing access while preserving a strong lock, Beeswax offers a Lost code recovery feature that you can configure to reset your lock code after requesting to reset and waiting the configured amount of time.
-ja: 強力なロックを保ちつつ、アクセスを失わないように、Beeswax にはコード紛失時の復旧機能（「Lost code recovery」）があります。有効にしておけば、リセットを申請して設定した時間だけ待つと、ロックコードをリセットできます。
+ja: 強力なロックを保ちつつ、アクセスを失わないように、Beeswax にはコード紛失時の復旧機能があります。有効にしておけば、リセットを申請して設定した時間だけ待つと、ロックコードをリセットできます。
 en: Without your lock code, you can't access new apps you install and can't access apps you've blocked. You can still export all your data and access the apps you already have.
 ja: ロックコードがないと、新しくインストールしたアプリもブロックしたアプリも開けません。ただし、すべてのデータの書き出しと、もともと使えるアプリの利用はできます。
 en: What doesn't work with Beeswax?<span class="plus" aria-hidden="true"></span>
@@ -127,7 +127,7 @@ ja: ヘルプのリンクやアプリ内ブラウザなど、ブラウザを内�
 en: How do I remove Beeswax?<span class="plus" aria-hidden="true"></span>
 ja: Beeswax を削除するには？<span class="plus" aria-hidden="true"></span>
 en: Enter your lock code, tap Unlock, then tap Deactivate and confirm.
-ja: ロックコードを入力して「Unlock」をタップし、次に「Deactivate」をタップして確定します。
+ja: ロックコードを入力して「ロック解除」をタップし、次に「無効にする」をタップして確定します。
 en: What if I have an iPhone or iPad?<span class="plus" aria-hidden="true"></span>
 ja: iPhone や iPad の場合は？<span class="plus" aria-hidden="true"></span>
 en: You should use Apple Configurator (<a href="https://reddit.com/r/nosurf/comments/1731ozp/how_to_turn_your_your_iphone_into_dumb_phone/">guide1</a> / <a href="https://stopa.io/post/297">guide2</a>) to manage your devices, remove the browser and prevent new app installs. A macOS device and a factory reset of your iPhone/iPad are required for the initial setup.
@@ -179,11 +179,11 @@ ja: スケジュールによるブロック、復旧、その他の制限。
 en: Scheduled blocks
 ja: スケジュールによるブロック
 en: Block chosen apps during a time window. While blocked, they are greyed out and can't be opened. Turn on Lock date and time so changing the clock can't get around a scheduled block.
-ja: 選んだアプリを、決めた時間帯にブロックします。ブロック中のアプリはグレー表示になり、開けません。「Lock date and time」をオンにすれば、時計を変えてスケジュールによるブロックを回避することはできません。
+ja: 選んだアプリを、決めた時間帯にブロックします。ブロック中のアプリはグレー表示になり、開けません。「日付と時刻を自動に固定」をオンにすれば、時計を変えてスケジュールによるブロックを回避することはできません。
 en: Lost code recovery
 ja: コード紛失時の復旧
 en: Turn it on in More settings and choose a wait. If you lose your lock code, tap Lost code to start the wait, and when it ends, set a new code. Without it, a factory reset is the way back in.
-ja: 「More settings」でオンにして、待ち時間を選びます。ロックコードをなくしたら「Lost code」をタップして待ち時間を開始し、終わったら新しいコードを設定します。この機能がない場合、再び使えるようにする方法は出荷時設定へのリセットだけです。
+ja: 「その他の設定」でオンにして、待ち時間を選びます。ロックコードをなくしたら「コードを紛失」をタップして待ち時間を開始し、終わったら新しいコードを設定します。この機能がない場合、再び使えるようにする方法は出荷時設定へのリセットだけです。
 en: Block factory reset
 ja: 出荷時設定へのリセットをブロック
 en: Prevent a factory reset from Android Settings. A factory reset from the phone's recovery screen remains possible as this is impossible for any device owner app to block. The only way to block a factory reset through recovery mode would be a custom operating system.
@@ -195,11 +195,11 @@ ja: フィルタリング サービスなど、Android の設定で選んだプ�
 en: User profiles
 ja: ユーザー プロファイル
 en: Create another user from More settings in the Owner profile. It starts as a copy of the Owner profile, with the same lock code, blocked apps, scheduled blocks and Lost code recovery.
-ja: オーナー プロファイルの「More settings」から別のユーザーを作成します。新しいユーザーは、同じロックコード、ブロックしたアプリ、スケジュールによるブロック、コード紛失時の復旧を含め、オーナー プロファイルのコピーとして始まります。
+ja: オーナー プロファイルの「その他の設定」から別のユーザーを作成します。新しいユーザーは、同じロックコード、ブロックしたアプリ、スケジュールによるブロック、コード紛失時の復旧を含め、オーナー プロファイルのコピーとして始まります。
 en: Allow developer options
 ja: 開発者向けオプションを許可
 en: Developer options are blocked by default when you activate Beeswax to prevent added attack surface and users forgetting to turn them off. You may allow them if you want through this switch in More settings.
-ja: Beeswax を有効にすると、攻撃対象領域を広げないため、またオフにし忘れることのないよう、開発者向けオプションは初期状態でブロックされます。必要なら「More settings」のこのスイッチで許可できます。
+ja: Beeswax を有効にすると、攻撃対象領域を広げないため、またオフにし忘れることのないよう、開発者向けオプションは初期状態でブロックされます。必要なら「その他の設定」のこのスイッチで許可できます。
 
 # /setup/
 en: Setup – Beeswax
@@ -223,7 +223,7 @@ ja: Beeswax は有効になるとすぐに ADB をオフにし、開発者向け
 en: In Beeswax, switch off every app you want blocked and configure the additional settings you want.
 ja: Beeswax で、ブロックしたいアプリのスイッチをすべてオフにし、必要な追加設定を行います。
 en: Tap Lock, save the lock code, type it back and tap Lock again. Save it somewhere you can't easily get to, or give it to someone you trust.
-ja: 「Lock」をタップし、ロックコードを保存してからもう一度入力し、再び「Lock」をタップします。コードは簡単に取り出せない場所に保管するか、信頼できる人に預けてください。
+ja: 「ロック」をタップし、ロックコードを保存してからもう一度入力し、再び「ロック」をタップします。コードは簡単に取り出せない場所に保管するか、信頼できる人に預けてください。
 en: Congrats, you're done! The apps you switched off can no longer be opened without your lock code. See the <a href="/faq/">FAQ</a>&nbsp;if you have any questions and don't hesitate to open an issue or contact me if you're having trouble.
 ja: おめでとうございます、完了です！スイッチをオフにしたアプリは、ロックコードなしでは開けなくなりました。わからないことがあれば<a href="/faq/">よくある質問</a>をご覧ください。困ったときは、遠慮なく issue を作成するか、ご連絡ください。
 en: Connecting ADB
@@ -279,7 +279,7 @@ ja: 設定の際に ADB が必要です。ワイヤレス デバッグか USB �
 en: How do I allow or block an app later?<span class="plus" aria-hidden="true"></span>
 ja: あとからアプリを許可したりブロックしたりするには？<span class="plus" aria-hidden="true"></span>
 en: Open Beeswax, enter your lock code, tap Unlock and flip the app's switch. New apps are blocked when you install them, and you allow them the same way.
-ja: Beeswax を開いてロックコードを入力し、「Unlock」をタップして、そのアプリのスイッチを切り替えます。新しいアプリはインストール時にブロックされ、同じ方法で許可できます。
+ja: Beeswax を開いてロックコードを入力し、「ロック解除」をタップして、そのアプリのスイッチを切り替えます。新しいアプリはインストール時にブロックされ、同じ方法で許可できます。
 en: Links that would open in a browser don't open if you've blocked all browsers.
 ja: すべてのブラウザをブロックしている場合、ブラウザで開くはずのリンクは開きません。
 en: Apps with a built-in browser, like a help link or an in-app browser, may still open websites. The vast majority of websites do not allow this bypass and this practice is recommended against by Android's security guidelines.
@@ -399,29 +399,29 @@ ja: デバッグ機能をブロックし、ADB でロックを回避できない
 en: <code>DevicePolicyManager.<wbr>addUserRestriction</code> and <code>clearUserRestriction</code> with <code>DISALLOW_DEBUGGING_FEATURES</code>
 ja: <code>DevicePolicyManager.<wbr>addUserRestriction</code> と <code>clearUserRestriction</code>（<code>DISALLOW_DEBUGGING_FEATURES</code>）
 en: When Beeswax is activated, when you lock, and when you turn Allow developer options off or on
-ja: Beeswax を有効にしたとき、ロックしたとき、「Allow developer options」をオフまたはオンにしたとき
+ja: Beeswax を有効にしたとき、ロックしたとき、「開発者向けオプションを許可」をオフまたはオンにしたとき
 en: Blocks factory reset from Settings
 ja: 設定からの出荷時設定へのリセットをブロック
 en: <code>DevicePolicyManager.<wbr>addUserRestriction</code> and <code>clearUserRestriction</code> with <code>DISALLOW_FACTORY_RESET</code>
 ja: <code>DevicePolicyManager.<wbr>addUserRestriction</code> と <code>clearUserRestriction</code>（<code>DISALLOW_FACTORY_RESET</code>）
 en: When you turn Block factory reset on or off
-ja: 「Block factory reset」をオンまたはオフにしたとき
+ja: 「出荷時設定へのリセットをブロック」をオンまたはオフにしたとき
 en: Locks private DNS
 ja: プライベート DNS を固定
 en: <code>DevicePolicyManager.<wbr>addUserRestriction</code> and <code>clearUserRestriction</code> with <code>DISALLOW_CONFIG_PRIVATE_DNS</code>
 ja: <code>DevicePolicyManager.<wbr>addUserRestriction</code> と <code>clearUserRestriction</code>（<code>DISALLOW_CONFIG_PRIVATE_DNS</code>）
 en: When you turn Lock private DNS on or off
-ja: 「Lock private DNS」をオンまたはオフにしたとき
+ja: 「プライベート DNS を固定」をオンまたはオフにしたとき
 en: Turns on automatic time and time zone, and prevents clock changes
 ja: 日時とタイムゾーンの自動設定をオンにし、時計の変更を防ぐ
 en: <code>DevicePolicyManager.<wbr>setAutoTimeEnabled</code>, <code>setAutoTimeZoneEnabled</code>, <code>addUserRestriction</code> and <code>clearUserRestriction</code> with <code>DISALLOW_CONFIG_DATE_TIME</code>
 ja: <code>DevicePolicyManager.<wbr>setAutoTimeEnabled</code>、<code>setAutoTimeZoneEnabled</code>、<code>addUserRestriction</code>、<code>clearUserRestriction</code>（<code>DISALLOW_CONFIG_DATE_TIME</code>）
 en: When you turn Lock date and time on or off
-ja: 「Lock date and time」をオンまたはオフにしたとき
+ja: 「日付と時刻を自動に固定」をオンまたはオフにしたとき
 en: Creates a user managed by Beeswax, with all built-in apps and a copy of the Owner profile's lock code (its salt and hash), app choices, schedule and Lost code recovery
 ja: Beeswax が管理するユーザーを作成する。すべての標準アプリと、オーナー プロファイルのロックコード（ソルトとハッシュ）、アプリの選択、スケジュール、コード紛失時の復旧のコピーを含む
 en: When you create a user in More settings
-ja: 「More settings」でユーザーを作成したとき
+ja: 「その他の設定」でユーザーを作成したとき
 en: Blocks Private Space in a managed user on Android 15 and newer
 ja: Android 15 以降で、管理対象ユーザーのプライベート スペースをブロック
 en: <code>DevicePolicyManager.<wbr>addUserRestriction</code> with <code>DISALLOW_ADD_PRIVATE_PROFILE</code>
@@ -435,7 +435,7 @@ ja: ロックしたとき、アプリのスイッチをオフにしたとき、�
 en: Pauses scheduled apps, which stay on the home screen greyed out and can't be opened
 ja: スケジュール中のアプリを一時停止する。アプリはホーム画面にグレー表示で残り、開けません
 en: During the schedule's window, while Use scheduled blocks is on
-ja: スケジュールの時間帯で、「Use scheduled blocks」がオンのとき
+ja: スケジュールの時間帯で、「スケジュールによるブロックを使う」がオンのとき
 en: Stops a blocked or paused built-in app from being uninstalled, so "Uninstall updates" can't bring back an unblocked copy
 ja: ブロック中・一時停止中の標準アプリをアンインストールできないようにし、「アップデートのアンインストール」でブロックされていないコピーが戻らないようにする
 en: While the app is blocked or paused
@@ -493,11 +493,11 @@ ja: どのアプリがブロックされているかを表示し、再び許可�
 en: When Beeswax shows its list while locked, and when you deactivate
 ja: ロック中に Beeswax が一覧を表示するとき、および Beeswax を無効にしたとき
 en: Shows More settings' switches as Android has them
-ja: 「More settings」のスイッチを Android の実際の状態どおりに表示する
+ja: 「その他の設定」のスイッチを Android の実際の状態どおりに表示する
 en: When More settings opens
-ja: 「More settings」を開いたとき
+ja: 「その他の設定」を開いたとき
 en: Reads the private DNS set in Settings, so Lock private DNS can show it and refuse when none is set
-ja: 設定のプライベート DNS を読み取り、「Lock private DNS」で表示したり、未設定のときに拒否したりできるようにする
+ja: 設定のプライベート DNS を読み取り、「プライベート DNS を固定」で表示したり、未設定のときに拒否したりできるようにする
 en: <code>DevicePolicyManager.<wbr>getGlobalPrivateDnsMode</code>, <code>DevicePolicyManager.<wbr>getGlobalPrivateDnsHost</code>
 ja: <code>DevicePolicyManager.<wbr>getGlobalPrivateDnsMode</code>、<code>DevicePolicyManager.<wbr>getGlobalPrivateDnsHost</code>
 en: Finds which scheduled apps are paused, and every paused app to lift it
@@ -509,7 +509,7 @@ ja: Beeswax がアンインストールをブロックしたアプリをすべ�
 en: Checks for other users before the first Lock
 ja: 最初のロックの前に、他のユーザーがいないか確認する
 en: When you tap Lock, and again when you confirm the code
-ja: 「Lock」をタップしたとき、およびコードを確認したとき
+ja: 「ロック」をタップしたとき、およびコードを確認したとき
 en: Checks that Beeswax is the device owner, or manages this user
 ja: Beeswax がデバイスオーナーであるか、このユーザーを管理しているかを確認する
 en: <code>DevicePolicyManager.<wbr>isDeviceOwnerApp</code>, <code>isProfileOwnerApp</code>

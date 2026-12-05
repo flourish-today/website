@@ -51,7 +51,7 @@ zh-hant: Aurora Store 正在下載 Subway Surfers
 en: Later, you install a game
 zh-hant: 之後，你安裝了一個遊戲
 en: The apps list: Subway Surfers, outlined, is already under Blocked
-zh-hant: 應用程式清單：加上外框的 Subway Surfers 已經在「Blocked」下
+zh-hant: 應用程式清單：加上外框的 Subway Surfers 已經在「已封鎖」下
 en: It's blocked until you enter your code
 zh-hant: 在你輸入鎖定碼之前，它都會被封鎖
 en: Features
@@ -113,7 +113,7 @@ zh-hant: 設定時需要 ADB。你可以用電腦搭配無線偵錯或 USB 偵�
 en: What if I forget my lock code?<span class="plus" aria-hidden="true"></span>
 zh-hant: 如果我忘了鎖定碼怎麼辦？<span class="plus" aria-hidden="true"></span>
 en: To prevent losing access while preserving a strong lock, Beeswax offers a Lost code recovery feature that you can configure to reset your lock code after requesting to reset and waiting the configured amount of time.
-zh-hant: 為了避免你失去存取權，同時維持嚴格的鎖定，Beeswax 提供遺失鎖定碼復原功能（「Lost code recovery」）。開啟後，你可以申請重設鎖定碼，等待設定好的時間後，就能重設。
+zh-hant: 為了避免你失去存取權，同時維持嚴格的鎖定，Beeswax 提供遺失鎖定碼復原功能。開啟後，你可以申請重設鎖定碼，等待設定好的時間後，就能重設。
 en: Without your lock code, you can't access new apps you install and can't access apps you've blocked. You can still export all your data and access the apps you already have.
 zh-hant: 沒有鎖定碼時，你無法開啟新安裝的應用程式，也無法開啟已封鎖的應用程式。你仍然可以匯出所有資料，並使用原本就能用的應用程式。
 en: What doesn't work with Beeswax?<span class="plus" aria-hidden="true"></span>
@@ -127,7 +127,7 @@ zh-hant: 內建瀏覽器的應用程式，例如說明連結或應用程式內�
 en: How do I remove Beeswax?<span class="plus" aria-hidden="true"></span>
 zh-hant: 如何移除 Beeswax？<span class="plus" aria-hidden="true"></span>
 en: Enter your lock code, tap Unlock, then tap Deactivate and confirm.
-zh-hant: 輸入鎖定碼，輕觸「Unlock」，再輕觸「Deactivate」並確認。
+zh-hant: 輸入鎖定碼，輕觸「解鎖」，再輕觸「停用」並確認。
 en: What if I have an iPhone or iPad?<span class="plus" aria-hidden="true"></span>
 zh-hant: 如果我用的是 iPhone 或 iPad 呢？<span class="plus" aria-hidden="true"></span>
 en: You should use Apple Configurator (<a href="https://reddit.com/r/nosurf/comments/1731ozp/how_to_turn_your_your_iphone_into_dumb_phone/">guide1</a> / <a href="https://stopa.io/post/297">guide2</a>) to manage your devices, remove the browser and prevent new app installs. A macOS device and a factory reset of your iPhone/iPad are required for the initial setup.
@@ -179,11 +179,11 @@ zh-hant: 排程封鎖、復原功能，以及更多限制。
 en: Scheduled blocks
 zh-hant: 排程封鎖
 en: Block chosen apps during a time window. While blocked, they are greyed out and can't be opened. Turn on Lock date and time so changing the clock can't get around a scheduled block.
-zh-hant: 在指定時段封鎖你選擇的應用程式。封鎖期間，這些應用程式會變成灰色，無法開啟。開啟「Lock date and time」，就無法透過更改時間來避開排程封鎖。
+zh-hant: 在指定時段封鎖你選擇的應用程式。封鎖期間，這些應用程式會變成灰色，無法開啟。開啟「將日期和時間鎖定為自動」，就無法透過更改時間來避開排程封鎖。
 en: Lost code recovery
 zh-hant: 遺失鎖定碼復原
 en: Turn it on in More settings and choose a wait. If you lose your lock code, tap Lost code to start the wait, and when it ends, set a new code. Without it, a factory reset is the way back in.
-zh-hant: 在「More settings」中開啟這項功能並選擇等待時間。如果你遺失了鎖定碼，輕觸「Lost code」開始等待，等待結束後即可設定新的鎖定碼。如果沒有開啟這項功能，就只能恢復原廠設定。
+zh-hant: 在「更多設定」中開啟這項功能並選擇等待時間。如果你遺失了鎖定碼，輕觸「遺失鎖定碼」開始等待，等待結束後即可設定新的鎖定碼。如果沒有開啟這項功能，就只能恢復原廠設定。
 en: Block factory reset
 zh-hant: 封鎖恢復原廠設定
 en: Prevent a factory reset from Android Settings. A factory reset from the phone's recovery screen remains possible as this is impossible for any device owner app to block. The only way to block a factory reset through recovery mode would be a custom operating system.
@@ -195,11 +195,11 @@ zh-hant: 保留你在 Android 設定中選擇的私人 DNS 主機，例如過濾
 en: User profiles
 zh-hant: 使用者設定檔
 en: Create another user from More settings in the Owner profile. It starts as a copy of the Owner profile, with the same lock code, blocked apps, scheduled blocks and Lost code recovery.
-zh-hant: 在擁有者設定檔的「More settings」中建立另一位使用者。新使用者一開始會複製擁有者設定檔，包括相同的鎖定碼、封鎖的應用程式、排程封鎖和遺失鎖定碼復原。
+zh-hant: 在擁有者設定檔的「更多設定」中建立另一位使用者。新使用者一開始會複製擁有者設定檔，包括相同的鎖定碼、封鎖的應用程式、排程封鎖和遺失鎖定碼復原。
 en: Allow developer options
 zh-hant: 允許開發人員選項
 en: Developer options are blocked by default when you activate Beeswax to prevent added attack surface and users forgetting to turn them off. You may allow them if you want through this switch in More settings.
-zh-hant: 啟用 Beeswax 時，開發人員選項預設會被封鎖，以免增加攻擊面，也避免使用者忘記關閉。如果需要，你可以在「More settings」中用這個開關允許開發人員選項。
+zh-hant: 啟用 Beeswax 時，開發人員選項預設會被封鎖，以免增加攻擊面，也避免使用者忘記關閉。如果需要，你可以在「更多設定」中用這個開關允許開發人員選項。
 
 # /setup/
 en: Setup – Beeswax
@@ -223,7 +223,7 @@ zh-hant: 啟用 Beeswax 後，它會立即關閉 ADB 並封鎖開發人員選項
 en: In Beeswax, switch off every app you want blocked and configure the additional settings you want.
 zh-hant: 在 Beeswax 中，關閉每個你想封鎖的應用程式，並調整你想要的其他設定。
 en: Tap Lock, save the lock code, type it back and tap Lock again. Save it somewhere you can't easily get to, or give it to someone you trust.
-zh-hant: 輕觸「Lock」，保存鎖定碼，再輸入一次並再次輕觸「Lock」。把鎖定碼放在你不容易拿到的地方，或交給你信任的人。
+zh-hant: 輕觸「鎖定」，保存鎖定碼，再輸入一次並再次輕觸「鎖定」。把鎖定碼放在你不容易拿到的地方，或交給你信任的人。
 en: Congrats, you're done! The apps you switched off can no longer be opened without your lock code. See the <a href="/faq/">FAQ</a>&nbsp;if you have any questions and don't hesitate to open an issue or contact me if you're having trouble.
 zh-hant: 恭喜，完成了！你關閉的應用程式現在沒有鎖定碼就無法開啟。有任何問題請參閱<a href="/faq/">常見問題</a>；如果遇到困難，歡迎開 issue 或聯絡我。
 en: Connecting ADB
@@ -279,7 +279,7 @@ zh-hant: 設定時需要 ADB。你可以用電腦搭配無線偵錯或 USB 偵�
 en: How do I allow or block an app later?<span class="plus" aria-hidden="true"></span>
 zh-hant: 之後要如何允許或封鎖應用程式？<span class="plus" aria-hidden="true"></span>
 en: Open Beeswax, enter your lock code, tap Unlock and flip the app's switch. New apps are blocked when you install them, and you allow them the same way.
-zh-hant: 開啟 Beeswax，輸入鎖定碼，輕觸「Unlock」，然後切換該應用程式的開關。新的應用程式在安裝時就會被封鎖，允許的方式也一樣。
+zh-hant: 開啟 Beeswax，輸入鎖定碼，輕觸「解鎖」，然後切換該應用程式的開關。新的應用程式在安裝時就會被封鎖，允許的方式也一樣。
 en: Links that would open in a browser don't open if you've blocked all browsers.
 zh-hant: 如果你封鎖了所有瀏覽器，原本會用瀏覽器開啟的連結就不會開啟。
 en: Apps with a built-in browser, like a help link or an in-app browser, may still open websites. The vast majority of websites do not allow this bypass and this practice is recommended against by Android's security guidelines.
@@ -399,29 +399,29 @@ zh-hant: 封鎖偵錯功能，讓 ADB 無法用來繞過鎖定
 en: <code>DevicePolicyManager.<wbr>addUserRestriction</code> and <code>clearUserRestriction</code> with <code>DISALLOW_DEBUGGING_FEATURES</code>
 zh-hant: <code>DevicePolicyManager.<wbr>addUserRestriction</code> 和 <code>clearUserRestriction</code>，搭配 <code>DISALLOW_DEBUGGING_FEATURES</code>
 en: When Beeswax is activated, when you lock, and when you turn Allow developer options off or on
-zh-hant: 啟用 Beeswax 時、鎖定時，以及關閉或開啟「Allow developer options」時
+zh-hant: 啟用 Beeswax 時、鎖定時，以及關閉或開啟「允許開發人員選項」時
 en: Blocks factory reset from Settings
 zh-hant: 禁止從「設定」恢復原廠設定
 en: <code>DevicePolicyManager.<wbr>addUserRestriction</code> and <code>clearUserRestriction</code> with <code>DISALLOW_FACTORY_RESET</code>
 zh-hant: <code>DevicePolicyManager.<wbr>addUserRestriction</code> 和 <code>clearUserRestriction</code>，搭配 <code>DISALLOW_FACTORY_RESET</code>
 en: When you turn Block factory reset on or off
-zh-hant: 開啟或關閉「Block factory reset」時
+zh-hant: 開啟或關閉「封鎖恢復原廠設定」時
 en: Locks private DNS
 zh-hant: 鎖定私人 DNS
 en: <code>DevicePolicyManager.<wbr>addUserRestriction</code> and <code>clearUserRestriction</code> with <code>DISALLOW_CONFIG_PRIVATE_DNS</code>
 zh-hant: <code>DevicePolicyManager.<wbr>addUserRestriction</code> 和 <code>clearUserRestriction</code>，搭配 <code>DISALLOW_CONFIG_PRIVATE_DNS</code>
 en: When you turn Lock private DNS on or off
-zh-hant: 開啟或關閉「Lock private DNS」時
+zh-hant: 開啟或關閉「鎖定私人 DNS」時
 en: Turns on automatic time and time zone, and prevents clock changes
 zh-hant: 開啟自動設定時間和時區，並禁止更改時間
 en: <code>DevicePolicyManager.<wbr>setAutoTimeEnabled</code>, <code>setAutoTimeZoneEnabled</code>, <code>addUserRestriction</code> and <code>clearUserRestriction</code> with <code>DISALLOW_CONFIG_DATE_TIME</code>
 zh-hant: <code>DevicePolicyManager.<wbr>setAutoTimeEnabled</code>、<code>setAutoTimeZoneEnabled</code>、<code>addUserRestriction</code> 和 <code>clearUserRestriction</code>，搭配 <code>DISALLOW_CONFIG_DATE_TIME</code>
 en: When you turn Lock date and time on or off
-zh-hant: 開啟或關閉「Lock date and time」時
+zh-hant: 開啟或關閉「將日期和時間鎖定為自動」時
 en: Creates a user managed by Beeswax, with all built-in apps and a copy of the Owner profile's lock code (its salt and hash), app choices, schedule and Lost code recovery
 zh-hant: 建立由 Beeswax 管理的使用者，包含所有內建應用程式，以及擁有者設定檔的鎖定碼（其 salt 和雜湊值）、應用程式選擇、排程和遺失鎖定碼復原的複本
 en: When you create a user in More settings
-zh-hant: 在「More settings」中建立使用者時
+zh-hant: 在「更多設定」中建立使用者時
 en: Blocks Private Space in a managed user on Android 15 and newer
 zh-hant: 在 Android 15 以上版本的受管理使用者中封鎖私人空間
 en: <code>DevicePolicyManager.<wbr>addUserRestriction</code> with <code>DISALLOW_ADD_PRIVATE_PROFILE</code>
@@ -435,7 +435,7 @@ zh-hant: 在你鎖定、關閉某個應用程式，或在鎖定狀態下安裝�
 en: Pauses scheduled apps, which stay on the home screen greyed out and can't be opened
 zh-hant: 暫停排程中的應用程式，它們會以灰色留在主畫面上，無法開啟
 en: During the schedule's window, while Use scheduled blocks is on
-zh-hant: 在排程時段內，且「Use scheduled blocks」開啟時
+zh-hant: 在排程時段內，且「使用排程封鎖」開啟時
 en: Stops a blocked or paused built-in app from being uninstalled, so "Uninstall updates" can't bring back an unblocked copy
 zh-hant: 禁止解除安裝已封鎖或暫停的內建應用程式，讓「解除安裝更新」無法帶回未封鎖的版本
 en: While the app is blocked or paused
@@ -493,11 +493,11 @@ zh-hant: 顯示哪些應用程式已封鎖，並找出所有已封鎖的應用�
 en: When Beeswax shows its list while locked, and when you deactivate
 zh-hant: Beeswax 在鎖定狀態下顯示清單時，以及停用時
 en: Shows More settings' switches as Android has them
-zh-hant: 依照 Android 中的實際狀態顯示「More settings」的開關
+zh-hant: 依照 Android 中的實際狀態顯示「更多設定」的開關
 en: When More settings opens
-zh-hant: 開啟「More settings」時
+zh-hant: 開啟「更多設定」時
 en: Reads the private DNS set in Settings, so Lock private DNS can show it and refuse when none is set
-zh-hant: 讀取「設定」中的私人 DNS，讓「Lock private DNS」可以顯示它，並在沒有設定時拒絕開啟
+zh-hant: 讀取「設定」中的私人 DNS，讓「鎖定私人 DNS」可以顯示它，並在沒有設定時拒絕開啟
 en: <code>DevicePolicyManager.<wbr>getGlobalPrivateDnsMode</code>, <code>DevicePolicyManager.<wbr>getGlobalPrivateDnsHost</code>
 zh-hant: <code>DevicePolicyManager.<wbr>getGlobalPrivateDnsMode</code>、<code>DevicePolicyManager.<wbr>getGlobalPrivateDnsHost</code>
 en: Finds which scheduled apps are paused, and every paused app to lift it
@@ -509,7 +509,7 @@ zh-hant: 找出所有被 Beeswax 禁止解除安裝的應用程式，以解除�
 en: Checks for other users before the first Lock
 zh-hant: 第一次鎖定前檢查是否有其他使用者
 en: When you tap Lock, and again when you confirm the code
-zh-hant: 輕觸「Lock」時，以及確認鎖定碼時
+zh-hant: 輕觸「鎖定」時，以及確認鎖定碼時
 en: Checks that Beeswax is the device owner, or manages this user
 zh-hant: 檢查 Beeswax 是否為裝置擁有者，或是否管理這位使用者
 en: <code>DevicePolicyManager.<wbr>isDeviceOwnerApp</code>, <code>isProfileOwnerApp</code>

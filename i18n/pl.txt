@@ -51,7 +51,7 @@ pl: Aurora Store pobiera Subway Surfers
 en: Later, you install a game
 pl: Później instalujesz grę
 en: The apps list: Subway Surfers, outlined, is already under Blocked
-pl: Lista aplikacji: obrysowane Subway Surfers jest już w „Blocked”
+pl: Lista aplikacji: obrysowane Subway Surfers jest już w „Zablokowane”
 en: It's blocked until you enter your code
 pl: Jest zablokowana, dopóki nie wpiszesz kodu
 en: Features
@@ -113,7 +113,7 @@ pl: Podczas konfiguracji potrzebujesz ADB. Możesz użyć komputera z debugowani
 en: What if I forget my lock code?<span class="plus" aria-hidden="true"></span>
 pl: Co, jeśli zapomnę kodu blokady?<span class="plus" aria-hidden="true"></span>
 en: To prevent losing access while preserving a strong lock, Beeswax offers a Lost code recovery feature that you can configure to reset your lock code after requesting to reset and waiting the configured amount of time.
-pl: Żebyś nie stracił dostępu, a blokada pozostała mocna, Beeswax ma odzyskiwanie zgubionego kodu („Lost code recovery”). Jeśli je włączysz, możesz poprosić o zresetowanie kodu blokady i po odczekaniu ustawionego czasu ustawić nowy.
+pl: Żebyś nie stracił dostępu, a blokada pozostała mocna, Beeswax ma odzyskiwanie zgubionego kodu. Jeśli je włączysz, możesz poprosić o zresetowanie kodu blokady i po odczekaniu ustawionego czasu ustawić nowy.
 en: Without your lock code, you can't access new apps you install and can't access apps you've blocked. You can still export all your data and access the apps you already have.
 pl: Bez kodu blokady nie otworzysz nowo zainstalowanych aplikacji ani tych, które zablokowałeś. Nadal możesz wyeksportować wszystkie dane i korzystać z aplikacji, które już masz.
 en: What doesn't work with Beeswax?<span class="plus" aria-hidden="true"></span>
@@ -127,7 +127,7 @@ pl: Aplikacje z wbudowaną przeglądarką, np. link do pomocy albo przeglądarka
 en: How do I remove Beeswax?<span class="plus" aria-hidden="true"></span>
 pl: Jak usunąć Beeswax?<span class="plus" aria-hidden="true"></span>
 en: Enter your lock code, tap Unlock, then tap Deactivate and confirm.
-pl: Wpisz kod blokady, dotknij „Unlock”, potem „Deactivate” i potwierdź.
+pl: Wpisz kod blokady, dotknij „Wejdź”, potem „Dezaktywuj” i potwierdź.
 en: What if I have an iPhone or iPad?<span class="plus" aria-hidden="true"></span>
 pl: A jeśli mam iPhone’a albo iPada?<span class="plus" aria-hidden="true"></span>
 en: You should use Apple Configurator (<a href="https://reddit.com/r/nosurf/comments/1731ozp/how_to_turn_your_your_iphone_into_dumb_phone/">guide1</a> / <a href="https://stopa.io/post/297">guide2</a>) to manage your devices, remove the browser and prevent new app installs. A macOS device and a factory reset of your iPhone/iPad are required for the initial setup.
@@ -179,27 +179,27 @@ pl: Blokowanie według harmonogramu, odzyskiwanie i więcej ograniczeń.
 en: Scheduled blocks
 pl: Blokowanie według harmonogramu
 en: Block chosen apps during a time window. While blocked, they are greyed out and can't be opened. Turn on Lock date and time so changing the clock can't get around a scheduled block.
-pl: Blokuj wybrane aplikacje w określonych godzinach. Wtedy są wyszarzone i nie da się ich otworzyć. Włącz „Lock date and time”, żeby zmiana zegara nie pozwalała obejść blokowania według harmonogramu.
+pl: Blokuj wybrane aplikacje w określonych godzinach. Wtedy są wyszarzone i nie da się ich otworzyć. Włącz „Stała automatyczna data i godzina”, żeby zmiana zegara nie pozwalała obejść blokowania według harmonogramu.
 en: Lost code recovery
-pl: Odzyskiwanie zgubionego kodu („Lost code recovery”)
+pl: Odzyskiwanie zgubionego kodu
 en: Turn it on in More settings and choose a wait. If you lose your lock code, tap Lost code to start the wait, and when it ends, set a new code. Without it, a factory reset is the way back in.
-pl: Włącz je w „More settings” i wybierz czas oczekiwania. Jeśli zgubisz kod blokady, dotknij „Lost code”, żeby zacząć odliczanie, a gdy się skończy, ustaw nowy kod. Bez tej funkcji jedynym sposobem odzyskania dostępu jest przywrócenie ustawień fabrycznych.
+pl: Włącz je w „Więcej ustawień” i wybierz czas oczekiwania. Jeśli zgubisz kod blokady, dotknij „Zgubiony kod”, żeby zacząć odliczanie, a gdy się skończy, ustaw nowy kod. Bez tej funkcji jedynym sposobem odzyskania dostępu jest przywrócenie ustawień fabrycznych.
 en: Block factory reset
-pl: Blokowanie przywracania ustawień fabrycznych („Block factory reset”)
+pl: Blokuj przywracanie ustawień fabrycznych
 en: Prevent a factory reset from Android Settings. A factory reset from the phone's recovery screen remains possible as this is impossible for any device owner app to block. The only way to block a factory reset through recovery mode would be a custom operating system.
 pl: Uniemożliwia przywrócenie ustawień fabrycznych z Ustawień Androida. Przywrócenie z ekranu odzyskiwania telefonu nadal jest możliwe, bo żadna aplikacja właściciela urządzenia nie może tego zablokować. Jedynym sposobem na zablokowanie go w trybie odzyskiwania byłby własny system operacyjny.
 en: Lock private DNS
-pl: Stały prywatny DNS („Lock private DNS”)
+pl: Stały prywatny DNS
 en: Keep the private DNS host you chose in Android Settings, such as a filtering service. Set a host before turning this on. An allowed VPN app may replace it.
 pl: Utrzymuje host prywatnego DNS wybrany w Ustawieniach Androida, np. usługę filtrującą. Ustaw host przed włączeniem tej opcji. Dozwolona aplikacja VPN może go zastąpić.
 en: User profiles
 pl: Profile użytkowników
 en: Create another user from More settings in the Owner profile. It starts as a copy of the Owner profile, with the same lock code, blocked apps, scheduled blocks and Lost code recovery.
-pl: Utwórz kolejnego użytkownika w „More settings” w profilu właściciela. Zaczyna jako kopia profilu właściciela, z tym samym kodem blokady, zablokowanymi aplikacjami, blokowaniem według harmonogramu i odzyskiwaniem zgubionego kodu.
+pl: Utwórz kolejnego użytkownika w „Więcej ustawień” w profilu właściciela. Zaczyna jako kopia profilu właściciela, z tym samym kodem blokady, zablokowanymi aplikacjami, blokowaniem według harmonogramu i odzyskiwaniem zgubionego kodu.
 en: Allow developer options
-pl: Zezwalanie na opcje programisty („Allow developer options”)
+pl: Zezwalaj na opcje programisty
 en: Developer options are blocked by default when you activate Beeswax to prevent added attack surface and users forgetting to turn them off. You may allow them if you want through this switch in More settings.
-pl: Opcje programisty są domyślnie blokowane po aktywowaniu Beeswax, żeby nie zwiększać powierzchni ataku i żeby nikt nie zapomniał ich wyłączyć. Jeśli chcesz, możesz na nie zezwolić tym przełącznikiem w „More settings”.
+pl: Opcje programisty są domyślnie blokowane po aktywowaniu Beeswax, żeby nie zwiększać powierzchni ataku i żeby nikt nie zapomniał ich wyłączyć. Jeśli chcesz, możesz na nie zezwolić tym przełącznikiem w „Więcej ustawień”.
 
 # /setup/
 en: Setup – Beeswax
@@ -223,7 +223,7 @@ pl: Beeswax wyłącza ADB i blokuje Opcje programisty od razu po aktywowaniu, wi
 en: In Beeswax, switch off every app you want blocked and configure the additional settings you want.
 pl: W Beeswax wyłącz przełącznik każdej aplikacji, którą chcesz zablokować, i skonfiguruj dodatkowe ustawienia, których potrzebujesz.
 en: Tap Lock, save the lock code, type it back and tap Lock again. Save it somewhere you can't easily get to, or give it to someone you trust.
-pl: Dotknij „Lock”, zapisz kod blokady, wpisz go ponownie i znów dotknij „Lock”. Schowaj go tam, gdzie nie sięgniesz łatwo, albo daj komuś zaufanemu.
+pl: Dotknij „Włącz blokadę”, zapisz kod blokady, wpisz go ponownie i znów dotknij „Włącz blokadę”. Schowaj go tam, gdzie nie sięgniesz łatwo, albo daj komuś zaufanemu.
 en: Congrats, you're done! The apps you switched off can no longer be opened without your lock code. See the <a href="/faq/">FAQ</a>&nbsp;if you have any questions and don't hesitate to open an issue or contact me if you're having trouble.
 pl: Gratulacje, gotowe! Aplikacji, których przełączniki wyłączyłeś, nie da się już otworzyć bez kodu blokady. Jeśli masz pytania, zajrzyj do <a href="/faq/">częstych pytań</a>, a jeśli coś nie działa, śmiało zgłoś problem albo napisz do mnie.
 en: Connecting ADB
@@ -279,7 +279,7 @@ pl: Podczas konfiguracji potrzebujesz ADB. Możesz użyć komputera z debugowani
 en: How do I allow or block an app later?<span class="plus" aria-hidden="true"></span>
 pl: Jak później zezwolić na aplikację albo ją zablokować?<span class="plus" aria-hidden="true"></span>
 en: Open Beeswax, enter your lock code, tap Unlock and flip the app's switch. New apps are blocked when you install them, and you allow them the same way.
-pl: Otwórz Beeswax, wpisz kod blokady, dotknij „Unlock” i przestaw przełącznik aplikacji. Nowe aplikacje są blokowane przy instalacji, a zezwalasz na nie w ten sam sposób.
+pl: Otwórz Beeswax, wpisz kod blokady, dotknij „Wejdź” i przestaw przełącznik aplikacji. Nowe aplikacje są blokowane przy instalacji, a zezwalasz na nie w ten sam sposób.
 en: Links that would open in a browser don't open if you've blocked all browsers.
 pl: Linki, które otworzyłyby się w przeglądarce, nie otwierają się, jeśli zablokowałeś wszystkie przeglądarki.
 en: Apps with a built-in browser, like a help link or an in-app browser, may still open websites. The vast majority of websites do not allow this bypass and this practice is recommended against by Android's security guidelines.
@@ -399,29 +399,29 @@ pl: Blokuje funkcje debugowania, żeby nie dało się obejść blokady przez ADB
 en: <code>DevicePolicyManager.<wbr>addUserRestriction</code> and <code>clearUserRestriction</code> with <code>DISALLOW_DEBUGGING_FEATURES</code>
 pl: <code>DevicePolicyManager.<wbr>addUserRestriction</code> i <code>clearUserRestriction</code> z <code>DISALLOW_DEBUGGING_FEATURES</code>
 en: When Beeswax is activated, when you lock, and when you turn Allow developer options off or on
-pl: Przy aktywowaniu Beeswax, przy włączaniu blokady i przy wyłączaniu lub włączaniu „Allow developer options”
+pl: Przy aktywowaniu Beeswax, przy włączaniu blokady i przy wyłączaniu lub włączaniu „Zezwalaj na opcje programisty”
 en: Blocks factory reset from Settings
 pl: Blokuje przywracanie ustawień fabrycznych w Ustawieniach
 en: <code>DevicePolicyManager.<wbr>addUserRestriction</code> and <code>clearUserRestriction</code> with <code>DISALLOW_FACTORY_RESET</code>
 pl: <code>DevicePolicyManager.<wbr>addUserRestriction</code> i <code>clearUserRestriction</code> z <code>DISALLOW_FACTORY_RESET</code>
 en: When you turn Block factory reset on or off
-pl: Przy włączaniu lub wyłączaniu „Block factory reset”
+pl: Przy włączaniu lub wyłączaniu „Blokuj przywracanie ustawień fabrycznych”
 en: Locks private DNS
 pl: Utrzymuje prywatny DNS bez zmian
 en: <code>DevicePolicyManager.<wbr>addUserRestriction</code> and <code>clearUserRestriction</code> with <code>DISALLOW_CONFIG_PRIVATE_DNS</code>
 pl: <code>DevicePolicyManager.<wbr>addUserRestriction</code> i <code>clearUserRestriction</code> z <code>DISALLOW_CONFIG_PRIVATE_DNS</code>
 en: When you turn Lock private DNS on or off
-pl: Przy włączaniu lub wyłączaniu „Lock private DNS”
+pl: Przy włączaniu lub wyłączaniu „Stały prywatny DNS”
 en: Turns on automatic time and time zone, and prevents clock changes
 pl: Włącza automatyczną datę, godzinę i strefę czasową oraz uniemożliwia zmianę zegara
 en: <code>DevicePolicyManager.<wbr>setAutoTimeEnabled</code>, <code>setAutoTimeZoneEnabled</code>, <code>addUserRestriction</code> and <code>clearUserRestriction</code> with <code>DISALLOW_CONFIG_DATE_TIME</code>
 pl: <code>DevicePolicyManager.<wbr>setAutoTimeEnabled</code>, <code>setAutoTimeZoneEnabled</code>, <code>addUserRestriction</code> i <code>clearUserRestriction</code> z <code>DISALLOW_CONFIG_DATE_TIME</code>
 en: When you turn Lock date and time on or off
-pl: Przy włączaniu lub wyłączaniu „Lock date and time”
+pl: Przy włączaniu lub wyłączaniu „Stała automatyczna data i godzina”
 en: Creates a user managed by Beeswax, with all built-in apps and a copy of the Owner profile's lock code (its salt and hash), app choices, schedule and Lost code recovery
 pl: Tworzy użytkownika zarządzanego przez Beeswax, ze wszystkimi wbudowanymi aplikacjami i kopią kodu blokady profilu właściciela (jego solą i skrótem), wyboru aplikacji, harmonogramu i odzyskiwania zgubionego kodu
 en: When you create a user in More settings
-pl: Przy tworzeniu użytkownika w „More settings”
+pl: Przy tworzeniu użytkownika w „Więcej ustawień”
 en: Blocks Private Space in a managed user on Android 15 and newer
 pl: Blokuje Przestrzeń prywatną u zarządzanego użytkownika na Androidzie 15 i nowszym
 en: <code>DevicePolicyManager.<wbr>addUserRestriction</code> with <code>DISALLOW_ADD_PRIVATE_PROFILE</code>
@@ -435,7 +435,7 @@ pl: Blokuje przy włączaniu blokady, wyłączaniu przełącznika aplikacji albo
 en: Pauses scheduled apps, which stay on the home screen greyed out and can't be opened
 pl: Wstrzymuje aplikacje z harmonogramu, które zostają na ekranie głównym wyszarzone i nie da się ich otworzyć
 en: During the schedule's window, while Use scheduled blocks is on
-pl: W godzinach harmonogramu, gdy „Use scheduled blocks” jest włączone
+pl: W godzinach harmonogramu, gdy „Używaj harmonogramu” jest włączone
 en: Stops a blocked or paused built-in app from being uninstalled, so "Uninstall updates" can't bring back an unblocked copy
 pl: Uniemożliwia odinstalowanie zablokowanej lub wstrzymanej wbudowanej aplikacji, żeby „Odinstaluj aktualizacje” nie przywróciło niezablokowanej kopii
 en: While the app is blocked or paused
@@ -493,11 +493,11 @@ pl: Pokazuje, które aplikacje są zablokowane, i znajduje każdą zablokowaną,
 en: When Beeswax shows its list while locked, and when you deactivate
 pl: Gdy Beeswax pokazuje swoją listę przy włączonej blokadzie i przy dezaktywacji
 en: Shows More settings' switches as Android has them
-pl: Pokazuje przełączniki „More settings” tak, jak ustawił je Android
+pl: Pokazuje przełączniki „Więcej ustawień” tak, jak ustawił je Android
 en: When More settings opens
-pl: Przy otwieraniu „More settings”
+pl: Przy otwieraniu „Więcej ustawień”
 en: Reads the private DNS set in Settings, so Lock private DNS can show it and refuse when none is set
-pl: Odczytuje prywatny DNS ustawiony w Ustawieniach, żeby „Lock private DNS” mogło go pokazać i odmówić, gdy żaden nie jest ustawiony
+pl: Odczytuje prywatny DNS ustawiony w Ustawieniach, żeby „Stały prywatny DNS” mogło go pokazać i odmówić, gdy żaden nie jest ustawiony
 en: <code>DevicePolicyManager.<wbr>getGlobalPrivateDnsMode</code>, <code>DevicePolicyManager.<wbr>getGlobalPrivateDnsHost</code>
 pl: <code>DevicePolicyManager.<wbr>getGlobalPrivateDnsMode</code>, <code>DevicePolicyManager.<wbr>getGlobalPrivateDnsHost</code>
 en: Finds which scheduled apps are paused, and every paused app to lift it
@@ -509,7 +509,7 @@ pl: Znajduje każdą aplikację, której odinstalowanie zablokował Beeswax, że
 en: Checks for other users before the first Lock
 pl: Sprawdza, czy są inni użytkownicy, przed pierwszym włączeniem blokady
 en: When you tap Lock, and again when you confirm the code
-pl: Po dotknięciu „Lock” i ponownie przy potwierdzaniu kodu
+pl: Po dotknięciu „Włącz blokadę” i ponownie przy potwierdzaniu kodu
 en: Checks that Beeswax is the device owner, or manages this user
 pl: Sprawdza, czy Beeswax jest właścicielem urządzenia albo zarządza tym użytkownikiem
 en: <code>DevicePolicyManager.<wbr>isDeviceOwnerApp</code>, <code>isProfileOwnerApp</code>

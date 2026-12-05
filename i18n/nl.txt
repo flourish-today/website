@@ -51,7 +51,7 @@ nl: Aurora Store downloadt Subway Surfers
 en: Later, you install a game
 nl: Later installeer je een game
 en: The apps list: Subway Surfers, outlined, is already under Blocked
-nl: De lijst met apps: Subway Surfers, omkaderd, staat al onder ‘Blocked’
+nl: De lijst met apps: Subway Surfers, omkaderd, staat al onder ‘Geblokkeerd’
 en: It's blocked until you enter your code
 nl: Hij blijft geblokkeerd tot je je code invoert
 en: Features
@@ -113,7 +113,7 @@ nl: Je hebt ADB nodig tijdens de installatie. Je kunt een computer gebruiken met
 en: What if I forget my lock code?<span class="plus" aria-hidden="true"></span>
 nl: Wat als ik mijn vergrendelcode vergeet?<span class="plus" aria-hidden="true"></span>
 en: To prevent losing access while preserving a strong lock, Beeswax offers a Lost code recovery feature that you can configure to reset your lock code after requesting to reset and waiting the configured amount of time.
-nl: Om te voorkomen dat je de toegang kwijtraakt, terwijl de vergrendeling toch sterk blijft, heeft Beeswax de functie ‘Lost code recovery’. Als je die instelt, kun je vragen om je vergrendelcode te resetten en dat na de ingestelde wachttijd doen.
+nl: Om te voorkomen dat je de toegang kwijtraakt, terwijl de vergrendeling toch sterk blijft, heeft Beeswax de functie ‘Herstel bij verloren code’. Als je die instelt, kun je vragen om je vergrendelcode te resetten en dat na de ingestelde wachttijd doen.
 en: Without your lock code, you can't access new apps you install and can't access apps you've blocked. You can still export all your data and access the apps you already have.
 nl: Zonder je vergrendelcode kun je geen nieuwe apps openen die je installeert en geen apps die je hebt geblokkeerd. Je kunt nog steeds al je gegevens exporteren en de apps gebruiken die je al hebt.
 en: What doesn't work with Beeswax?<span class="plus" aria-hidden="true"></span>
@@ -127,7 +127,7 @@ nl: Apps met een ingebouwde browser, zoals een helplink of een browser in de app
 en: How do I remove Beeswax?<span class="plus" aria-hidden="true"></span>
 nl: Hoe verwijder ik Beeswax?<span class="plus" aria-hidden="true"></span>
 en: Enter your lock code, tap Unlock, then tap Deactivate and confirm.
-nl: Voer je vergrendelcode in, tik op ‘Unlock’, tik dan op ‘Deactivate’ en bevestig.
+nl: Voer je vergrendelcode in, tik op ‘Ontgrendelen’, tik dan op ‘Deactiveren’ en bevestig.
 en: What if I have an iPhone or iPad?<span class="plus" aria-hidden="true"></span>
 nl: Wat als ik een iPhone of iPad heb?<span class="plus" aria-hidden="true"></span>
 en: You should use Apple Configurator (<a href="https://reddit.com/r/nosurf/comments/1731ozp/how_to_turn_your_your_iphone_into_dumb_phone/">guide1</a> / <a href="https://stopa.io/post/297">guide2</a>) to manage your devices, remove the browser and prevent new app installs. A macOS device and a factory reset of your iPhone/iPad are required for the initial setup.
@@ -179,27 +179,27 @@ nl: Geplande blokkades, herstel en meer beperkingen.
 en: Scheduled blocks
 nl: Geplande blokkades
 en: Block chosen apps during a time window. While blocked, they are greyed out and can't be opened. Turn on Lock date and time so changing the clock can't get around a scheduled block.
-nl: Blokkeer gekozen apps tijdens een tijdvak. Tijdens de blokkade zijn ze grijs en kunnen ze niet worden geopend. Zet ‘Lock date and time’ aan, zodat je een geplande blokkade niet kunt omzeilen door de klok te verzetten.
+nl: Blokkeer gekozen apps tijdens een tijdvak. Tijdens de blokkade zijn ze grijs en kunnen ze niet worden geopend. Zet ‘Datum en tijd op automatisch vastzetten’ aan, zodat je een geplande blokkade niet kunt omzeilen door de klok te verzetten.
 en: Lost code recovery
-nl: Herstel bij verloren code (‘Lost code recovery’)
+nl: Herstel bij verloren code
 en: Turn it on in More settings and choose a wait. If you lose your lock code, tap Lost code to start the wait, and when it ends, set a new code. Without it, a factory reset is the way back in.
-nl: Zet het aan in ‘More settings’ en kies een wachttijd. Ben je je vergrendelcode kwijt, tik dan op ‘Lost code’ om de wachttijd te starten, en stel een nieuwe code in als die voorbij is. Zonder deze functie kom je alleen nog binnen met een fabrieksreset.
+nl: Zet het aan in ‘Meer instellingen’ en kies een wachttijd. Ben je je vergrendelcode kwijt, tik dan op ‘Code kwijt’ om de wachttijd te starten, en stel een nieuwe code in als die voorbij is. Zonder deze functie kom je alleen nog binnen met een fabrieksreset.
 en: Block factory reset
-nl: Fabrieksreset blokkeren (‘Block factory reset’)
+nl: Fabrieksreset blokkeren
 en: Prevent a factory reset from Android Settings. A factory reset from the phone's recovery screen remains possible as this is impossible for any device owner app to block. The only way to block a factory reset through recovery mode would be a custom operating system.
 nl: Voorkom een fabrieksreset via de Android-instellingen. Een fabrieksreset via het herstelscherm van de telefoon blijft mogelijk, want geen enkele apparaateigenaar-app kan die blokkeren. Dat kan alleen met een aangepast besturingssysteem.
 en: Lock private DNS
-nl: Privé-DNS vastzetten (‘Lock private DNS’)
+nl: Privé-DNS vastzetten
 en: Keep the private DNS host you chose in Android Settings, such as a filtering service. Set a host before turning this on. An allowed VPN app may replace it.
 nl: Houdt de privé-DNS-host die je in de Android-instellingen hebt gekozen, zoals een filterdienst. Stel een host in voordat je dit aanzet. Een toegestane VPN-app kan hem vervangen.
 en: User profiles
 nl: Gebruikersprofielen
 en: Create another user from More settings in the Owner profile. It starts as a copy of the Owner profile, with the same lock code, blocked apps, scheduled blocks and Lost code recovery.
-nl: Maak een andere gebruiker aan via ‘More settings’ in het eigenaarsprofiel. Die begint als kopie van het eigenaarsprofiel, met dezelfde vergrendelcode, geblokkeerde apps, geplande blokkades en ‘Lost code recovery’.
+nl: Maak een andere gebruiker aan via ‘Meer instellingen’ in het eigenaarsprofiel. Die begint als kopie van het eigenaarsprofiel, met dezelfde vergrendelcode, geblokkeerde apps, geplande blokkades en ‘Herstel bij verloren code’.
 en: Allow developer options
-nl: Ontwikkelaarsopties toestaan (‘Allow developer options’)
+nl: Ontwikkelaarsopties toestaan
 en: Developer options are blocked by default when you activate Beeswax to prevent added attack surface and users forgetting to turn them off. You may allow them if you want through this switch in More settings.
-nl: Ontwikkelaarsopties worden standaard geblokkeerd als je Beeswax activeert, om het aanvalsoppervlak niet te vergroten en te voorkomen dat gebruikers vergeten ze uit te zetten. Je kunt ze toestaan met deze schakelaar in ‘More settings’.
+nl: Ontwikkelaarsopties worden standaard geblokkeerd als je Beeswax activeert, om het aanvalsoppervlak niet te vergroten en te voorkomen dat gebruikers vergeten ze uit te zetten. Je kunt ze toestaan met deze schakelaar in ‘Meer instellingen’.
 
 # /setup/
 en: Setup – Beeswax
@@ -223,7 +223,7 @@ nl: Beeswax zet ADB uit en blokkeert Ontwikkelaarsopties zodra je het activeert,
 en: In Beeswax, switch off every app you want blocked and configure the additional settings you want.
 nl: Zet in Beeswax de schakelaar uit van elke app die je wilt blokkeren en stel de extra instellingen in die je wilt.
 en: Tap Lock, save the lock code, type it back and tap Lock again. Save it somewhere you can't easily get to, or give it to someone you trust.
-nl: Tik op ‘Lock’, bewaar de vergrendelcode, typ hem opnieuw in en tik nog een keer op ‘Lock’. Bewaar hem ergens waar je er niet makkelijk bij kunt, of geef hem aan iemand die je vertrouwt.
+nl: Tik op ‘Vergrendelen’, bewaar de vergrendelcode, typ hem opnieuw in en tik nog een keer op ‘Vergrendelen’. Bewaar hem ergens waar je er niet makkelijk bij kunt, of geef hem aan iemand die je vertrouwt.
 en: Congrats, you're done! The apps you switched off can no longer be opened without your lock code. See the <a href="/faq/">FAQ</a>&nbsp;if you have any questions and don't hesitate to open an issue or contact me if you're having trouble.
 nl: Gefeliciteerd, je bent klaar! De apps die je hebt uitgezet, kunnen niet meer worden geopend zonder je vergrendelcode. Bekijk de <a href="/faq/">veelgestelde vragen</a>&nbsp;als je vragen hebt, en open gerust een issue of neem contact met me op als je problemen hebt.
 en: Connecting ADB
@@ -279,7 +279,7 @@ nl: Je hebt ADB nodig tijdens de installatie. Je kunt een computer gebruiken met
 en: How do I allow or block an app later?<span class="plus" aria-hidden="true"></span>
 nl: Hoe sta ik een app later toe of blokkeer ik hem?<span class="plus" aria-hidden="true"></span>
 en: Open Beeswax, enter your lock code, tap Unlock and flip the app's switch. New apps are blocked when you install them, and you allow them the same way.
-nl: Open Beeswax, voer je vergrendelcode in, tik op ‘Unlock’ en zet de schakelaar van de app om. Nieuwe apps worden geblokkeerd als je ze installeert, en je staat ze op dezelfde manier toe.
+nl: Open Beeswax, voer je vergrendelcode in, tik op ‘Ontgrendelen’ en zet de schakelaar van de app om. Nieuwe apps worden geblokkeerd als je ze installeert, en je staat ze op dezelfde manier toe.
 en: Links that would open in a browser don't open if you've blocked all browsers.
 nl: Links die in een browser zouden openen, openen niet als je alle browsers hebt geblokkeerd.
 en: Apps with a built-in browser, like a help link or an in-app browser, may still open websites. The vast majority of websites do not allow this bypass and this practice is recommended against by Android's security guidelines.
@@ -333,7 +333,7 @@ nl: Risico's van Beeswax
 en: Beeswax is a device-owner app, which gives it powers far beyond a normal app. Beeswax uses only those listed below, but a future update could, for example, make Beeswax wipe your device. This is a risk with all device owner apps. Beeswax supports reproducible builds and has all device management APIs that are used documented below.
 nl: Beeswax is een apparaateigenaar-app, wat het veel meer macht geeft dan een gewone app. Beeswax gebruikt alleen wat hieronder staat, maar een toekomstige update zou Beeswax bijvoorbeeld je apparaat kunnen laten wissen. Dat risico geldt voor alle apparaateigenaar-apps. Beeswax ondersteunt reproduceerbare builds en documenteert hieronder alle apparaatbeheer-API's die het gebruikt.
 en: If the lock code is lost while Beeswax is locked, unblocking apps or allowing new apps requires a factory reset, unless Lost code recovery was turned on beforehand.
-nl: Raak je de vergrendelcode kwijt terwijl Beeswax vergrendeld is, dan is voor het deblokkeren van apps of het toestaan van nieuwe apps een fabrieksreset nodig, tenzij ‘Lost code recovery’ vooraf was ingeschakeld.
+nl: Raak je de vergrendelcode kwijt terwijl Beeswax vergrendeld is, dan is voor het deblokkeren van apps of het toestaan van nieuwe apps een fabrieksreset nodig, tenzij ‘Herstel bij verloren code’ vooraf was ingeschakeld.
 en: By using Beeswax, you're using Android in a non-standard way. Beeswax blocks browsers by default, including the built-in browser. GrapheneOS recognizes device owners as the standard way to manage devices, and ADB is currently the only way to set one up. [1]
 nl: Met Beeswax gebruik je Android op een niet-standaard manier. Beeswax blokkeert standaard browsers, ook de ingebouwde browser. GrapheneOS erkent apparaateigenaren als de standaardmanier om apparaten te beheren, en ADB is op dit moment de enige manier om er een in te stellen. [1]
 en: Verifying a release
@@ -399,29 +399,29 @@ nl: Blokkeert foutopsporingsfuncties, zodat ADB niet kan worden gebruikt om de v
 en: <code>DevicePolicyManager.<wbr>addUserRestriction</code> and <code>clearUserRestriction</code> with <code>DISALLOW_DEBUGGING_FEATURES</code>
 nl: <code>DevicePolicyManager.<wbr>addUserRestriction</code> en <code>clearUserRestriction</code> met <code>DISALLOW_DEBUGGING_FEATURES</code>
 en: When Beeswax is activated, when you lock, and when you turn Allow developer options off or on
-nl: Als Beeswax wordt geactiveerd, als je vergrendelt, en als je ‘Allow developer options’ uit- of aanzet
+nl: Als Beeswax wordt geactiveerd, als je vergrendelt, en als je ‘Ontwikkelaarsopties toestaan’ uit- of aanzet
 en: Blocks factory reset from Settings
 nl: Blokkeert fabrieksreset via Instellingen
 en: <code>DevicePolicyManager.<wbr>addUserRestriction</code> and <code>clearUserRestriction</code> with <code>DISALLOW_FACTORY_RESET</code>
 nl: <code>DevicePolicyManager.<wbr>addUserRestriction</code> en <code>clearUserRestriction</code> met <code>DISALLOW_FACTORY_RESET</code>
 en: When you turn Block factory reset on or off
-nl: Als je ‘Block factory reset’ aan- of uitzet
+nl: Als je ‘Fabrieksreset blokkeren’ aan- of uitzet
 en: Locks private DNS
 nl: Zet privé-DNS vast
 en: <code>DevicePolicyManager.<wbr>addUserRestriction</code> and <code>clearUserRestriction</code> with <code>DISALLOW_CONFIG_PRIVATE_DNS</code>
 nl: <code>DevicePolicyManager.<wbr>addUserRestriction</code> en <code>clearUserRestriction</code> met <code>DISALLOW_CONFIG_PRIVATE_DNS</code>
 en: When you turn Lock private DNS on or off
-nl: Als je ‘Lock private DNS’ aan- of uitzet
+nl: Als je ‘Privé-DNS vastzetten’ aan- of uitzet
 en: Turns on automatic time and time zone, and prevents clock changes
 nl: Zet automatische tijd en tijdzone aan en voorkomt dat de klok wordt verzet
 en: <code>DevicePolicyManager.<wbr>setAutoTimeEnabled</code>, <code>setAutoTimeZoneEnabled</code>, <code>addUserRestriction</code> and <code>clearUserRestriction</code> with <code>DISALLOW_CONFIG_DATE_TIME</code>
 nl: <code>DevicePolicyManager.<wbr>setAutoTimeEnabled</code>, <code>setAutoTimeZoneEnabled</code>, <code>addUserRestriction</code> en <code>clearUserRestriction</code> met <code>DISALLOW_CONFIG_DATE_TIME</code>
 en: When you turn Lock date and time on or off
-nl: Als je ‘Lock date and time’ aan- of uitzet
+nl: Als je ‘Datum en tijd op automatisch vastzetten’ aan- of uitzet
 en: Creates a user managed by Beeswax, with all built-in apps and a copy of the Owner profile's lock code (its salt and hash), app choices, schedule and Lost code recovery
-nl: Maakt een gebruiker aan die door Beeswax wordt beheerd, met alle ingebouwde apps en een kopie van de vergrendelcode van het eigenaarsprofiel (de salt en hash), de app-keuzes, het schema en ‘Lost code recovery’
+nl: Maakt een gebruiker aan die door Beeswax wordt beheerd, met alle ingebouwde apps en een kopie van de vergrendelcode van het eigenaarsprofiel (de salt en hash), de app-keuzes, het schema en ‘Herstel bij verloren code’
 en: When you create a user in More settings
-nl: Als je een gebruiker aanmaakt in ‘More settings’
+nl: Als je een gebruiker aanmaakt in ‘Meer instellingen’
 en: Blocks Private Space in a managed user on Android 15 and newer
 nl: Blokkeert Privéruimte bij een beheerde gebruiker op Android 15 en nieuwer
 en: <code>DevicePolicyManager.<wbr>addUserRestriction</code> with <code>DISALLOW_ADD_PRIVATE_PROFILE</code>
@@ -435,7 +435,7 @@ nl: Blokkeert als je vergrendelt, een app uitzet of een app installeert terwijl 
 en: Pauses scheduled apps, which stay on the home screen greyed out and can't be opened
 nl: Pauzeert geplande apps, die grijs op het startscherm blijven staan en niet kunnen worden geopend
 en: During the schedule's window, while Use scheduled blocks is on
-nl: Tijdens het tijdvak van het schema, zolang ‘Use scheduled blocks’ aan staat
+nl: Tijdens het tijdvak van het schema, zolang ‘Geplande blokkades gebruiken’ aan staat
 en: Stops a blocked or paused built-in app from being uninstalled, so "Uninstall updates" can't bring back an unblocked copy
 nl: Voorkomt dat een geblokkeerde of gepauzeerde ingebouwde app wordt verwijderd, zodat ‘Updates verwijderen’ geen ongeblokkeerde kopie kan terugbrengen
 en: While the app is blocked or paused
@@ -493,11 +493,11 @@ nl: Toont welke apps geblokkeerd zijn, en vindt elke geblokkeerde app om die wee
 en: When Beeswax shows its list while locked, and when you deactivate
 nl: Als Beeswax zijn lijst toont terwijl het vergrendeld is, en als je deactiveert
 en: Shows More settings' switches as Android has them
-nl: Toont de schakelaars van ‘More settings’ zoals Android ze heeft staan
+nl: Toont de schakelaars van ‘Meer instellingen’ zoals Android ze heeft staan
 en: When More settings opens
-nl: Als ‘More settings’ opent
+nl: Als ‘Meer instellingen’ opent
 en: Reads the private DNS set in Settings, so Lock private DNS can show it and refuse when none is set
-nl: Leest de privé-DNS die in Instellingen is ingesteld, zodat ‘Lock private DNS’ die kan tonen en kan weigeren als er geen is ingesteld
+nl: Leest de privé-DNS die in Instellingen is ingesteld, zodat ‘Privé-DNS vastzetten’ die kan tonen en kan weigeren als er geen is ingesteld
 en: <code>DevicePolicyManager.<wbr>getGlobalPrivateDnsMode</code>, <code>DevicePolicyManager.<wbr>getGlobalPrivateDnsHost</code>
 nl: <code>DevicePolicyManager.<wbr>getGlobalPrivateDnsMode</code>, <code>DevicePolicyManager.<wbr>getGlobalPrivateDnsHost</code>
 en: Finds which scheduled apps are paused, and every paused app to lift it
@@ -509,7 +509,7 @@ nl: Vindt elke app waarvan Beeswax het verwijderen heeft geblokkeerd, om dat op 
 en: Checks for other users before the first Lock
 nl: Controleert op andere gebruikers vóór de eerste vergrendeling
 en: When you tap Lock, and again when you confirm the code
-nl: Als je op ‘Lock’ tikt, en opnieuw als je de code bevestigt
+nl: Als je op ‘Vergrendelen’ tikt, en opnieuw als je de code bevestigt
 en: Checks that Beeswax is the device owner, or manages this user
 nl: Controleert of Beeswax de apparaateigenaar is, of deze gebruiker beheert
 en: <code>DevicePolicyManager.<wbr>isDeviceOwnerApp</code>, <code>isProfileOwnerApp</code>
