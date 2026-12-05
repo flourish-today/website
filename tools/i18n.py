@@ -358,7 +358,8 @@ def translate(page, path, code, tag, direction, pairs, missing, bad):
         pieces += [page[last:start], text]
         last = end
     page = "".join(pieces) + page[last:]
-    page = page.replace('<html lang="en">', f'<html lang="{tag}"' + (' dir="rtl"' if direction == "rtl" else "") + ">", 1)
+    # data-site-lang is for styles: a browser's translate button rewrites lang but leaves it alone
+    page = page.replace('<html lang="en">', f'<html lang="{tag}" data-site-lang="{code}"' + (' dir="rtl"' if direction == "rtl" else "") + ">", 1)
     page = localize_links(page, path, code)
     t = lambda s: html.escape(pairs.get(s) or s)
     page = with_blocks(page, path, code, t)
